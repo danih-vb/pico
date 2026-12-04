@@ -1,0 +1,237 @@
+
+
+
+<script>
+    var unsupportedBrowserRoute = 0;
+    var ua = window.navigator.userAgent;
+    var msie = ua.indexOf("MSIE ");
+
+    if (msie > 0 || !!navigator.userAgent.match(/Trident.*rv\:11\./))  // If Internet Explorer, return version number
+    {
+        if (!unsupportedBrowserRoute) {
+            window.location = '/Nagevador-incompativel';
+        }
+    }
+
+</script>
+
+
+
+<!doctype html>
+
+<html class="no-js" lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta http-equiv="Content-Language" content="pt-br">
+
+    <title>Velox Tickets - Layout</title>
+
+
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/ico" href="/favicon.ico" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" />
+    <link href='/App_Themes/Portal/Site.css?bust=v375' id='first-theme-file' rel=' stylesheet' type='text/css' /> <script type="text/javascript" src="/App_Themes/Portal/velox_init.js?bust=v375"></script>
+    <link href='/App_Themes/Portal/Site2.css?bust=v375' id='second-theme-file' rel='alternate stylesheet' type='text/css' />
+    <link rel="stylesheet" href="/styles/VeloxCustom.css?bust=375">
+    <link href="/Styles/Main.css?bust=v375" rel="stylesheet" />
+    <link href="/Styles/Compra.css?bust=v375" rel="stylesheet" />
+    <link href="/Styles/libs/leaflet-1.6.0.css" rel="stylesheet" />
+    <style>
+        .obs {
+            background-color: #eeeeee;
+            border-radius: 5px;
+            padding: 10px;
+            margin: 0 0 10px;
+            font-size: 12px;
+            text-align: center;
+            font-weight: normal;
+        }
+
+        .icon-alert {
+            color: #FF531E;
+        }
+
+        div.mapa-container {
+            margin: 0 auto;
+            padding: 0px;
+        }
+
+        div#mapa-display {
+            padding: 0 1px;
+        }
+
+        .legend-chair dl dd span:before {
+            font-size: 10px;
+            text-align: center;
+            width: 14px;
+            display: inline-block;
+            color: #ff531E;
+            vertical-align: text-top;
+            height: 14px;
+            margin-top: -2px;
+        }
+
+        .legend-chair dl dd span {
+            width: 15px;
+            height: 15px;
+            display: inline-block;
+            position: relative;
+            border-radius: 3px;
+            border: 1px solid #999;
+            vertical-align: middle;
+            margin-right: 0px;
+        }
+
+        .namoradeiraesquerda-livre,
+        .namoradeiraesquerda-selecionado,
+        .namoradeiraesquerda-ocupado,
+        .namoradeiraesquerda-outrosetor,
+        .namoradeiradireita-livre,
+        .namoradeiradireita-selecionado,
+        .namoradeiradireita-ocupado,
+        .namoradeiradireita-outrosetor {
+            font-size: 7px !important;
+            padding: 0 !important;
+        }
+    </style>
+</head>
+
+
+<body style="margin: 0; padding: 0; background-color: white;">
+    <div class="main">
+
+
+            <h5 class="obs"><span class="icon-alert"></span>  Mapa de poltronas somente para consulta</h5>
+            <div class="mapa-container">
+                <div id="mapa-display">
+                    <div class="conteudo-mapa">
+                        <div id="velox-seat"></div>
+                    </div>
+                    <div style="clear: both"></div>
+                </div>
+            </div>
+    </div>
+    <script src="/Scripts/libs/require-2.3.3.min.js"></script>
+    <script>
+        require(['/Scripts/app.config.js?bust=375'], function (Config) {
+            require.config({ urlArgs: "bust=375" });
+            require(['jquery','jquery-resize'], function ($) {
+
+        $(document).ready(function () {
+            $('.main').resize(function () {
+                var height = $(this).height();
+                var inframe = window.location !== window.parent.location;
+                if (inframe) {
+                    height = parseInt(height);
+                    window.parent.postMessage({ name: 'resizer', height: height }, "*");
+                }
+            });
+
+            $('#btnShowMap').click(function () {
+                if ($('#sectorMap').css('display') === 'none') {
+                    $("#sectorMap").css("display", "block");
+                    $("#btnShowMap").text('- ESCONDER IMAGEM DO SETOR');
+                } else {
+                    $("#sectorMap").css("display", "none");
+                    $("#btnShowMap").text('- EXIBIR IMAGEM DO SETOR');
+                }
+            });
+
+            var inframe = window.location !== window.parent.location;
+            if (inframe) {
+                var height = $('.main').height();
+                height = height = parseInt(height);
+                window.parent.postMessage({ name: 'resizer', height: height }, "*");
+            }
+        });
+
+            });
+
+    require(['commons/mapSeat', 'jquery'], function (mapSeat, $) {
+
+        var seatRows = 8+2;
+        var seatCols = 21+2;
+        var mapPadding = 2;
+        var mapLastWidth = 0;
+        var mapResizeTimeout = null;
+
+        var mapParams = {
+          mapTitle: "",
+          bindto: "velox-seat",
+          previewOnly: true,
+          fakeSector: true,
+          fakeSectorColor: "#cccccc",
+          totalRows: 8,
+          totalCols: 21,
+          seatStatus: [{"id":"VAGO","name":"Disponível","color":"#46b946","onClickGoTo":"RESERVADO","selectedStatus":false,"tooltipMessage":null,"popupMessage":null,"forceText":null},{"id":"RESERVADO","name":"Selecionado","color":"#932d17","onClickGoTo":"VAGO","selectedStatus":true,"tooltipMessage":null,"popupMessage":null,"forceText":null},{"id":"OUTROSETOR","name":"Outro Setor","color":"#757575","onClickGoTo":null,"selectedStatus":false,"tooltipMessage":"Poltrona de outro setor","popupMessage":null,"forceText":null},{"id":"OCUPADO","name":"Ocupado","color":"#EBEBEB","onClickGoTo":null,"selectedStatus":false,"tooltipMessage":"Poltrona já ocupada","popupMessage":null,"forceText":null},{"id":"BLOQUEADO","name":"Bloqueado","color":"#9d9d9d","onClickGoTo":null,"selectedStatus":false,"tooltipMessage":"Poltrona bloqueada","popupMessage":null,"forceText":null},{"id":"ESPACOSEG","name":"Reserva Segurança","color":"#d6d805","onClickGoTo":null,"selectedStatus":false,"tooltipMessage":"Reserva de segurança\u003cbr\u003eobrigatória - Distanciamento social","popupMessage":null,"forceText":"RS"}],
+          seatKinds: [{"id":"2","name":"Cadeirante","className":"mapseat-kind-cadeirante","popupMessage":"Espaço exclusivo para cadeiras de rodas. A entrada poderá ser negada sem reembolso caso o critério não seja atendido.","forceText":null,"special":true,"labelOnTop":false},{"id":"3","name":"Obeso","className":"mapseat-kind-obeso","popupMessage":null,"forceText":null,"special":true,"labelOnTop":false}],
+          sectors: [],
+          seats: [{"id":"A19","name":"A19","pos":[1,19],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A18","name":"A18","pos":[1,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A17","name":"A17","pos":[1,17],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A16","name":"A16","pos":[1,16],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A15","name":"A15","pos":[1,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A14","name":"A14","pos":[1,14],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A13","name":"A13","pos":[1,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A12","name":"A12","pos":[1,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A11","name":"A11","pos":[1,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A10","name":"A10","pos":[1,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A9","name":"A9","pos":[1,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A8","name":"A8","pos":[1,8],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A7","name":"A7","pos":[1,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A6","name":"A6","pos":[1,6],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"A5","name":"A5","pos":[1,5],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B19","name":"B19","pos":[2,19],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B18","name":"B18","pos":[2,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B17","name":"B17","pos":[2,17],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B16","name":"B16","pos":[2,16],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B15","name":"B15","pos":[2,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B14","name":"B14","pos":[2,14],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B13","name":"B13","pos":[2,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B12","name":"B12","pos":[2,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B11","name":"B11","pos":[2,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B10","name":"B10","pos":[2,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B9","name":"B9","pos":[2,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B8","name":"B8","pos":[2,8],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B7","name":"B7","pos":[2,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B6","name":"B6","pos":[2,6],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"B5","name":"B5","pos":[2,5],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C21","name":"C21","pos":[3,21],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C20","name":"C20","pos":[3,20],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C19","name":"C19","pos":[3,19],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C18","name":"C18","pos":[3,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C15","name":"C15","pos":[3,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C13","name":"C13","pos":[3,13],"kind":"2","status":"VAGO","sector":null,"selected":false},{"id":"C12","name":"C12","pos":[3,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C11","name":"C11","pos":[3,11],"kind":"2","status":"VAGO","sector":null,"selected":false},{"id":"C10","name":"C10","pos":[3,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"C8","name":"C8","pos":[3,8],"kind":"2","status":"VAGO","sector":null,"selected":false},{"id":"C7","name":"C7","pos":[3,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D21","name":"D21","pos":[4,21],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D20","name":"D20","pos":[4,20],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D19","name":"D19","pos":[4,19],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D18","name":"D18","pos":[4,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D14","name":"D14","pos":[4,14],"kind":"3","status":"VAGO","sector":null,"selected":false},{"id":"D13","name":"D13","pos":[4,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D12","name":"D12","pos":[4,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D11","name":"D11","pos":[4,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D10","name":"D10","pos":[4,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D9","name":"D9","pos":[4,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"D7","name":"D7","pos":[4,7],"kind":"3","status":"VAGO","sector":null,"selected":false},{"id":"E21","name":"E21","pos":[5,21],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E20","name":"E20","pos":[5,20],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E19","name":"E19","pos":[5,19],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E18","name":"E18","pos":[5,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E15","name":"E15","pos":[5,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E14","name":"E14","pos":[5,14],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E13","name":"E13","pos":[5,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E12","name":"E12","pos":[5,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E11","name":"E11","pos":[5,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E10","name":"E10","pos":[5,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E9","name":"E9","pos":[5,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E8","name":"E8","pos":[5,8],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"E7","name":"E7","pos":[5,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F21","name":"F21","pos":[6,21],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F20","name":"F20","pos":[6,20],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F19","name":"F19","pos":[6,19],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F18","name":"F18","pos":[6,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F15","name":"F15","pos":[6,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F14","name":"F14","pos":[6,14],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F13","name":"F13","pos":[6,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F12","name":"F12","pos":[6,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F11","name":"F11","pos":[6,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F10","name":"F10","pos":[6,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F9","name":"F9","pos":[6,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F8","name":"F8","pos":[6,8],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"F7","name":"F7","pos":[6,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G21","name":"G21","pos":[7,21],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G20","name":"G20","pos":[7,20],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G19","name":"G19","pos":[7,19],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"G18","name":"G18","pos":[7,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G15","name":"G15","pos":[7,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G14","name":"G14","pos":[7,14],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G13","name":"G13","pos":[7,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G12","name":"G12","pos":[7,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G11","name":"G11","pos":[7,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G10","name":"G10","pos":[7,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G9","name":"G9","pos":[7,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G8","name":"G8","pos":[7,8],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G7","name":"G7","pos":[7,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"G4","name":"G4","pos":[7,4],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"G3","name":"G3","pos":[7,3],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"G2","name":"G2","pos":[7,2],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"G1","name":"G1","pos":[7,1],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"H21","name":"H21","pos":[8,21],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"H20","name":"H20","pos":[8,20],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"H19","name":"H19","pos":[8,19],"kind":"","status":"BLOQUEADO","sector":null,"selected":false},{"id":"H18","name":"H18","pos":[8,18],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H17","name":"H17","pos":[8,17],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H16","name":"H16","pos":[8,16],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H15","name":"H15","pos":[8,15],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H14","name":"H14","pos":[8,14],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H13","name":"H13","pos":[8,13],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H12","name":"H12","pos":[8,12],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H11","name":"H11","pos":[8,11],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H10","name":"H10","pos":[8,10],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H9","name":"H9","pos":[8,9],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H8","name":"H8","pos":[8,8],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H7","name":"H7","pos":[8,7],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H6","name":"H6","pos":[8,6],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H5","name":"H5","pos":[8,5],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H4","name":"H4","pos":[8,4],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H3","name":"H3","pos":[8,3],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H2","name":"H2","pos":[8,2],"kind":"","status":"VAGO","sector":null,"selected":false},{"id":"H1","name":"H1","pos":[8,1],"kind":"","status":"VAGO","sector":null,"selected":false}],
+
+          /*
+          seatEffect: "image",
+          seatEffectData: new Map([
+              ['OCUPADO', "/images/MapaSala/ovelha.png"],
+              ['RESERVADO', "/images/MapaSala/ovelhaReservada.png"]
+          ]),
+          */
+
+
+          onSeatClick: function (info) {
+            //console.log(info.seat);
+            //info.abort = true;
+            //console.log(myComp.getSelectedSeats());
+          }
+        }
+
+        function setMapParamSizes() {
+
+          var rows = seatRows + 2;
+          var cols = seatCols + 2;
+          var width = $("#mapa-display")[0].offsetWidth;
+          mapLastWidth = width;
+          var maxHeight = 300;
+          var minHeight = 200;
+          var sizeSector = Math.trunc((width - (2 * mapPadding)) / cols); //-- Init
+          var height = (rows * sizeSector) + (2 * mapPadding);
+          if (height > (maxHeight - (2 * mapPadding))) {
+            height = maxHeight;
+            sizeSector = ((height - 2 * mapPadding) / rows);
+          } else if (height < (minHeight - (2 * mapPadding))) {
+            height = minHeight;
+          }
+
+          $("#velox-seat").height(height);
+
+          mapParams.sizeFactor = 1;
+          mapParams.sectorSize = sizeSector;
+        }
+
+        setMapParamSizes();
+        var mapSeatComp = mapSeat.create(mapParams);
+
+        function mapResize() {
+            var width = $("#mapa-display")[0].offsetWidth;
+            if (width > mapLastWidth+10 || width < mapLastWidth-10) {
+                if (mapResizeTimeout != null) {
+                    clearTimeout(mapResizeTimeout);
+                }
+                mapResizeTimeout = setTimeout(function () {
+                    setMapParamSizes();
+                    mapSeatComp.recreate(mapParams);
+                }, 300);
+            }
+        }
+
+        window.addEventListener("resize", mapResize);
+
+	});
+
+        });
+
+    </script>
+
+</body>
+</html>

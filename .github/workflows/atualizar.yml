@@ -1,0 +1,52 @@
+# Atualiza os dados e republica o app automaticamente (GitHub Pages).
+# Passo a passo em docs/AUTOMACAO.md. NÃO foi testado em um repositório real.
+name: Atualizar dados e publicar
+
+on:
+  schedule:
+    - cron: '0 11 * * *' # 08:00 em Brasília (todo dia)
+    - cron: '0 19 * * *' # 16:00 em Brasília
+    # Quinta é o dia da virada da semana do cinema (estreias e nova programação): rodada extra cedo
+    - cron: '0 9 * * 4' # quinta 06:00 em Brasília
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Coletar dados (se falhar, o app é publicado mesmo assim, sem dados novos)
+        # quinta (virada da semana do cinema): varredura longa de datas; demais dias: só os próximos 14
+        run: |
+          if [ "$(date -u +%u)" = "4" ]; then npm run collect; else npm run collect -- --near; fi
+        continue-on-error: true
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v4

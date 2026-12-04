@@ -1,0 +1,45 @@
+<div class="row">
+  <div class="col-md-12">
+
+    <div class="steps">
+        <ol>
+            <!-- ko if: shopCartStagesOptions && !shopCartStagesOptions.ticketsInvisible -->
+            <li class="ticket-choose-icon" data-bind="visible: shopCartStagesOptions && !shopCartStagesOptions.ticketsInvisible, css: {'done': shopCartStagesOptions.ticketsChecked}">
+                <p>
+                    <span class="icon-tickets"></span>
+                    Ingressos
+                </p>
+            </li>
+            <!-- /ko -->
+            <!-- ko if: shopCartStagesOptions && !shopCartStagesOptions.chairsInvisible -->
+            <li data-bind="visible: shopCartStagesOptions && !shopCartStagesOptions.chairsInvisible, css: {'done': shopCartStagesOptions.chairsChecked, 'chair-choose-icon': shopCartStagesOptions.bomboVisible}">
+                <p>
+                    <span class="icon-seat"></span>
+                    Lugares
+                </p>
+            </li>
+            <!-- /ko -->
+            <!-- ko if: shopCartStagesOptions && shopCartStagesOptions.bomboVisible -->
+            <li data-bind="visible: shopCartStagesOptions && shopCartStagesOptions.bomboVisible, css: {'done': shopCartStagesOptions.bomboChecked}">
+                <p>
+                    <span class="icon-bombo"></span>
+                    Produtos
+                </p>
+            </li>
+            <!-- /ko -->
+            <li data-bind="visible: shopCartStagesOptions, css: {'done': shopCartStagesOptions.paymentChecked}">
+                <p>
+                    <span class="icon-payment"></span>
+                    Pagamento
+                </p>
+            </li>
+            <li data-bind="visible: shopCartStagesOptions, css: {'done': shopCartStagesOptions.payCompletedChecked}">
+                <p>
+                    <span class="icon-conclusion"></span>
+                    Conclusão
+                </p>
+            </li>
+        </ol>
+    </div>
+  </div>
+</div>

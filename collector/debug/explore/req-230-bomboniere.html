@@ -1,0 +1,248 @@
+<div class="row">
+    <div class="loader" data-bind="visible: shopCartResumeOptions.length > 0"></div>
+    <div class="col-md-11 card ticket-item" data-bind="css: {'finish': shopCartResumeOptions.classFinish }">
+
+        <div class="row movie">
+            <div data-bind="if: hasTickets()">
+                <div class="col-md-5 col-xs-4 col-sm-3">
+                    <picture>
+                        <img itemprop="image" data-bind="attr: {src: shopCartResumeOptions.eventSession.event.posterImageURL, alt: shopCartResumeOptions.eventSession.event.eventTitle}" class="img-responsive">
+                    </picture>
+                </div>
+            </div>
+
+            <div data-bind="css: { 'col-md-7 col-xs-8': hasTickets(), 'col-xs-12': !hasTickets()}">
+                <div data-bind="if: hasTickets()">
+                    <div class="title">
+                        <h4 id="lblEventTitle" data-bind="text: shopCartResumeOptions.eventSession.event.eventTitle"></h4>
+                        <div data-bind="visible: !shopCartResumeOptions.eventSession.event.hasAgeHighlight">
+                            <span class="info-movie">Classificação:</span>
+                            <span class="hint" data-bind="attr: {'data-title': shopCartResumeOptions.eventSession.event.contentRating}">
+                                <a data-toggle="popover"
+                                   data-placement="top"
+                                   data-popover-content="#detailMovie"
+                                   data-trigger="focus" tabindex="0" style="cursor:pointer;" role="button" class="AgeRating">
+                                    <span class="event-type-rating" data-bind="text: shopCartResumeOptions.eventSession.event.typeRating, attr: {content: shopCartResumeOptions.eventSession.event.contentRating}, css: 'type-' + (shopCartResumeOptions.eventSession.event.typeRating == '!' ? 'N' : shopCartResumeOptions.eventSession.event.typeRating)"></span>
+                                </a>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="session">
+                        <p id="lblSessionDate" class="date">
+                            <span data-bind="text: shopCartResumeOptions.eventSession.sessionDate"></span> <span data-bind="text: shopCartResumeOptions.eventSession.sessionTime"></span>
+                        </p>
+                        <p class="room">
+                            <span data-bind="text: local.city + ' - ' + shopCartResumeOptions.eventSession.roomName"></span>
+                        </p>
+                    </div>
+                    <ul class="category" data-bind="foreach: shopCartResumeOptions.eventSession.filters">
+                        <!-- ko ifnot: fHasLogo -->
+                        <li class="badge-tech" data-bind="text: fCapt"></li>
+                        <!-- /ko -->
+                        <!-- ko if: fHasLogo -->
+                        <li class="logo-tech">
+                            <picture>
+                                <img data-bind="attr: {src: fLogoUrl, alt: fCapt}">
+                            </picture>
+                        </li>
+                        <!-- /ko -->
+                    </ul>
+                    <ul class="category" data-bind="foreach: shopCartResumeOptions.eventSession.technologies">
+                        <!-- ko ifnot: techHasLogo -->
+                        <li class="badge-tech" data-bind="text: techDescription, style: {'color': '#' + techColor, 'background-color': '#' + techBgColor, 'border-color': '#' + techBgColor}"></li>
+                        <!-- /ko -->
+                        <!-- ko if: techHasLogo -->
+                        <li class="logo-tech">
+                            <picture>
+                                <img data-bind="attr: {src: techLogoUrl, alt: techDescription}">
+                            </picture>
+                        </li>
+                        <!-- /ko -->
+                    </ul>
+                    <ul class="info-movie" data-bind="visible: shopCartResumeOptions.eventSession.event.additionalInfos.length > 0">
+                        <li data-bind="foreach: shopCartResumeOptions.eventSession.event.additionalInfos">
+                            <div>
+                                <span data-bind="text: description"></span>
+                                <span class="hint" data-bind="visible: detail > '', attr: {'data-title': detail}">
+                                    <a data-toggle="popover"
+                                       data-placement="top"
+                                       data-popover-content="#detailMovie"
+                                       data-trigger="focus" tabindex="0" role="button" class="tooltip-help AgeRating">?</a>
+                                </span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="hidden-sm hidden-xs" data-bind="ifnot: hasTickets()">
+                    <h4>Resumo da Compra</h4>
+                </div>
+            </div>
+
+            <div class="col-md-12 services col-sm-7 col-xs-8">
+                <dl data-bind="visible: false && (!shopCartResumeOptions.firstPurchase || shopCartResumeOptions.firstPurchase.lenght <= 0) &&
+                                            shopCartResumeOptions.firstPurchase.lenght != '.'">
+                    <dt>Retirada:</dt>
+                    <dd>Bilheteria</dd>
+                    <dd>Auto Atendimento</dd>
+                    <dd>Aplicativo</dd>
+                    <dd data-bind="visible: local.canGoFlowControl">Impressão</dd>
+                </dl>
+            </div>
+
+            <div class="col-md-12" data-bind="if: hasTickets()">
+                <div class="movie-typerating shopcart" data-bind="visible: shopCartResumeOptions.eventSession.event.hasAgeHighlight">
+                    <span class="event-type-rating age-highlight" data-bind="text: shopCartResumeOptions.eventSession.event.typeRating, attr: {content: shopCartResumeOptions.eventSession.event.contentRating}, css: 'type-' + (shopCartResumeOptions.eventSession.event.typeRating == '!' ? 'N' : shopCartResumeOptions.eventSession.event.typeRating)"></span>
+                    <p data-bind="html: shopCartResumeOptions.eventSession.event.ageHighlightMessage"></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="roomAlert" data-bind="if: shopCartResumeOptions.alert > ''">
+            <div class="row">
+                <div class="col-md-12">
+                    <span class="alert alert-danger pull-left no-margin" data-bind="html: shopCartResumeOptions.alert" style="width: 100%"></span>
+                </div>
+            </div>
+        </div>
+
+        <div data-bind="if: hasTickets()">
+            <div class="ticket-local mt-10">
+                <div class="local">
+                    <div class="title">
+                        <span class="icon icon-play2"></span>
+                        <span class="text">Localização</span>
+                    </div>
+                    <div class="name">
+                        <span data-bind="text: local.placeName"></span>
+                        <br />
+                        <span data-bind="text: local.city + ' / ' + local.state"></span>
+                    </div>
+                </div>
+                <div class="address">
+                    <span data-bind="text: local.address + ' - ' + local.district"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row ticket-alert" data-bind="visible: false && shopCartResumeOptions.firstPurchase && shopCartResumeOptions.firstPurchase != '.'">
+            <div class="col-md-12">
+                <div class="alert alert-warning" role="alert">
+                    <span data-bind="text: shopCartResumeOptions.firstPurchase"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12 tickt-resume">
+                <div class="ticket" data-bind="if: hasTickets()">
+                    <h5>
+                        <span data-bind="text: ticketsTotal()"></span> Ingresso(s)
+                    </h5>
+
+                    <div data-bind="if: showChairs()">
+                        <p><span data-bind="text: getChairCaption()"></span>(s)</p>
+                        <div class="list-seat" data-bind="foreach: shopCartResumeOptions.selectedChairs() ">
+                            <span data-bind="text: chairCod"></span>
+                        </div>
+                        <p><span id="lblChairsAlert" data-bind="text: chairsResumeMessage() "></span></p>
+                    </div>
+                </div>
+
+                <div class="prices">
+                    <p>Detalhes</p>
+                    <div data-bind="if: showSelectedTickets()">
+                        <ul data-bind="foreach: shopCartResumeOptions.selectedTickets() ">
+                            <li>
+                                <p class="lblItemDescription">
+                                    <span data-bind="text: qty"></span>
+                                    X
+                                    <span data-bind="text: typeCaption"></span>
+                                    <span data-bind="visible: sectorDescription, text: ' - Setor ' + sectorDescription"></span>
+                                </p>
+                                <p>
+                                    <span data-bind="text: $parent.formatCurrency(itemSum() - itemDiscounts())"></span>
+                                </p>
+                                <p class="item-values">
+                                    <span data-bind="text: getValuesDescription()"></span>
+                                </p>
+                                <!-- ko if: hasDiscounts && promotions && promotions.length > 0 -->
+                                <!-- ko foreach: promotions -->
+                                <p data-bind="visible: isApplied" class="item-values dicounts">
+                                    <span data-bind="text: (isDynamicSettlement ? 'Desconto Online' : 'Desconto ' + description) + ' -' + $root.formatCurrency(($parent.qty() * discountValue))"></span>
+                                </p>
+                                <!-- /ko -->
+                                <!-- /ko -->
+                            </li>
+                        </ul>
+                    </div>
+
+                    <ul data-bind="foreach: shopCartResumeOptions.selectedBombo() ">
+                        <li>
+                            <p class="lblItemDescription">
+                                <span data-bind="text: qty"></span>
+                                X
+                                <span data-bind="text: productTitle"></span>
+                            </p>
+                            <p>
+                                <span data-bind="text: $parent.formatCurrency(itemSum() - itemDiscounts())"></span>
+                            </p>
+                            <p class="item-values">
+                                <span data-bind="text: getValuesDescription()"></span>
+                            </p>
+                            <!-- ko if: hasDiscounts && promotions && promotions.length > 0 -->
+                            <!-- ko foreach: promotions -->
+                            <p data-bind="visible: isApplied" class="item-values dicounts">
+                                <span data-bind="text: (isDynamicSettlement ? 'Desconto Online' : 'Desconto ' + description) + ' -' + $root.formatCurrency(($parent.qty() * discountValue))"></span>
+                            </p>
+                            <!-- /ko -->
+                            <!-- /ko -->
+                        </li>
+                    </ul>
+
+                    <ul data-bind="foreach: shopCartResumeOptions.validatedDiscounts()">
+                        <li data-bind="visible: ((number || '') > '')">
+                            <p>
+                                <span data-bind="text: number, attr: {title: number}" class="number-discount"></span>
+                                <span class="discount" data-bind="text: '- ' + caption"></span>
+                            </p>
+                            <p>
+                                - <span data-bind="text: $parent.formatCurrency(discountTotal)"></span>
+                            </p>
+                        </li>
+                    </ul>
+
+                    <div class="total-resume">
+                        <div data-bind="visible: itemsTotal() > 0">
+                            <span class="subtotal-label" data-bind="text: itemsTotal()"></span>
+                            <span class="subtotal-label" data-bind="visible: itemsTotal() < 2"> item</span>
+                            <span class="subtotal-label" data-bind="visible: itemsTotal() > 1"> itens</span>
+                            <span class="subtotal-value" data-bind="text: formatCurrency(purchaseTotalWithoutFee())"></span>
+                        </div>
+                        <div data-bind="visible: itemsTotal() > 0">
+                            <span class="subtotal-label">Serviço</span>
+                            <span class="subtotal-value" data-bind="text: formatCurrency(purchaseTotalFee())"></span>
+                        </div>
+                        <div data-bind="visible: purchaseTotalDiscounts() > 0">
+                            <span class="subtotal-label discounts">Descontos</span>
+                            <span class="subtotal-value discounts" data-bind="text: '- ' + formatCurrency(purchaseTotalDiscounts())"></span>
+                        </div>
+                        <div>
+                            <span class="total-label">Total da Compra</span>
+                            <span class="total-value" data-bind="text: formatCurrency(purchaseTotal())"></span>
+                        </div>
+                    </div>
+
+                    <p class="pontos" data-bind="text: validatedLoyaltiesMsg()"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!--Popover-->
+<div id="detailMovie" class="hide">
+    <div class="loader hide"></div>
+    <p class="informartion hide">
+    </p>
+</div>
+<!--Popover-->

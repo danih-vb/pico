@@ -1,0 +1,30 @@
+{
+  "cinema": {
+    "name": "Moviecom Jaraguá — Araraquara",
+    "moviecomUrl": "https://moviecom.com.br/cinema/araraquara-jaragua/",
+    "adorocinemaUrl": "https://www.adorocinema.com/programacao/cinema-F0326/",
+    "adorocinemaDateUrlTemplate": null,
+    "defaultCapacity": 0,
+    "defaultRoom": "—",
+    "veloxSessionsUrl": "https://www.veloxtickets.com/Parceiro/P-Moviecom/AjaxService/LocalDetail/ServiceGetSessions?date={date}&localCode=AR2&cityCode=araraquar",
+    "veloxDetailUrl": "https://www.veloxtickets.com/Parceiro/P-Moviecom/AjaxService/Tickets/PreviewRoomDetail/?id={id}",
+    "veloxLayoutUrl": "https://www.veloxtickets.com/Chairs/PreviewLayoutPartial/?type=simple&sessionId={id}",
+    "veloxBomboniereUrl": "https://www.veloxtickets.com/Parceiro/P-Moviecom/Redireciona-Bomboniere/Cinema/Araraquara/AR2"
+  },
+  "days": 14,
+  "sources": {
+    "moviecom": false,
+    "adorocinema": true,
+    "tmdb": true,
+    "news": true,
+    "youtube": false,
+    "velox": true,
+    "bomboniere": true,
+    "details": true,
+    "layouts": true
+  },
+  "newsFeeds": [],
+  "scanDays": 75,
+  "detailDays": 2,
+  "layoutDays": 7
+}

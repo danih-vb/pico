@@ -1,0 +1,98 @@
+
+
+
+
+<div class="modal-header">
+    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+    <div class="modal-title">
+        <h4>Eu sou o Rocky</h4>
+        <p>
+            <span>19/11/2026 &#224;s 16:30</span> - Moviecom Araraquara - Sala 05
+        </p>
+    </div>
+</div>
+
+<div class="modal-body" id="detailTicketModal" style="padding-top: 0px">
+        <div class="row">
+        <div class="col-md-12">
+            <h5>Ingressos:</h5>
+        </div>
+        <div class="col-md-12">
+            <div class="col-md-12 col-sm-12">
+                <ul class="modal-ticket-price list-prices">
+                        <li class="sector-" style="">
+                                <span>MMais Quinta Black</span>
+                                    <span class="price-difference">Economize R$ 49,00</span>
+                                <span><b>R$ 17,00</b></span><br />
+                                <span class="detail-text">2 ingressos</span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>MMais Black</span>
+                                <span><b>R$ 17,00</b></span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>MMais Blue</span>
+                                <span><b>R$ 18,00</b></span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>MMais Prime 50%</span>
+                                <span><b>R$ 16,50</b></span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>Pacote Fam&#237;lia</span>
+                                    <span class="price-difference">Economize R$ 48,00</span>
+                                <span><b>R$ 84,00</b></span><br />
+                                <span class="detail-text">4 ingressos</span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>Inteira</span>
+                                <span><b>R$ 33,00</b></span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>Meia</span>
+                                <span><b>R$ 16,50</b></span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>Crian&#231;a</span>
+                                <span><b>R$ 16,50</b></span>
+                        </li>
+                        <li class="sector-" style="">
+                                <span>S&#234;nior</span>
+                                <span><b>R$ 16,50</b></span>
+                        </li>
+                </ul>
+            </div>
+            <div class="col-md-12 col-sm-12 text-center">
+                <a href="https://www.veloxtickets.com/Parceiro/P-Moviecom/Ingressos/Cinema/Araraquara/Eu-sou-o-Rocky/Moviecom-Cinemas-Araraquara/2026-11-19/11f1d891774969e980e69ae9bbbc5a12" class="btn btn-primary btnBuy" title="Comprar Ingressos">Comprar Ingressos</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="preview">
+                <div class="col-md-12 parentFrame" style="max-width:100%; overflow: auto">
+                    <div id="loader" style="padding: 40px 0 80px;"><div class="loader centered"></div></div>
+                    <input type="hidden" value="https://www.veloxtickets.com/Chairs/PreviewLayoutPartial/?type=simple&amp;sessionId=11f1d891774969e980e69ae9bbbc5a12" id="originalUrl" />
+                    <iframe src="about:blank"
+                            id="iframe-layout"
+                            frameborder="0"
+                            style="display: none; width: 100%; -webkit-overflow-scrolling: touch;"
+                            allowfullscreen
+                            scrolling="yes"></iframe>
+                    <script>
+                        window.addEventListener('message', LocalReceiveMessage);
+                        function LocalReceiveMessage(e) {
+                            $('#loader').hide();
+
+                            if (e && e.data.name == 'resizer') {
+                                $('.container').addClass('complete-load');
+                                $('.main.loader').hide();
+                                $('.preview .obs').removeClass('hide');
+                                $('#iframe-layout').show().height(e.data.height);
+                            }
+                        }
+                    </script>
+                </div>
+
+            <div class="col-md-12">
+                <h5 class="counter"><span>200</span> lugar(es) disponível(is):</h5>

@@ -1,0 +1,3164 @@
+{
+ "questions": [
+  {
+   "id": "bil-001",
+   "tema": "Abertura de caixa",
+   "pergunta": "Com quem o caixa pega o suprimento (troco) e as chaves da bilheteria no início do turno?",
+   "opcoes": [
+    "Com a gerência",
+    "Com o segurança do shopping",
+    "Com o caixa do turno anterior",
+    "Com o responsável pela bomboniere"
+   ],
+   "correta": 0,
+   "explicacao": "O suprimento diário e as chaves da bilheteria são retirados com a gerência.",
+   "fonte": "bilh p.2"
+  },
+  {
+   "id": "bil-002",
+   "tema": "Abertura de caixa",
+   "pergunta": "Se, ao conferir o suprimento, houver diferença, o que fazer?",
+   "opcoes": [
+    "Repor do próprio bolso e seguir",
+    "Informar imediatamente a gerência",
+    "Anotar e avisar só no fechamento",
+    "Pedir troco emprestado à bomboniere"
+   ],
+   "correta": 1,
+   "explicacao": "Qualquer diferença no suprimento deve ser comunicada na hora à gerência.",
+   "fonte": "bilh p.3"
+  },
+  {
+   "id": "bil-003",
+   "tema": "Abertura de caixa",
+   "pergunta": "Como o dinheiro da gaveta deve ficar organizado?",
+   "opcoes": [
+    "Todas as notas misturadas para agilizar o troco",
+    "Só moedas separadas",
+    "Separado por espécie e valor, com o separador de notas",
+    "Notas maiores embaixo da gaveta, sem separação"
+   ],
+   "correta": 2,
+   "explicacao": "O dinheiro fica organizado por espécie e valor usando o separador de notas da gaveta.",
+   "fonte": "bilh p.3"
+  },
+  {
+   "id": "bil-004",
+   "tema": "Abertura de caixa",
+   "pergunta": "Segundo o manual, havendo dolo ou culpa no cuidado com o separador/identificador de notas, o que pode ocorrer?",
+   "opcoes": [
+    "Advertência verbal apenas",
+    "Troca automática de função",
+    "Nada, a responsabilidade é da gerência",
+    "Desconto dos vencimentos mensais do caixa"
+   ],
+   "correta": 3,
+   "explicacao": "Cada caixa é responsável pelo identificador de notas; havendo dolo ou culpa, pode haver desconto.",
+   "fonte": "bilh p.3"
+  },
+  {
+   "id": "bil-005",
+   "tema": "Abertura de caixa",
+   "pergunta": "Quando se usa o carimbo AVISADO?",
+   "opcoes": [
+    "Quando a sala ou o filme tem alguma eventualidade e o cliente, ciente, ainda quer assistir",
+    "Em toda venda de meia-entrada",
+    "Quando o cliente paga em dinheiro",
+    "Em sessões lotadas"
+   ],
+   "correta": 0,
+   "explicacao": "O AVISADO é usado após informar o cliente de uma eventualidade (ex.: ar condicionado em manutenção) e ele concordar.",
+   "fonte": "bilh p.3"
+  },
+  {
+   "id": "bil-006",
+   "tema": "Abertura de caixa",
+   "pergunta": "Além de eventualidades na sala/filme, em que outra situação o carimbo AVISADO é usado?",
+   "opcoes": [
+    "Quando o cliente pede a nota fiscal",
+    "Quando o cliente não apresenta o documento na bilheteria, garantindo a apresentação na portaria",
+    "Quando o ingresso é de convite",
+    "Quando o cliente compra online"
+   ],
+   "correta": 1,
+   "explicacao": "Sem documento na bilheteria, o bilhete é carimbado como avisado e o documento será exigido na portaria.",
+   "fonte": "bilh p.3"
+  },
+  {
+   "id": "bil-007",
+   "tema": "Abertura de caixa",
+   "pergunta": "Qual carimbo deve ser usado em todas as vendas de meia-entrada?",
+   "opcoes": [
+    "AVISADO",
+    "Cortesia",
+    "O de MEIA ENTRADA – apresentar documento",
+    "Convite"
+   ],
+   "correta": 2,
+   "explicacao": "Todo bilhete meia-entrada recebe o carimbo específico de meia-entrada.",
+   "fonte": "bilh p.3"
+  },
+  {
+   "id": "bil-008",
+   "tema": "Abertura de caixa",
+   "pergunta": "Como se abre o sistema de bilheteria no computador?",
+   "opcoes": [
+    "Pelo navegador, no site do cinema",
+    "Pelo e-mail corporativo",
+    "Sem login, direto na tela inicial",
+    "Pelo atalho na área de trabalho (Bilheteria 01, 02, 03 ou 04) com usuário e senha"
+   ],
+   "correta": 3,
+   "explicacao": "Cada caixa tem seu atalho (Bilheteria 01 a 04), e é preciso inserir usuário e senha.",
+   "fonte": "bilh p.4"
+  },
+  {
+   "id": "bil-009",
+   "tema": "Abertura de caixa",
+   "pergunta": "Ao abrir o sistema, a data está errada. O que fazer?",
+   "opcoes": [
+    "Verificar a data do computador e, se persistir, acionar a gerência",
+    "Ignorar, pois não afeta a venda",
+    "Corrigir a data sozinha no sistema da bilheteria",
+    "Vender e corrigir no fechamento"
+   ],
+   "correta": 0,
+   "explicacao": "Confere-se a data do computador; se o problema continuar, chama-se a gerência.",
+   "fonte": "bilh p.4"
+  },
+  {
+   "id": "bil-010",
+   "tema": "Abertura de caixa",
+   "pergunta": "O que escrever na descrição ao lançar o suprimento no início do dia?",
+   "opcoes": [
+    "Troco",
+    "Abertura de caixa",
+    "Bom dia",
+    "Gerente"
+   ],
+   "correta": 1,
+   "explicacao": "No início do dia usa-se 'abertura de caixa'; em suprimentos intermediários, indica-se quem forneceu (ex.: Gerente ou Sub).",
+   "fonte": "bilh p.5"
+  },
+  {
+   "id": "bil-011",
+   "tema": "Abertura de caixa",
+   "pergunta": "Antes de começar o atendimento, o que deve ser verificado sobre as filas?",
+   "opcoes": [
+    "Se há clientes Moviecom+ na fila",
+    "Se a fila preferencial está vazia",
+    "Se as Unifilas estão corretas e bem organizadas",
+    "Se o cartaz de promoções está fixado"
+   ],
+   "correta": 2,
+   "explicacao": "A conferência das Unifilas faz parte da rotina de abertura.",
+   "fonte": "bilh p.5"
+  },
+  {
+   "id": "bil-012",
+   "tema": "Atendimento",
+   "pergunta": "Como iniciar o atendimento a um cliente?",
+   "opcoes": [
+    "Perguntando logo o filme desejado",
+    "Pedindo o documento de identidade",
+    "Oferecendo a pipoca",
+    "Com Boa Tarde/Boa Noite e perguntando se é cliente Moviecom+"
+   ],
+   "correta": 3,
+   "explicacao": "A saudação vem primeiro, seguida da pergunta sobre o Moviecom+.",
+   "fonte": "bilh p.5"
+  },
+  {
+   "id": "bil-013",
+   "tema": "Atendimento",
+   "pergunta": "Se o cliente é Moviecom+, o que a atendente deve fazer?",
+   "opcoes": [
+    "Pedir o documento de identidade e o cliente digitar o próprio CPF na maquineta",
+    "Digitar o CPF por ele no sistema",
+    "Anotar o CPF em um papel",
+    "Pedir só o número do celular"
+   ],
+   "correta": 0,
+   "explicacao": "O cliente digita o CPF na maquineta, e o documento comprova que ele é o titular.",
+   "fonte": "bilh p.6"
+  },
+  {
+   "id": "bil-014",
+   "tema": "Atendimento",
+   "pergunta": "Quem pode usar o ingresso Moviecom+ (benefício) na bilheteria?",
+   "opcoes": [
+    "Qualquer acompanhante do titular",
+    "Apenas o titular do cartão, que deve apresentar identidade",
+    "Qualquer pessoa com o CPF anotado",
+    "Somente funcionários"
+   ],
+   "correta": 1,
+   "explicacao": "O benefício é exclusivo do titular, mediante identidade.",
+   "fonte": "bilh p.5-6"
+  },
+  {
+   "id": "bil-015",
+   "tema": "Atendimento",
+   "pergunta": "O funcionário que aderiu ao Moviecom+ pode usar o benefício durante a sua jornada de trabalho?",
+   "opcoes": [
+    "Sim, em qualquer horário",
+    "Sim, se o gerente autorizar verbalmente",
+    "Não, é proibido",
+    "Sim, apenas na bilheteria"
+   ],
+   "correta": 2,
+   "explicacao": "O manual proíbe o empregado de usar o M+ durante a jornada.",
+   "fonte": "bilh p.5-6"
+  },
+  {
+   "id": "bil-016",
+   "tema": "Atendimento",
+   "pergunta": "O que reforçar com o cliente na escolha do horário, já que cada filme pode ter várias versões?",
+   "opcoes": [
+    "Se a sala tem ar condicionado",
+    "Se o filme tem cenas fortes",
+    "Se há poltronas VIP",
+    "Se é 2D ou 3D e dublado ou legendado"
+   ],
+   "correta": 3,
+   "explicacao": "Deve-se confirmar a versão (2D/3D, dublado/legendado) com o cliente.",
+   "fonte": "bilh p.6"
+  },
+  {
+   "id": "bil-017",
+   "tema": "Atendimento",
+   "pergunta": "Quando o cliente pede ingresso de meia-entrada, o que deve ser informado a ele?",
+   "opcoes": [
+    "Que precisará apresentar o comprovante na portaria",
+    "Que a meia só vale em dias de semana",
+    "Que precisa pagar uma taxa extra",
+    "Que deve voltar com a carteirinha depois"
+   ],
+   "correta": 0,
+   "explicacao": "O cliente é avisado da necessidade de apresentar o comprovante na portaria (Quadro 1).",
+   "fonte": "bilh p.6-7"
+  },
+  {
+   "id": "bil-018",
+   "tema": "Meia-entrada",
+   "pergunta": "Quais documentos comprovam a meia de menores de 12 anos?",
+   "opcoes": [
+    "Apenas o RG do responsável",
+    "Documento de identidade ou certidão de nascimento",
+    "Boletim escolar",
+    "Holerite"
+   ],
+   "correta": 1,
+   "explicacao": "Para menores de 12 anos: identidade ou certidão de nascimento.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-019",
+   "tema": "Meia-entrada",
+   "pergunta": "Para o sênior (maior de 60 anos), o que o manual recomenda sobre pedir o documento?",
+   "opcoes": [
+    "Exigir sempre o documento sem exceção",
+    "Nunca pedir documento",
+    "Usar o bom senso, pois pode ser constrangedor",
+    "Pedir apenas o CPF"
+   ],
+   "correta": 2,
+   "explicacao": "O documento é identidade ou certidão, mas se orienta usar bom senso.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-020",
+   "tema": "Meia-entrada",
+   "pergunta": "O que o professor deve apresentar para a meia-entrada?",
+   "opcoes": [
+    "Diploma de graduação",
+    "Carteirinha de qualquer faculdade",
+    "Apenas o CPF",
+    "Holerite do mês atual ou crachá de entrada (rede estadual ou municipal)"
+   ],
+   "correta": 3,
+   "explicacao": "Professores da rede estadual ou municipal apresentam holerite do mês atual ou crachá de entrada.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-021",
+   "tema": "Meia-entrada",
+   "pergunta": "Qual documento serve como comprovante de meia para estudante?",
+   "opcoes": [
+    "Qualquer documento da instituição de ensino (boleto, declaração, boletim, carteirinha etc.)",
+    "Somente a carteirinha oficial",
+    "Somente o RG",
+    "Somente a matrícula impressa do ano anterior"
+   ],
+   "correta": 0,
+   "explicacao": "Aceita-se qualquer documento emitido pela instituição, dentro da validade.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-022",
+   "tema": "Meia-entrada",
+   "pergunta": "Qual a validade do comprovante de estudante em caso de faculdades?",
+   "opcoes": [
+    "Anual",
+    "Semestral",
+    "Mensal",
+    "Vitalícia"
+   ],
+   "correta": 1,
+   "explicacao": "Para escolas vale o ano letivo (ou 1 ano da emissão); em faculdades a validade é semestral.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-023",
+   "tema": "Classificação indicativa",
+   "pergunta": "Para filme de classificação Livre, o que se exige dos menores de 10 anos?",
+   "opcoes": [
+    "Autorização do Anexo 3 obrigatória",
+    "Nada, podem entrar sozinhos",
+    "Estar acompanhados de maior de 18 anos",
+    "Estar com os pais obrigatoriamente"
+   ],
+   "correta": 2,
+   "explicacao": "Livre: menores de 10 anos acompanhados de maior de 18 anos.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-024",
+   "tema": "Classificação indicativa",
+   "pergunta": "Em filmes de 12 anos, menores de 12 podem entrar...",
+   "opcoes": [
+    "Sozinhos, se tiverem documento",
+    "Com qualquer amigo de 14 anos",
+    "Livremente",
+    "Apenas com pais ou responsáveis mediante autorização (Anexo 3)"
+   ],
+   "correta": 3,
+   "explicacao": "Menores de 12 só com pais/responsáveis e autorização do Anexo 3.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-025",
+   "tema": "Classificação indicativa",
+   "pergunta": "Para filme de 18 anos, quem pode entrar?",
+   "opcoes": [
+    "Apenas quem tem 18 anos completos",
+    "Maiores de 16 acompanhados dos pais",
+    "Maiores de 17 com autorização",
+    "Qualquer um acompanhado de responsável"
+   ],
+   "correta": 0,
+   "explicacao": "Classificação 18: apenas com 18 anos completos.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-026",
+   "tema": "Classificação indicativa",
+   "pergunta": "O que todos os clientes devem portar nas regras de classificação indicativa?",
+   "opcoes": [
+    "Comprovante de endereço",
+    "Documento de identidade oficial",
+    "Cartão de crédito",
+    "Ingresso impresso do dia anterior"
+   ],
+   "correta": 1,
+   "explicacao": "A regra exige que todos portem documento de identidade oficial.",
+   "fonte": "bilh p.7"
+  },
+  {
+   "id": "bil-027",
+   "tema": "Classificação indicativa",
+   "pergunta": "Quando há irregularidade na documentação do cliente, como explicar a exigência?",
+   "opcoes": [
+    "Que é uma preferência da gerência",
+    "Que é uma regra do shopping",
+    "Que é uma exigência do Conselho Tutelar, conforme portaria do Ministério da Justiça",
+    "Que é só para clientes novos"
+   ],
+   "correta": 2,
+   "explicacao": "A explicação é que a regra vem do Conselho Tutelar (Portaria nº 1100/2006 do Ministério da Justiça).",
+   "fonte": "bilh p.8"
+  },
+  {
+   "id": "bil-028",
+   "tema": "Atendimento",
+   "pergunta": "Se o cliente se exaltar durante o atendimento, o que fazer?",
+   "opcoes": [
+    "Discutir para esclarecer a regra",
+    "Ignorar o cliente",
+    "Vender o ingresso sem conferir documentos",
+    "Não discutir e chamar a gerência"
+   ],
+   "correta": 3,
+   "explicacao": "O manual orienta não discutir e chamar a gerência.",
+   "fonte": "bilh p.8"
+  },
+  {
+   "id": "bil-029",
+   "tema": "Atendimento",
+   "pergunta": "Antes de finalizar a venda, o que sempre conferir para evitar bilhete errado?",
+   "opcoes": [
+    "O dia, o filme e o horário da sessão",
+    "Apenas a forma de pagamento",
+    "Apenas o valor do troco",
+    "O nome do cliente"
+   ],
+   "correta": 0,
+   "explicacao": "O filme e o horário do campo da tela são os que serão impressos.",
+   "fonte": "bilh p.8"
+  },
+  {
+   "id": "bil-030",
+   "tema": "Atendimento",
+   "pergunta": "Depois de selecionar filme, quantidade e tipo de ingressos, o que a atendente informa?",
+   "opcoes": [
+    "O horário do próximo filme",
+    "O valor total da compra",
+    "A classificação do filme",
+    "O saldo de estrelas do cliente"
+   ],
+   "correta": 1,
+   "explicacao": "Informa-se o valor total ao cliente antes de seguir.",
+   "fonte": "bilh p.8"
+  },
+  {
+   "id": "bil-031",
+   "tema": "Atendimento",
+   "pergunta": "Na tela de poltronas, o que significam as poltronas verdes e as cinzas?",
+   "opcoes": [
+    "Verdes são ocupadas; cinzas disponíveis",
+    "Verdes são VIP; cinzas comuns",
+    "Verdes são disponíveis; cinzas já estão ocupadas",
+    "Verdes são reservadas; cinzas disponíveis"
+   ],
+   "correta": 2,
+   "explicacao": "Verdes = disponíveis, cinzas = ocupadas.",
+   "fonte": "bilh p.9"
+  },
+  {
+   "id": "bil-032",
+   "tema": "Atendimento",
+   "pergunta": "Que característica das salas Moviecom deve ser informada ao cliente?",
+   "opcoes": [
+    "Todas as salas são 3D",
+    "Poltronas sempre reclináveis por completo",
+    "Salas sem numeração",
+    "Formato Stadium e poltronas Love Seat com braço reclinável"
+   ],
+   "correta": 3,
+   "explicacao": "Informa-se que as salas são Stadium e as poltronas têm Love Seat com bracinho reclinável.",
+   "fonte": "bilh p.9"
+  },
+  {
+   "id": "bil-033",
+   "tema": "Formas de pagamento",
+   "pergunta": "Em pagamento em dinheiro, quem informa o valor do troco?",
+   "opcoes": [
+    "O próprio sistema",
+    "O gerente",
+    "A maquineta",
+    "O cliente"
+   ],
+   "correta": 0,
+   "explicacao": "O sistema informa o troco a ser entregue.",
+   "fonte": "bilh p.10"
+  },
+  {
+   "id": "bil-034",
+   "tema": "Formas de pagamento",
+   "pergunta": "O cliente entrega menos do que o valor da compra. O que acontece?",
+   "opcoes": [
+    "A venda é finalizada com saldo devedor",
+    "O sistema impede a finalização e mostra o valor que falta",
+    "O sistema pede autorização da gerência",
+    "O ingresso sai com desconto"
+   ],
+   "correta": 1,
+   "explicacao": "O sistema não finaliza a venda e informa quanto falta.",
+   "fonte": "bilh p.10"
+  },
+  {
+   "id": "bil-035",
+   "tema": "Formas de pagamento",
+   "pergunta": "Qual a regra para pagamento em cheque?",
+   "opcoes": [
+    "Aceitar a mais e devolver troco",
+    "Aceitar a menos e completar em dinheiro",
+    "Só aceitar se o valor do cheque for exatamente o da compra",
+    "Aceitar apenas de clientes Moviecom+"
+   ],
+   "correta": 2,
+   "explicacao": "O cheque deve ser do mesmo valor da compra, sem completar nem dar troco.",
+   "fonte": "bilh p.10"
+  },
+  {
+   "id": "bil-036",
+   "tema": "Atendimento",
+   "pergunta": "Ao final da venda, o que entregar ao cliente?",
+   "opcoes": [
+    "Só os bilhetes, o troco vai depois",
+    "Apenas o comprovante",
+    "O troco em separado pela bomboniere",
+    "Os bilhetes, o comprovante do cartão e/ou o troco, tudo junto"
+   ],
+   "correta": 3,
+   "explicacao": "Bilhetes, comprovante e troco são entregues juntos.",
+   "fonte": "bilh p.10"
+  },
+  {
+   "id": "bil-037",
+   "tema": "Moviecom+",
+   "pergunta": "O que é o extrato impresso para cliente Moviecom+ e o que fazer com ele?",
+   "opcoes": [
+    "Informa as estrelas acumuladas na compra e é entregue junto com o ingresso",
+    "Comprovante de pagamento que fica com a bilheteria",
+    "Cupom de desconto para a pipoca",
+    "Nota fiscal do ingresso"
+   ],
+   "correta": 0,
+   "explicacao": "O extrato mostra as estrelas acumuladas e é entregue com o ingresso.",
+   "fonte": "bilh p.11"
+  },
+  {
+   "id": "bil-038",
+   "tema": "Moviecom+",
+   "pergunta": "Quantas estrelas o cliente Boas-Vindas, Blue ou Black ganha por sessão?",
+   "opcoes": [
+    "1 estrela por ingresso comprado",
+    "1 estrela por sessão",
+    "2 estrelas por sessão",
+    "3 estrelas por sessão"
+   ],
+   "correta": 1,
+   "explicacao": "Ganha-se 1 estrela por sessão (Prime ganha 2).",
+   "fonte": "bilh p.12"
+  },
+  {
+   "id": "bil-039",
+   "tema": "Moviecom+",
+   "pergunta": "O cliente compra 4 ingressos para a mesma sessão. Quantas estrelas ganha (nível Blue)?",
+   "opcoes": [
+    "4 estrelas",
+    "2 estrelas",
+    "1 estrela",
+    "Nenhuma"
+   ],
+   "correta": 2,
+   "explicacao": "A pontuação é única por sessão, independente da quantidade de ingressos.",
+   "fonte": "bilh p.12"
+  },
+  {
+   "id": "bil-040",
+   "tema": "Moviecom+",
+   "pergunta": "A cada quantas estrelas o cliente ganha um ingresso grátis e qual a validade?",
+   "opcoes": [
+    "8 estrelas; validade de 30 dias",
+    "20 estrelas; validade de 90 dias",
+    "12 estrelas; validade de 12 meses",
+    "12 estrelas; validade de 60 dias"
+   ],
+   "correta": 3,
+   "explicacao": "12 estrelas geram 1 ingresso grátis válido por 60 dias.",
+   "fonte": "bilh p.12-13"
+  },
+  {
+   "id": "bil-041",
+   "tema": "Moviecom+",
+   "pergunta": "Qual a validade do ingresso grátis de aniversário nos níveis Boas-Vindas, Blue e Black?",
+   "opcoes": [
+    "30 dias",
+    "60 dias",
+    "90 dias",
+    "12 meses"
+   ],
+   "correta": 0,
+   "explicacao": "O ingresso de aniversário vale 30 dias.",
+   "fonte": "bilh p.13"
+  },
+  {
+   "id": "bil-042",
+   "tema": "Moviecom+",
+   "pergunta": "O que é necessário para ter direito ao ingresso de aniversário?",
+   "opcoes": [
+    "Ser nível Black",
+    "Cadastro feito pelo menos 30 dias antes e data de nascimento informada",
+    "Ter comprado ingresso no mês",
+    "Ser assinante Prime"
+   ],
+   "correta": 1,
+   "explicacao": "O regulamento exige cadastro com 30 dias de antecedência e data de nascimento informada.",
+   "fonte": "bilh p.41-42"
+  },
+  {
+   "id": "bil-043",
+   "tema": "Moviecom+",
+   "pergunta": "Quantas estrelas em 12 meses levam do Boas-Vindas ao Blue?",
+   "opcoes": [
+    "4 estrelas",
+    "12 estrelas",
+    "8 estrelas",
+    "20 estrelas"
+   ],
+   "correta": 2,
+   "explicacao": "Boas-Vindas para Blue: 8 estrelas em 12 meses.",
+   "fonte": "bilh p.13"
+  },
+  {
+   "id": "bil-044",
+   "tema": "Moviecom+",
+   "pergunta": "Quantas estrelas em 12 meses levam do Blue ao Black?",
+   "opcoes": [
+    "8 estrelas",
+    "16 estrelas",
+    "20 estrelas",
+    "12 estrelas"
+   ],
+   "correta": 3,
+   "explicacao": "Blue para Black: 12 estrelas em 12 meses.",
+   "fonte": "bilh p.13"
+  },
+  {
+   "id": "bil-045",
+   "tema": "Moviecom+",
+   "pergunta": "Quantas estrelas o cliente Black precisa juntar em 12 meses para manter o nível?",
+   "opcoes": [
+    "20 estrelas",
+    "12 estrelas",
+    "8 estrelas",
+    "24 estrelas"
+   ],
+   "correta": 0,
+   "explicacao": "Black mantém o nível com 20 estrelas em 12 meses.",
+   "fonte": "bilh p.13-14"
+  },
+  {
+   "id": "bil-046",
+   "tema": "Moviecom+",
+   "pergunta": "O cliente Black não atinge 20 estrelas em 12 meses. O que acontece?",
+   "opcoes": [
+    "Volta para Boas-Vindas",
+    "Volta para o nível Blue",
+    "Perde o cadastro",
+    "Fica no Black normalmente"
+   ],
+   "correta": 1,
+   "explicacao": "Black que não atinge 20 estrelas volta ao Blue.",
+   "fonte": "bilh p.14"
+  },
+  {
+   "id": "bil-047",
+   "tema": "Moviecom+",
+   "pergunta": "O cliente Blue não atinge 12 estrelas em 12 meses. O que acontece?",
+   "opcoes": [
+    "Sobe para Black",
+    "Permanece no Blue",
+    "Volta para Boas-Vindas",
+    "Cai para um nível inferior ao Boas-Vindas"
+   ],
+   "correta": 2,
+   "explicacao": "Blue sem 12 estrelas retorna ao Boas-Vindas.",
+   "fonte": "bilh p.14"
+  },
+  {
+   "id": "bil-048",
+   "tema": "Moviecom+",
+   "pergunta": "Qual benefício é exclusivo a partir do nível Blue?",
+   "opcoes": [
+    "Pipoca extra",
+    "Dois ingressos mensais",
+    "Taxa de conveniência zerada",
+    "Ingresso promocional MMais Blue e descontos em produtos selecionados da bomboniere"
+   ],
+   "correta": 3,
+   "explicacao": "Blue ganha ingresso MMais Blue e descontos na bomboniere; pipoca extra é do Black/Prime.",
+   "fonte": "bilh p.13"
+  },
+  {
+   "id": "bil-049",
+   "tema": "Moviecom+",
+   "pergunta": "O que é a 'Pipoca a Mais' do nível Black?",
+   "opcoes": [
+    "Porção extra ao comprar pipoca média, grande ou jumbo (ou combo com esses tamanhos)",
+    "Pipoca pequena grátis a cada sessão",
+    "Refil de pipoca em qualquer dia",
+    "Desconto de 50% na pipoca"
+   ],
+   "correta": 0,
+   "explicacao": "A porção adicional vem no próprio saco especial da promoção.",
+   "fonte": "bilh p.13-14"
+  },
+  {
+   "id": "bil-050",
+   "tema": "Moviecom+",
+   "pergunta": "Para o cliente Moviecom+, como as estrelas para ingresso grátis e as para nível diferem na validade?",
+   "opcoes": [
+    "Ambas expiram em 12 meses",
+    "As para ingresso grátis não expiram até gerar o ingresso; as de nível expiram em 12 meses",
+    "Ambas nunca expiram",
+    "As de nível nunca expiram"
+   ],
+   "correta": 1,
+   "explicacao": "São duas contagens distintas.",
+   "fonte": "bilh p.12-13"
+  },
+  {
+   "id": "bil-051",
+   "tema": "Moviecom+",
+   "pergunta": "Quais tipos de ingresso NÃO acumulam estrelas?",
+   "opcoes": [
+    "Meia-entrada",
+    "Ingressos 3D",
+    "Convite, cortesia, convite legal, ingresso grátis e trocas feitas com estrelas",
+    "Compras com cartão de crédito"
+   ],
+   "correta": 2,
+   "explicacao": "Convites, cortesias, convite legal, ingresso grátis e trocas com estrelas não geram estrelas.",
+   "fonte": "bilh p.42"
+  },
+  {
+   "id": "bil-052",
+   "tema": "Moviecom+",
+   "pergunta": "É permitido transferir estrelas entre contas de participantes?",
+   "opcoes": [
+    "Sim, entre familiares",
+    "Sim, mediante autorização da bilheteria",
+    "Sim, uma vez por ano",
+    "Não, é proibido"
+   ],
+   "correta": 3,
+   "explicacao": "O regulamento veda a transferência de estrelas entre contas.",
+   "fonte": "bilh p.42"
+  },
+  {
+   "id": "bil-053",
+   "tema": "Moviecom+",
+   "pergunta": "Quem pode resgatar um ingresso conquistado no clube?",
+   "opcoes": [
+    "Somente o titular, com CPF e documento com foto",
+    "Qualquer pessoa com o CPF do titular",
+    "O acompanhante do titular",
+    "Qualquer funcionário"
+   ],
+   "correta": 0,
+   "explicacao": "O resgate é feito pelo titular, que apresenta documento com CPF e documento de identificação com foto.",
+   "fonte": "bilh p.44"
+  },
+  {
+   "id": "bil-054",
+   "tema": "Moviecom+",
+   "pergunta": "Se as bilheterias estiverem off-line, o que acontece com o Moviecom+?",
+   "opcoes": [
+    "As estrelas são creditadas depois automaticamente",
+    "Não é possível identificar o cliente, creditar estrelas nem resgatar ingressos",
+    "O resgate funciona normalmente",
+    "O cliente ganha estrelas em dobro"
+   ],
+   "correta": 1,
+   "explicacao": "Off-line, não há identificação no clube nem crédito de estrelas ou descontos.",
+   "fonte": "bilh p.43-44"
+  },
+  {
+   "id": "bil-055",
+   "tema": "Moviecom+",
+   "pergunta": "Como o cliente se cadastra no Moviecom+?",
+   "opcoes": [
+    "Somente na bilheteria",
+    "Somente por ligação ao SAC",
+    "Pelo site ou app, ou automaticamente na primeira compra online",
+    "Apenas com indicação de outro cliente"
+   ],
+   "correta": 2,
+   "explicacao": "O cadastro é feito no site/app ou criado automaticamente na primeira compra online.",
+   "fonte": "bilh p.18-19"
+  },
+  {
+   "id": "bil-056",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Qual o valor do plano mensal do Moviecom+ Prime (preço promocional de lançamento)?",
+   "opcoes": [
+    "R$ 19,90 por mês",
+    "R$ 29,90 por mês",
+    "R$ 322,80 por mês",
+    "R$ 26,90 por mês"
+   ],
+   "correta": 3,
+   "explicacao": "O plano mensal promocional custa R$ 26,90.",
+   "fonte": "bilh p.14"
+  },
+  {
+   "id": "bil-057",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Como funciona o plano anual do Prime?",
+   "opcoes": [
+    "Paga-se o equivalente a 11 meses (R$ 295,90) para 12 meses",
+    "Paga-se 12 meses com 10% de desconto",
+    "Paga-se 6 meses e ganha 6",
+    "Paga-se R$ 26,90 uma única vez"
+   ],
+   "correta": 0,
+   "explicacao": "O plano anual é R$ 295,90, equivalente a 11 meses, parcelável em até 6x.",
+   "fonte": "bilh p.14-15"
+  },
+  {
+   "id": "bil-058",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Quantos ingressos o assinante Prime recebe por mês e qual a validade?",
+   "opcoes": [
+    "1 ingresso por mês, válido por 30 dias",
+    "2 ingressos por mês, cumulativos por 90 dias",
+    "4 ingressos por mês, válidos por 60 dias",
+    "2 ingressos por mês, que expiram no fim do mês"
+   ],
+   "correta": 1,
+   "explicacao": "São 2 ingressos por mês, cumulativos, com validade de 90 dias.",
+   "fonte": "bilh p.15"
+  },
+  {
+   "id": "bil-059",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Para que sessões os ingressos Prime NÃO valem?",
+   "opcoes": [
+    "Sessões de fim de semana",
+    "Filmes em 3D dublado",
+    "Shows, eventos especiais e sessões com preço diferenciado",
+    "Sessões noturnas"
+   ],
+   "correta": 2,
+   "explicacao": "Valem para qualquer filme/dia/horário, exceto shows e sessões especiais.",
+   "fonte": "bilh p.15, 52"
+  },
+  {
+   "id": "bil-060",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Qual o limite do Ingresso Prime 50%?",
+   "opcoes": [
+    "Até 2 por mês",
+    "Ilimitado",
+    "Até 4 por sessão",
+    "Até 8 ingressos por mês e 2 por sessão"
+   ],
+   "correta": 3,
+   "explicacao": "O desconto de 50% sobre a inteira do dia vale para até 8 por mês, 2 por sessão.",
+   "fonte": "bilh p.15, 52-53"
+  },
+  {
+   "id": "bil-061",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Como funciona o refil de pipoca do Prime?",
+   "opcoes": [
+    "1 refil por pipoca/combo, no mesmo saco, mesmo tamanho, no mesmo dia da compra",
+    "Um novo saco com pipoca maior, em qualquer dia",
+    "Refil válido por 30 dias",
+    "Refil apenas de pipoca pequena"
+   ],
+   "correta": 0,
+   "explicacao": "O refil é no mesmo saco, do mesmo tamanho e vale só no dia da compra.",
+   "fonte": "bilh p.15, 24, 54"
+  },
+  {
+   "id": "bil-062",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "O que a taxa de conveniência zerada do Prime abrange?",
+   "opcoes": [
+    "Compras no site Ingresso.com",
+    "Compra de ingressos online pelo site ou app da Moviecom",
+    "Produtos da bomboniere online",
+    "Compras na bilheteria"
+   ],
+   "correta": 1,
+   "explicacao": "Vale para ingressos no site/app Moviecom; no Ingresso.com a taxa continua.",
+   "fonte": "bilh p.16"
+  },
+  {
+   "id": "bil-063",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Em quanto tempo o assinante pode pedir reembolso por arrependimento?",
+   "opcoes": [
+    "30 dias",
+    "90 dias",
+    "7 dias",
+    "24 horas"
+   ],
+   "correta": 2,
+   "explicacao": "O período de arrependimento é de 7 dias.",
+   "fonte": "bilh p.22"
+  },
+  {
+   "id": "bil-064",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Cancelando por vontade própria o plano mensal, qual a carência para assinar de novo o mensal?",
+   "opcoes": [
+    "1 mês",
+    "6 meses",
+    "Não há carência",
+    "4 meses"
+   ],
+   "correta": 3,
+   "explicacao": "Há carência de 4 meses, salvo troca do mensal para o anual.",
+   "fonte": "bilh p.22, 50"
+  },
+  {
+   "id": "bil-065",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Se o pagamento da assinatura não for confirmado, o que o sistema faz?",
+   "opcoes": [
+    "Tenta cobrar automaticamente até 3 vezes",
+    "Cancela a assinatura imediatamente",
+    "Cobra uma multa",
+    "Pede ao cliente ir à bilheteria"
+   ],
+   "correta": 0,
+   "explicacao": "São até 3 tentativas automáticas de cobrança.",
+   "fonte": "bilh p.22, 49"
+  },
+  {
+   "id": "bil-066",
+   "tema": "Moviecom+ Prime",
+   "pergunta": "Como o assinante resgata ingresso Prime na bilheteria?",
+   "opcoes": [
+    "Mostra o e-mail de confirmação e paga normalmente",
+    "Informa o CPF; a atendente verifica o saldo de 'MMais Prime' e resgata para a sessão",
+    "Compra e pede o dinheiro de volta depois",
+    "Só pode resgatar online"
+   ],
+   "correta": 1,
+   "explicacao": "Presencialmente: CPF, conferência do saldo de ingressos MMais Prime e resgate para a sessão.",
+   "fonte": "bilh p.23"
+  },
+  {
+   "id": "bil-067",
+   "tema": "Convites e cortesias",
+   "pergunta": "Como é o convite verde?",
+   "opcoes": [
+    "Válido só em dias de semana",
+    "Aceito só em 2D",
+    "Convite do cinema aceito para qualquer filme e sessão, inclusive 3D, sem diferença em dinheiro",
+    "Permite completar a diferença em dinheiro"
+   ],
+   "correta": 2,
+   "explicacao": "Não é possível receber ou completar diferença em dinheiro em nenhum tipo de convite.",
+   "fonte": "bilh p.26"
+  },
+  {
+   "id": "bil-068",
+   "tema": "Convites e cortesias",
+   "pergunta": "O que fazer com o convite físico após a venda?",
+   "opcoes": [
+    "Devolver ao cliente",
+    "Jogar fora",
+    "Guardar na gaveta sem registro",
+    "Reter o convite, anotar na planilha (nome, RG/CPF, número) e enviar à gerência no fechamento"
+   ],
+   "correta": 3,
+   "explicacao": "O convite fica retido, registrado em planilha e enviado com o fechamento.",
+   "fonte": "bilh p.27"
+  },
+  {
+   "id": "bil-069",
+   "tema": "Convites e cortesias",
+   "pergunta": "Quem autoriza a emissão de cortesias?",
+   "opcoes": [
+    "A gerência",
+    "A atendente por conta própria",
+    "O cliente",
+    "O supervisor da bomboniere"
+   ],
+   "correta": 0,
+   "explicacao": "Cortesias só com autorização da gerência e registradas na planilha de convites e cortesias.",
+   "fonte": "bilh p.27"
+  },
+  {
+   "id": "bil-070",
+   "tema": "Convites e cortesias",
+   "pergunta": "Antes de recusar um convite de distribuidor, o que fazer?",
+   "opcoes": [
+    "Recusar logo",
+    "Consultar a pasta de promoções no armário da bilheteria e chamar a gerência em caso de divergência",
+    "Aceitar sem conferir",
+    "Pedir ao cliente comprar o ingresso"
+   ],
+   "correta": 1,
+   "explicacao": "A pasta contém promoções válidas e fotos dos convites aceitos.",
+   "fonte": "bilh p.27-28"
+  },
+  {
+   "id": "bil-071",
+   "tema": "Convites e cortesias",
+   "pergunta": "Qual o prefixo dos códigos do Convite Corporativo?",
+   "opcoes": [
+    "VC",
+    "MM",
+    "CP",
+    "CC"
+   ],
+   "correta": 2,
+   "explicacao": "Todos os códigos do convite corporativo começam com CP.",
+   "fonte": "bilh p.29"
+  },
+  {
+   "id": "bil-072",
+   "tema": "Convites e cortesias",
+   "pergunta": "O sistema não reconhece um código corporativo usado no mesmo dia da geração. O que fazer?",
+   "opcoes": [
+    "Recusar o código",
+    "Cobrar o ingresso",
+    "Pedir ao cliente voltar em 30 dias",
+    "Forçar o envio diário manualmente"
+   ],
+   "correta": 3,
+   "explicacao": "Para resolver, força-se o envio diário.",
+   "fonte": "bilh p.30"
+  },
+  {
+   "id": "bil-073",
+   "tema": "Convites e cortesias",
+   "pergunta": "Quanto custa o Vale Cinema de 8 ingressos para o público geral e para Blue/Black?",
+   "opcoes": [
+    "R$ 135 geral e R$ 115 para Blue e Black",
+    "R$ 115 geral e R$ 135 para Blue e Black",
+    "R$ 100 para todos",
+    "R$ 135 para todos"
+   ],
+   "correta": 0,
+   "explicacao": "O vale de 8 ingressos é R$ 135; Blue e Black pagam R$ 115.",
+   "fonte": "bilh p.32"
+  },
+  {
+   "id": "bil-074",
+   "tema": "Venda online",
+   "pergunta": "O que o cliente precisa apresentar para retirar na bilheteria um ingresso comprado online?",
+   "opcoes": [
+    "Só o e-mail de confirmação",
+    "Documento de identidade e o cartão de crédito usado na compra",
+    "Apenas o CPF",
+    "Nada, basta o nome"
+   ],
+   "correta": 1,
+   "explicacao": "Também se localiza a compra pelo botão Internet com ID da venda ou CPF.",
+   "fonte": "bilh p.33"
+  },
+  {
+   "id": "bil-075",
+   "tema": "Fechamento de caixa",
+   "pergunta": "Quando iniciar o fechamento do caixa?",
+   "opcoes": [
+    "Ao fim da última sessão",
+    "Quando acabar a fila",
+    "10 minutos após o início da última sessão",
+    "Uma hora antes da última sessão"
+   ],
+   "correta": 2,
+   "explicacao": "O fechamento começa 10 min após o início da última sessão.",
+   "fonte": "bilh p.34"
+  },
+  {
+   "id": "bil-076",
+   "tema": "Fechamento de caixa",
+   "pergunta": "No campo de cédulas do fechamento, o que digitar para 20 notas de R$ 10,00?",
+   "opcoes": [
+    "R$ 10,00",
+    "R$ 20,00",
+    "R$ 2.000,00",
+    "R$ 200,00"
+   ],
+   "correta": 3,
+   "explicacao": "Coloca-se o valor total em dinheiro de cada cédula.",
+   "fonte": "bilh p.34"
+  },
+  {
+   "id": "bil-077",
+   "tema": "Fechamento de caixa",
+   "pergunta": "Depois de organizar o dinheiro, qual o passo seguinte do fechamento?",
+   "opcoes": [
+    "Ligar para a gerência no ramal para informar o fechamento",
+    "Desligar o computador",
+    "Sair do sistema",
+    "Entregar a chave ao segurança"
+   ],
+   "correta": 0,
+   "explicacao": "A gerência confere e, se tudo certo, libera o fechamento.",
+   "fonte": "bilh p.34-35"
+  },
+  {
+   "id": "bil-078",
+   "tema": "Fechamento de caixa",
+   "pergunta": "Depois de encerrar o caixa no sistema, o que fazer antes de desligar o computador?",
+   "opcoes": [
+    "Desligar imediatamente",
+    "Ligar para a gerência e perguntar se os caixas já exportaram",
+    "Apagar os dados do dia",
+    "Reiniciar o sistema"
+   ],
+   "correta": 1,
+   "explicacao": "Só após confirmar a exportação se sai do sistema (Esc) e desliga.",
+   "fonte": "bilh p.36"
+  },
+  {
+   "id": "bil-079",
+   "tema": "Fechamento de caixa",
+   "pergunta": "O que mais é esperado ao final do expediente?",
+   "opcoes": [
+    "Deixar o material sobre o balcão",
+    "Levar o dinheiro para casa",
+    "Guardar materiais, manter o setor limpo e organizado e ir à gerência conferir os valores",
+    "Deixar a limpeza para o dia seguinte"
+   ],
+   "correta": 2,
+   "explicacao": "Guardar materiais, setor limpo e conferência direta com a gerência.",
+   "fonte": "bilh p.36"
+  },
+  {
+   "id": "pra-001",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Com que frequência máxima os utensílios em uso constante devem ser higienizados?",
+   "opcoes": [
+    "No máximo a cada 2 horas",
+    "No máximo a cada 6 horas",
+    "Só uma vez por turno",
+    "Apenas ao final do dia"
+   ],
+   "correta": 0,
+   "explicacao": "A higienização ocorre no início do trabalho, depois de cada uso e, se o uso for constante, no máximo a cada 2 horas.",
+   "fonte": "praticas p.14"
+  },
+  {
+   "id": "pra-002",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Quem faz a higienização dos reservatórios de água e com que frequência?",
+   "opcoes": [
+    "A equipe da bomboniere, toda semana",
+    "Empresa terceirizada contratada, semestralmente ou quando necessário",
+    "A gerência, uma vez por ano",
+    "O cliente, quando solicita"
+   ],
+   "correta": 1,
+   "explicacao": "A limpeza do reservatório é feita por empresa terceira, a cada seis meses ou sempre que necessário.",
+   "fonte": "praticas p.14"
+  },
+  {
+   "id": "pra-003",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Na limpeza do reservatório, depois de banhar o interior com solução de cloro, quanto tempo se deve aguardar?",
+   "opcoes": [
+    "5 minutos",
+    "2 horas",
+    "30 minutos",
+    "24 horas"
+   ],
+   "correta": 2,
+   "explicacao": "Após o banho com solução de cloro (500 mg/litro) aguarda-se 30 minutos antes de reabrir a entrada de água.",
+   "fonte": "praticas p.14"
+  },
+  {
+   "id": "pra-004",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Para escovar as paredes e o fundo do reservatório de água, o que deve ser usado?",
+   "opcoes": [
+    "Sabão em pó",
+    "Detergente neutro",
+    "Água sanitária pura",
+    "Apenas água e escova de fibra vegetal ou sintética"
+   ],
+   "correta": 3,
+   "explicacao": "Não se usa sabão, detergente ou outro produto nessa escovação, só água e escova.",
+   "fonte": "praticas p.14"
+  },
+  {
+   "id": "pra-005",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Qual regra vale para os materiais de limpeza?",
+   "opcoes": [
+    "Panos dos sanitários são separados dos usados nas áreas de produção, e não se usa esponja de aço nos utensílios",
+    "Um mesmo pano pode servir para sanitário e produção",
+    "Esponja de aço é indicada para os utensílios",
+    "Produtos de limpeza podem ficar sem identificação"
+   ],
+   "correta": 0,
+   "explicacao": "Os panos dos sanitários são separados, esponja de aço não é usada e os produtos devem estar identificados.",
+   "fonte": "praticas p.15"
+  },
+  {
+   "id": "pra-006",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Ao receber mercadorias, qual destes casos faz o produto ser rejeitado?",
+   "opcoes": [
+    "Embalagem limpa e íntegra",
+    "Lata amassada, estufada ou enferrujada",
+    "Validade dentro do prazo",
+    "Rótulo com lote e validade"
+   ],
+   "correta": 1,
+   "explicacao": "Latas amassadas, estufadas ou enferrujadas não são aceitas; embalagens devem estar íntegras e limpas.",
+   "fonte": "praticas p.16"
+  },
+  {
+   "id": "pra-007",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Se um produto recebido não atende aos requisitos, o que fazer?",
+   "opcoes": [
+    "Guardar junto com os demais e usar por último",
+    "Usar logo para não desperdiçar",
+    "Devolver imediatamente ou separar, identificar como devolução e guardar à parte",
+    "Jogar fora sem avisar"
+   ],
+   "correta": 2,
+   "explicacao": "O produto duvidoso é devolvido na hora ou separado e etiquetado como devolução, para evitar uso por engano.",
+   "fonte": "praticas p.16"
+  },
+  {
+   "id": "pra-008",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Até que temperatura devem ficar os alimentos refrigerados perecíveis, como a margarina?",
+   "opcoes": [
+    "Até 15ºC",
+    "Até 20ºC",
+    "Temperatura ambiente",
+    "Até 5ºC"
+   ],
+   "correta": 3,
+   "explicacao": "Perecíveis refrigerados ficam em temperatura de refrigeração, até 5ºC, até o momento do uso.",
+   "fonte": "praticas p.16"
+  },
+  {
+   "id": "pra-009",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Quando um alimento é retirado da embalagem original, o que deve constar na identificação?",
+   "opcoes": [
+    "Nome do produto, data de abertura e data de validade",
+    "Apenas o nome do funcionário",
+    "Somente o preço",
+    "Nada, basta fechar bem"
+   ],
+   "correta": 0,
+   "explicacao": "O alimento fica em saco/recipiente tampado, identificado com nome, data da abertura e validade.",
+   "fonte": "praticas p.16"
+  },
+  {
+   "id": "pra-010",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "O que significa PVPS?",
+   "opcoes": [
+    "Produto vendido por semana",
+    "Primeiro que vence é o primeiro que sai",
+    "Primeiro vendido, primeiro servido",
+    "Prazo de validade por selo"
+   ],
+   "correta": 1,
+   "explicacao": "No sistema PVPS os alimentos com menor prazo de validade são usados primeiro.",
+   "fonte": "praticas p.17"
+  },
+  {
+   "id": "pra-011",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Como devem ser armazenados os alimentos secos?",
+   "opcoes": [
+    "Direto no chão para facilitar",
+    "Dentro de caixas de papelão no chão",
+    "Em estantes, prateleiras ou estrados, sem contato direto com o piso",
+    "Junto dos produtos químicos de limpeza"
+   ],
+   "correta": 2,
+   "explicacao": "É preciso evitar contato com o piso e deixar espaço para circulação de ar e limpeza.",
+   "fonte": "praticas p.17"
+  },
+  {
+   "id": "pra-012",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Qual afirmação sobre produtos de limpeza e alimentos está correta?",
+   "opcoes": [
+    "Pode-se guardar o álcool junto ao milho",
+    "Sobras de sabão podem ir em potes de alimentos",
+    "Produtos de limpeza dispensam identificação quando fracionados",
+    "Alimentos nunca devem ser porcionados em embalagens de produtos de limpeza ou perfumaria"
+   ],
+   "correta": 3,
+   "explicacao": "Produtos químicos ficam nas embalagens originais ou, se fracionados, identificados, e separados dos alimentos.",
+   "fonte": "praticas p.17"
+  },
+  {
+   "id": "pra-013",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "O que é proibido entrar na área de armazenamento e manipulação?",
+   "opcoes": [
+    "Caixas de madeira e de papelão",
+    "Estrados plásticos",
+    "Prateleiras laváveis",
+    "Recipientes com tampa"
+   ],
+   "correta": 0,
+   "explicacao": "Madeira e papelão podem abrigar pragas e sujeira, por isso são proibidos nessas áreas.",
+   "fonte": "praticas p.17"
+  },
+  {
+   "id": "pra-014",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Qual a validade máxima de alimentos secos depois de abertos, se o fabricante não for mais restritivo?",
+   "opcoes": [
+    "7 dias",
+    "30 dias",
+    "90 dias",
+    "1 ano"
+   ],
+   "correta": 1,
+   "explicacao": "A empresa estabelece no máximo 30 dias após abertura, sem ultrapassar a validade do fabricante.",
+   "fonte": "praticas p.17"
+  },
+  {
+   "id": "pra-015",
+   "tema": "Pipoca e Venda",
+   "pergunta": "Qual é o único alimento preparado no estabelecimento, segundo o Manual de Boas Práticas?",
+   "opcoes": [
+    "Cachorro-quente",
+    "Pão de queijo",
+    "Pipoca",
+    "Nachos"
+   ],
+   "correta": 2,
+   "explicacao": "O manual diz que o único preparo realizado é a pipoca.",
+   "fonte": "praticas p.17"
+  },
+  {
+   "id": "pra-016",
+   "tema": "Pipoca e Venda",
+   "pergunta": "Quanto tempo a pipoca pronta e não vendida pode esperar antes de ser descartada?",
+   "opcoes": [
+    "2 horas",
+    "O dia inteiro",
+    "Até esfriar completamente",
+    "30 minutos após o preparo (e toda a do fim do dia)"
+   ],
+   "correta": 3,
+   "explicacao": "Sobra é a pipoca pronta não vendida: descartar em 30 minutos e também tudo que sobrar no fim do dia.",
+   "fonte": "praticas p.18"
+  },
+  {
+   "id": "pra-017",
+   "tema": "Pipoca e Venda",
+   "pergunta": "Como a pipoca deve ser servida ao cliente?",
+   "opcoes": [
+    "Na própria embalagem descartável",
+    "Em recipiente de casa",
+    "Com as mãos, direto no balcão",
+    "Em saco de papel reciclado"
+   ],
+   "correta": 0,
+   "explicacao": "A venda usa a embalagem descartável própria para servir a pipoca.",
+   "fonte": "praticas p.17-18"
+  },
+  {
+   "id": "pra-018",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Por quanto tempo no mínimo os registros dos formulários de controle são mantidos?",
+   "opcoes": [
+    "7 dias",
+    "30 dias",
+    "6 meses",
+    "1 ano"
+   ],
+   "correta": 1,
+   "explicacao": "Os registros são mantidos por período mínimo de 30 dias.",
+   "fonte": "praticas p.18"
+  },
+  {
+   "id": "pra-019",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Em qual destas situações é obrigatório lavar as mãos?",
+   "opcoes": [
+    "Somente ao fim do turno",
+    "Apenas antes do almoço",
+    "Depois de pegar em dinheiro",
+    "Só quando estiverem visivelmente sujas"
+   ],
+   "correta": 2,
+   "explicacao": "A lista inclui: antes de começar, ao trocar de atividade, após usar o banheiro, pegar em dinheiro, tossir/espirrar, comer, recolher lixo etc.",
+   "fonte": "praticas p.20"
+  },
+  {
+   "id": "pra-020",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Qual a sequência correta da higienização das mãos?",
+   "opcoes": [
+    "Molhar, secar no pano de prato, passar detergente",
+    "Só passar álcool e secar no uniforme",
+    "Detergente, enxaguar e secar no avental",
+    "Molhar, sabonete líquido anti-séptico, massagear, enxaguar, secar com papel toalha descartável não reciclado, descartar sem tocar a lixeira"
+   ],
+   "correta": 3,
+   "explicacao": "O papel é descartado em lixeira de abertura sem as mãos.",
+   "fonte": "praticas p.20"
+  },
+  {
+   "id": "pra-021",
+   "tema": "Higiene e Saúde",
+   "pergunta": "O que a estação de lavagem de mãos deve ter permanentemente?",
+   "opcoes": [
+    "Sabão bactericida, papel toalha descartável não reciclado e lixeira que abre sem as mãos",
+    "Detergente e pano de tecido",
+    "Apenas água",
+    "Álcool e toalha de pano"
+   ],
+   "correta": 0,
+   "explicacao": "Os colaboradores zelam pela conservação, limpeza e abastecimento da estação.",
+   "fonte": "praticas p.19"
+  },
+  {
+   "id": "pra-022",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Se um colaborador tem um ferimento ou infecção na pele, o que deve fazer?",
+   "opcoes": [
+    "Trabalhar normalmente sem avisar",
+    "Avisar o supervisor antes de começar, tratar o ferimento, cobrir com bandagem e proteger com luva de látex",
+    "Cobrir só com esparadrapo e ficar quieto",
+    "Esperar cicatrizar sem comunicar"
+   ],
+   "correta": 1,
+   "explicacao": "Qualquer problema de saúde deve ser comunicado ao supervisor e ao responsável técnico antes do trabalho.",
+   "fonte": "praticas p.21"
+  },
+  {
+   "id": "pra-023",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Em qual momento NÃO está listado para o exame médico do colaborador?",
+   "opcoes": [
+    "Na admissão",
+    "Na demissão",
+    "Ao tirar férias",
+    "No retorno ao trabalho"
+   ],
+   "correta": 2,
+   "explicacao": "Exames: admissão, demissão, periodicamente, retorno ao trabalho e alteração de função.",
+   "fonte": "praticas p.20-21"
+  },
+  {
+   "id": "pra-024",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Antes de limpar o bebedouro, o que fazer primeiro?",
+   "opcoes": [
+    "Encher o tanque de água quente",
+    "Aplicar água sanitária pura",
+    "Trocar o galão sem lavar",
+    "Desligar o interruptor e retirar o plugue da tomada"
+   ],
+   "correta": 3,
+   "explicacao": "Antes da limpeza desliga-se e tira-se da tomada; o galão também é lavado antes de colocar.",
+   "fonte": "praticas p.46"
+  },
+  {
+   "id": "pra-025",
+   "tema": "Limpeza e Higienização",
+   "pergunta": "Com que frequência é feita a manutenção do sistema de ar condicionado?",
+   "opcoes": [
+    "Anualmente ou antes, se necessário, por empresa terceirizada",
+    "Todo dia pelos funcionários",
+    "A cada 10 anos",
+    "Apenas quando quebra"
+   ],
+   "correta": 0,
+   "explicacao": "Também se coloca etiqueta com a data da última manutenção no aparelho.",
+   "fonte": "praticas p.48-49"
+  },
+  {
+   "id": "bom-001",
+   "tema": "Pragas",
+   "pergunta": "Quais são os \"3 A's\" que favorecem as pragas?",
+   "opcoes": [
+    "Ar, açúcar e armário",
+    "Água, alimento e abrigo",
+    "Água, ar e areia",
+    "Alimento, azeite e abafamento"
+   ],
+   "correta": 1,
+   "explicacao": "Para reduzir risco, evitam-se condições favoráveis: água, alimento e abrigo.",
+   "fonte": "bomb p.14"
+  },
+  {
+   "id": "bom-002",
+   "tema": "Pragas",
+   "pergunta": "Ao perceber sinal de praga, o que o colaborador deve fazer?",
+   "opcoes": [
+    "Aplicar veneno por conta própria",
+    "Esperar para ver se piora",
+    "Avisar imediatamente a gerência ou responsável técnico",
+    "Ignorar se for pouco"
+   ],
+   "correta": 2,
+   "explicacao": "Dedetização não é função do colaborador; a empresa especializada é chamada.",
+   "fonte": "bomb p.15"
+  },
+  {
+   "id": "bom-003",
+   "tema": "Pragas",
+   "pergunta": "Qual é o manejo correto do lixo?",
+   "opcoes": [
+    "Deixar acumular até o fim da semana",
+    "Lixeira aberta para facilitar",
+    "Trocar só quando transbordar",
+    "Lixeira com tampa e pedal, nunca deixada totalmente cheia nem de um dia para o outro, com limpeza diária"
+   ],
+   "correta": 3,
+   "explicacao": "Lixo acumulado atrai pragas.",
+   "fonte": "bomb p.14"
+  },
+  {
+   "id": "bom-004",
+   "tema": "Pragas",
+   "pergunta": "Qual destes é um sinal de infestação?",
+   "opcoes": [
+    "Fezes, embalagens roídas, trilhas de formigas ou sons em forros",
+    "Piso encerado",
+    "Luz acesa no balcão",
+    "Copos organizados"
+   ],
+   "correta": 0,
+   "explicacao": "Outros sinais: ovos, larvas, rachaduras, moscas constantes no lixo e ralos.",
+   "fonte": "bomb p.13-14"
+  },
+  {
+   "id": "bom-005",
+   "tema": "Pragas",
+   "pergunta": "O que ajuda a prevenir pragas ao final do expediente?",
+   "opcoes": [
+    "Deixar baldes cheios de água",
+    "Secar áreas molhadas e evitar água parada em baldes, pias e ralos",
+    "Deixar louça suja de molho na pia",
+    "Deixar pipoqueiras abertas"
+   ],
+   "correta": 1,
+   "explicacao": "Manter o ambiente seco, sem acúmulo de resíduos, louça suja ou alimentos descobertos.",
+   "fonte": "bomb p.14"
+  },
+  {
+   "id": "bom-006",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Quais são os sintomas mais comuns das DTA (doenças transmitidas por alimentos)?",
+   "opcoes": [
+    "Tosse seca e rouquidão",
+    "Dor nas costas apenas",
+    "Vômitos e diarreias",
+    "Sonolência apenas"
+   ],
+   "correta": 2,
+   "explicacao": "Podem ocorrer também dor abdominal, febre e dor de cabeça; para crianças, idosos e grávidas, as sequelas são graves.",
+   "fonte": "bomb p.16"
+  },
+  {
+   "id": "bom-007",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Qual item é PROIBIDO na higiene pessoal do manipulador?",
+   "opcoes": [
+    "Unhas curtas",
+    "Uniforme limpo",
+    "Guardar pertences no armário",
+    "Brincos, aliança, corrente, relógio, pulseira, perfume e falar ao celular"
+   ],
+   "correta": 3,
+   "explicacao": "As unhas devem ser curtas e sem esmalte, barba feita, e pertences no armário.",
+   "fonte": "bomb p.16"
+  },
+  {
+   "id": "bom-008",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Como lavar as mãos segundo o POP da bomboniere?",
+   "opcoes": [
+    "Com sabonete bactericida (nunca detergente) e secar com papel toalha branco (nunca reciclável)",
+    "Com detergente de louça e papel reciclado",
+    "Com álcool apenas, sem água",
+    "Com sabonete comum e pano"
+   ],
+   "correta": 0,
+   "explicacao": "Regras repetidas no manual: NÃO usar detergente e NÃO usar papel reciclável.",
+   "fonte": "bomb p.17"
+  },
+  {
+   "id": "bom-009",
+   "tema": "Higiene e Saúde",
+   "pergunta": "Sobre luvas descartáveis, o que está correto?",
+   "opcoes": [
+    "Substituem a lavagem das mãos",
+    "Não substituem a lavagem das mãos, e a troca deve ter a mesma frequência da lavagem",
+    "Podem ser usadas o dia inteiro sem troca",
+    "Dispensam higiene antes de colocar"
+   ],
+   "correta": 1,
+   "explicacao": "Lavar as mãos corretamente antes de colocar as luvas e trocar sempre que necessário.",
+   "fonte": "bomb p.18"
+  },
+  {
+   "id": "bom-010",
+   "tema": "Higiene e Saúde",
+   "pergunta": "O que deve ser evitado ao manipular alimentos?",
+   "opcoes": [
+    "Usar touca",
+    "Lavar as mãos",
+    "Falar, cantar, assobiar, tossir, comer, mexer com dinheiro e enxugar suor com as mãos ou panos",
+    "Usar uniforme limpo"
+   ],
+   "correta": 2,
+   "explicacao": "Também não experimentar alimentos com as mãos, nem se pentear ou assoar o nariz.",
+   "fonte": "bomb p.17"
+  },
+  {
+   "id": "bom-011",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "Como se organiza a geladeira?",
+   "opcoes": [
+    "Crus em cima, prontos embaixo",
+    "Tudo misturado",
+    "Leites embaixo e crus em cima",
+    "Em cima: prontos, leites e derivados; no meio: semiprontos; embaixo: crus e em descongelamento"
+   ],
+   "correta": 3,
+   "explicacao": "Produtos sempre protegidos e identificados.",
+   "fonte": "bomb p.19"
+  },
+  {
+   "id": "bom-012",
+   "tema": "Recebimento e Armazenamento",
+   "pergunta": "No estoque seco, o que é proibido?",
+   "opcoes": [
+    "Caixas de papelão, madeira, sacolas de mercado e guardar alimentos com produtos de limpeza",
+    "Prateleiras laváveis",
+    "Seguir o PVPS",
+    "Recipientes com tampa identificados"
+   ],
+   "correta": 0,
+   "explicacao": "Produtos também não ficam no chão e ficam afastados das paredes e do teto.",
+   "fonte": "bomb p.18"
+  },
+  {
+   "id": "bom-013",
+   "tema": "Abertura",
+   "pergunta": "Qual é o primeiro passo do procedimento diário da bomboniere?",
+   "opcoes": [
+    "Ligar a pipoqueira",
+    "Pegar o suprimento (valores) do dia com a gerência",
+    "Abrir as vendas direto",
+    "Contar o estoque do depósito"
+   ],
+   "correta": 1,
+   "explicacao": "Depois liga os computadores e confere o suprimento da vitrine do seu caixa.",
+   "fonte": "bomb p.2"
+  },
+  {
+   "id": "bom-014",
+   "tema": "Abertura",
+   "pergunta": "Se houver divergência na conferência do suprimento da vitrine do caixa, o que fazer?",
+   "opcoes": [
+    "Acertar sozinho no fim do turno",
+    "Ignorar",
+    "Comunicar a gerência",
+    "Pegar da gaveta de outro caixa"
+   ],
+   "correta": 2,
+   "explicacao": "A conferência é de responsabilidade do próprio caixa e divergências vão à gerência.",
+   "fonte": "bomb p.2"
+  },
+  {
+   "id": "bom-015",
+   "tema": "Abertura",
+   "pergunta": "Qual aplicativo é aberto no computador para vender na bomboniere?",
+   "opcoes": [
+    "CINE",
+    "Moviecom+",
+    "TICKET",
+    "BOMBO"
+   ],
+   "correta": 3,
+   "explicacao": "O aplicativo BOMBO fica na área de trabalho; entra-se com login e senha e clica-se em abrir caixa.",
+   "fonte": "bomb p.2-5"
+  },
+  {
+   "id": "bom-016",
+   "tema": "Abertura",
+   "pergunta": "Depois de abrir o caixa, qual desses cuidados faz parte da abertura?",
+   "opcoes": [
+    "Abrir armários, acender luzes, ver se precisa repor geladeira/vitrine/embalagens e conferir álcool em gel",
+    "Só ligar a TV",
+    "Desligar o ar condicionado",
+    "Guardar os copos no armário"
+   ],
+   "correta": 0,
+   "explicacao": "Também expor copos, sacos, canudos e luvas e organizar os materiais sobre a vitrine.",
+   "fonte": "bomb p.5"
+  },
+  {
+   "id": "bom-017",
+   "tema": "Abertura",
+   "pergunta": "Como deslocar produtos do estoque para o setor?",
+   "opcoes": [
+    "Carregando nos braços",
+    "Somente com o auxílio do carrinho disponível no setor",
+    "Com a ajuda dos clientes",
+    "Com qualquer carrinho emprestado"
+   ],
+   "correta": 1,
+   "explicacao": "Se faltar suprimento de pipoca ou refrigerante, solicitar abastecimento ao responsável do setor.",
+   "fonte": "bomb p.5"
+  },
+  {
+   "id": "bom-018",
+   "tema": "Pipoca",
+   "pergunta": "Qual a medida padrão para a pipoca salgada?",
+   "opcoes": [
+    "500 g de milho, 100 ml de óleo e 50 g de sal",
+    "2 kg de milho, 1 litro de óleo e 100 g de sal",
+    "1 kg de milho, 320 ml de óleo e 20 g de sal",
+    "1 kg de milho, 1 litro de óleo e sem sal"
+   ],
+   "correta": 2,
+   "explicacao": "O sal é medido com o medidor padrão.",
+   "fonte": "bomb p.5"
+  },
+  {
+   "id": "bom-019",
+   "tema": "Pipoca",
+   "pergunta": "Quando a panela da pipoqueira apitar, o que fazer?",
+   "opcoes": [
+    "Desligar tudo imediatamente",
+    "Abrir a tampa",
+    "Aumentar o fogo",
+    "Desligar a pipoqueira e deixar apenas o motor ligado"
+   ],
+   "correta": 3,
+   "explicacao": "Quando a pipoca parar de estourar, desliga-se o motor e despeja-se o produto.",
+   "fonte": "bomb p.5"
+  },
+  {
+   "id": "bom-020",
+   "tema": "Pipoca",
+   "pergunta": "Quais EPIs usar no preparo da pipoca e onde ficam?",
+   "opcoes": [
+    "Luva térmica e óculos de proteção, no armário embaixo da pipoqueira",
+    "Avental e touca, na gerência",
+    "Luvas de látex, na vitrine",
+    "Máscara e botas, no estoque"
+   ],
+   "correta": 0,
+   "explicacao": "Os cuidados no manuseio seguem o treinamento prévio.",
+   "fonte": "bomb p.5"
+  },
+  {
+   "id": "bom-021",
+   "tema": "Pipoca",
+   "pergunta": "O que se faz com a margarina durante o preparo da pipoca?",
+   "opcoes": [
+    "Misturar no milho cru",
+    "Colocar para esquentar, como cobertura extra",
+    "Guardar fora da geladeira",
+    "Usar no refrigerante"
+   ],
+   "correta": 1,
+   "explicacao": "Ela serve de cobertura extra e é aquecida durante o preparo.",
+   "fonte": "bomb p.5"
+  },
+  {
+   "id": "bom-022",
+   "tema": "Pipoca",
+   "pergunta": "Como a pipoca doce deve ser servida, e o que isso exige?",
+   "opcoes": [
+    "Quente; fazer só sob pedido",
+    "Fria; fazer só uma panela por vez",
+    "Fria; fazer bastante no início do expediente até completar a capacidade da pipoqueira",
+    "Morna; guardar no balcão"
+   ],
+   "correta": 2,
+   "explicacao": "Por ser servida fria, o ideal é preparar bastante logo no início.",
+   "fonte": "bomb p.6"
+  },
+  {
+   "id": "bom-023",
+   "tema": "Atendimento",
+   "pergunta": "Como iniciar o atendimento ao cliente?",
+   "opcoes": [
+    "Perguntando logo a forma de pagamento",
+    "Perguntando se quer manteiga",
+    "Esperando o cliente falar primeiro",
+    "Desejando Boa tarde ou Boa noite e perguntando se ele é Cliente Moviecom+"
+   ],
+   "correta": 3,
+   "explicacao": "Depois pergunta-se o pedido, sempre de maneira respeitosa.",
+   "fonte": "bomb p.6"
+  },
+  {
+   "id": "bom-024",
+   "tema": "Atendimento",
+   "pergunta": "Se o cliente pedir apenas pipoca ou chocolate, o que se deve fazer?",
+   "opcoes": [
+    "Perguntar se ele deseja algo para beber (e vice-versa)",
+    "Cobrar e encerrar",
+    "Oferecer só mais pipoca",
+    "Pedir que procure na vitrine"
+   ],
+   "correta": 0,
+   "explicacao": "É a oferta de complemento prevista no atendimento.",
+   "fonte": "bomb p.6"
+  },
+  {
+   "id": "bom-025",
+   "tema": "Atendimento",
+   "pergunta": "Quando se coloca manteiga na pipoca?",
+   "opcoes": [
+    "Sempre, em toda pipoca",
+    "Quando o cliente solicita; ao servir, pergunta-se se deseja",
+    "Nunca",
+    "Só na pipoca doce"
+   ],
+   "correta": 1,
+   "explicacao": "O sal de sabor fica no final do balcão para os clientes se servirem.",
+   "fonte": "bomb p.6"
+  },
+  {
+   "id": "bom-026",
+   "tema": "Atendimento",
+   "pergunta": "Quando se coloca duas pedras de gelo no copo de refrigerante?",
+   "opcoes": [
+    "Sempre, em qualquer copo",
+    "Nunca",
+    "Se o cliente pedir ou se o refrigerante estiver saindo quente",
+    "Só em copo grande"
+   ],
+   "correta": 2,
+   "explicacao": "É regra de atendimento do refrigerante.",
+   "fonte": "bomb p.6"
+  },
+  {
+   "id": "bom-027",
+   "tema": "Atendimento",
+   "pergunta": "Ao entregar o refrigerante, o que acompanha?",
+   "opcoes": [
+    "Só o copo",
+    "Quatro canudos",
+    "Dez guardanapos",
+    "Canudo, dois sachês de sal e um sachê de guardanapo"
+   ],
+   "correta": 3,
+   "explicacao": "Para pipoca grande, como a Jumbo, colocam-se 4 a 5 sachês de sal e 2 de guardanapo.",
+   "fonte": "bomb p.6"
+  },
+  {
+   "id": "bom-028",
+   "tema": "Vendas e Caixa",
+   "pergunta": "Qual a ordem correta entre pagamento e entrega do produto?",
+   "opcoes": [
+    "Finalizar o pagamento antes de entregar o produto",
+    "Entregar e cobrar depois",
+    "Entregar e pedir o pagamento no fim do filme",
+    "Tanto faz"
+   ],
+   "correta": 0,
+   "explicacao": "A regra é sempre finalizar o pagamento para depois entregar.",
+   "fonte": "bomb p.7"
+  },
+  {
+   "id": "bom-029",
+   "tema": "Vendas e Caixa",
+   "pergunta": "O que é o \"Combo\" no sistema?",
+   "opcoes": [
+    "Um tipo de pagamento",
+    "Compra de pipoca e refrigerante com desconto promocional",
+    "Um cancelamento",
+    "Uma sangria"
+   ],
+   "correta": 1,
+   "explicacao": "No campo Combo ficam os combos disponíveis para venda.",
+   "fonte": "bomb p.7"
+  },
+  {
+   "id": "bom-030",
+   "tema": "Vendas e Caixa",
+   "pergunta": "Qual forma de pagamento NÃO é aceita na bomboniere?",
+   "opcoes": [
+    "Cartão de débito Visa",
+    "Dinheiro",
+    "Vale Cultura",
+    "Cartão de crédito"
+   ],
+   "correta": 2,
+   "explicacao": "O manual lembra: na Bombo não aceitamos o Vale Cultura.",
+   "fonte": "bomb p.9"
+  },
+  {
+   "id": "bom-031",
+   "tema": "Vendas e Caixa",
+   "pergunta": "Por que é importante não confundir as bombonieres/setores no lançamento?",
+   "opcoes": [
+    "Para o cliente pagar menos",
+    "Porque o preço muda",
+    "Para a pipoca sair mais rápido",
+    "Para facilitar a conferência de estoque pelos encarregados"
+   ],
+   "correta": 3,
+   "explicacao": "Os produtos são separados por setor e não devem ser confundidos.",
+   "fonte": "bomb p.7"
+  },
+  {
+   "id": "bom-032",
+   "tema": "Vendas e Caixa",
+   "pergunta": "Se ocorrer erro de lançamento antes de fechar a venda, o que fazer?",
+   "opcoes": [
+    "Cancelar o item seguindo os passos do sistema",
+    "Fechar a venda e devolver o dinheiro por fora",
+    "Entregar o produto errado mesmo assim",
+    "Chamar o cliente de volta no dia seguinte"
+   ],
+   "correta": 0,
+   "explicacao": "O manual indica o cancelamento de item antes de fechar a venda.",
+   "fonte": "bomb p.7-8"
+  },
+  {
+   "id": "bom-033",
+   "tema": "Fechamento",
+   "pergunta": "No fechamento em papel, como se registra o dinheiro?",
+   "opcoes": [
+    "Só o total geral estimado",
+    "Valor total por tipo de cédula (ex.: 20 notas de R$ 10 = R$ 200)",
+    "Somente as moedas",
+    "Somente as notas de R$ 100"
+   ],
+   "correta": 1,
+   "explicacao": "O modelo tem nome, caixa, data, cédulas, moedas, subtotal e voucher; depois transcreve-se para o computador.",
+   "fonte": "bomb p.9-10"
+  },
+  {
+   "id": "bom-034",
+   "tema": "Fechamento",
+   "pergunta": "Ao fim do expediente, o que fazer com o troco?",
+   "opcoes": [
+    "Guardar no armário",
+    "Levar para casa",
+    "Levar à gerência para conferência geral",
+    "Deixar no caixa aberto"
+   ],
+   "correta": 2,
+   "explicacao": "É parte do fechamento da bomboniere.",
+   "fonte": "bomb p.12"
+  },
+  {
+   "id": "bom-035",
+   "tema": "Fechamento",
+   "pergunta": "O que fazer com as panelas no final do dia?",
+   "opcoes": [
+    "Guardar sujas no armário",
+    "Lavar com esponja de aço",
+    "Deixar secando sem lavar",
+    "Deixar de molho para facilitar a limpeza do pessoal da faxina no dia seguinte"
+   ],
+   "correta": 3,
+   "explicacao": "Também guardar produtos expostos, trancar armários, limpar vitrines e repor a geladeira.",
+   "fonte": "bomb p.12"
+  },
+  {
+   "id": "bom-036",
+   "tema": "Fechamento",
+   "pergunta": "Qual é uma tarefa do fechamento da bomboniere?",
+   "opcoes": [
+    "Não deixar resíduos de alimentos espalhados, guardar produtos, trancar armários e limpar vitrines",
+    "Deixar tudo exposto para o dia seguinte",
+    "Deixar armários abertos",
+    "Desligar a geladeira"
+   ],
+   "correta": 0,
+   "explicacao": "Manter o local organizado contribui com a rotina do próximo turno.",
+   "fonte": "bomb p.12"
+  },
+  {
+   "id": "bom-037",
+   "tema": "Estoque",
+   "pergunta": "No recebimento de embalagens, em quantos dias úteis se conferem as unidades de cada caixa?",
+   "opcoes": [
+    "No mesmo minuto, sem conferir depois",
+    "Até 7 dias úteis",
+    "Até 30 dias",
+    "Só no fim do mês"
+   ],
+   "correta": 1,
+   "explicacao": "Itens faltantes ou danificados são comunicados ao responsável por e-mail (rotina dos líderes).",
+   "fonte": "bomb p.12"
+  },
+  {
+   "id": "con-001",
+   "tema": "Conduta",
+   "pergunta": "Onde deve ficar o celular durante a jornada de trabalho?",
+   "opcoes": [
+    "No bolso do uniforme",
+    "Carregando no balcão",
+    "No armário, com os pertences pessoais",
+    "Sobre a vitrine"
+   ],
+   "correta": 2,
+   "explicacao": "Em emergência, comunica-se a necessidade de mantê-lo consigo; também não pode carregar o celular no cinema.",
+   "fonte": "conduta p.5"
+  },
+  {
+   "id": "con-002",
+   "tema": "Conduta",
+   "pergunta": "Qual destas ações é proibida?",
+   "opcoes": [
+    "Registrar o próprio ponto",
+    "Conferir a escala",
+    "Pedir segunda via do crachá",
+    "Marcar o ponto para o colega de trabalho"
+   ],
+   "correta": 3,
+   "explicacao": "O registro do ponto deve ser feito pelo próprio colaborador.",
+   "fonte": "conduta p.4"
+  },
+  {
+   "id": "con-003",
+   "tema": "Conduta",
+   "pergunta": "Quanto tempo se tem para trocar de uniforme na entrada e na saída?",
+   "opcoes": [
+    "10 minutos em cada",
+    "30 minutos",
+    "2 minutos",
+    "Não há prazo"
+   ],
+   "correta": 0,
+   "explicacao": "Na entrada: registra o ponto, troca o uniforme e inicia. Na saída: retira o uniforme e registra o ponto.",
+   "fonte": "conduta p.5"
+  },
+  {
+   "id": "con-004",
+   "tema": "Conduta",
+   "pergunta": "Pode-se usar o uniforme fora da empresa?",
+   "opcoes": [
+    "Sim, em momentos de lazer",
+    "Não, só no ambiente de trabalho",
+    "Sim, no trajeto apenas",
+    "Sim, aos fins de semana"
+   ],
+   "correta": 1,
+   "explicacao": "O uniforme é limpo e usado somente no ambiente de trabalho.",
+   "fonte": "conduta p.3-5"
+  },
+  {
+   "id": "con-005",
+   "tema": "Conduta",
+   "pergunta": "Se o crachá for perdido ou danificado, o que fazer?",
+   "opcoes": [
+    "Usar sem crachá",
+    "Pegar o de um colega",
+    "Comunicar o superior para solicitar a segunda via",
+    "Ignorar"
+   ],
+   "correta": 2,
+   "explicacao": "O crachá deve ficar visível e em perfeito estado durante o horário de trabalho.",
+   "fonte": "conduta p.3"
+  },
+  {
+   "id": "con-006",
+   "tema": "Conduta",
+   "pergunta": "Como funciona a troca de folga com colega?",
+   "opcoes": [
+    "Pode ser combinada entre os dois",
+    "Basta avisar por mensagem",
+    "Livre aos fins de semana",
+    "Só pode ocorrer com autorização expressa"
+   ],
+   "correta": 3,
+   "explicacao": "Trocar folga sem autorização expressa é proibido.",
+   "fonte": "conduta p.4"
+  },
+  {
+   "id": "con-007",
+   "tema": "Conduta",
+   "pergunta": "Em relação ao atestado médico, o que está correto?",
+   "opcoes": [
+    "Avisar a gerência imediatamente, enviar digitalizado e entregar o original no retorno",
+    "Entregar só depois de 30 dias",
+    "Basta avisar um colega",
+    "Atestado de horas abona o dia inteiro"
+   ],
+   "correta": 0,
+   "explicacao": "Atestado de horas não abona o dia; atestado falso é crime e motivo de justa causa.",
+   "fonte": "conduta p.9"
+  },
+  {
+   "id": "con-008",
+   "tema": "Conduta",
+   "pergunta": "Em caso de acidente de trabalho ou no trajeto casa-trabalho, o que fazer?",
+   "opcoes": [
+    "Esperar o fim do turno",
+    "Comunicar o gerente imediatamente",
+    "Resolver sozinho",
+    "Avisar só se houver afastamento"
+   ],
+   "correta": 1,
+   "explicacao": "Vale para trabalho-residência e residência-trabalho.",
+   "fonte": "conduta p.10"
+  },
+  {
+   "id": "con-009",
+   "tema": "Conduta",
+   "pergunta": "Qual ação é considerada falta gravíssima, com dispensa por justa causa?",
+   "opcoes": [
+    "Chegar 5 minutos adiantado",
+    "Pedir folga",
+    "Apropriar-se de valores ou bens da empresa, colegas ou clientes",
+    "Conferir o suprimento"
+   ],
+   "correta": 2,
+   "explicacao": "Quem se apropria indevidamente também deve ressarcir quem lesou.",
+   "fonte": "conduta p.4"
+  },
+  {
+   "id": "con-010",
+   "tema": "Conduta",
+   "pergunta": "Durante a jornada, o que é proibido em relação a redes e programas?",
+   "opcoes": [
+    "Consultar a escala",
+    "Usar o sistema BOMBO",
+    "Falar com a liderança",
+    "Acessar redes sociais e usar o Moviecom+ durante a jornada"
+   ],
+   "correta": 3,
+   "explicacao": "Também é proibido acessar sites não permitidos sem autorização.",
+   "fonte": "conduta p.4-5"
+  },
+  {
+   "id": "con-011",
+   "tema": "Conduta",
+   "pergunta": "O que se deve fazer ao ver uma ação que fere os princípios da empresa?",
+   "opcoes": [
+    "Informar a liderança imediata ou a supervisão",
+    "Ignorar",
+    "Postar nas redes sociais",
+    "Resolver por conta própria"
+   ],
+   "correta": 0,
+   "explicacao": "Há também o canal de ouvidoria, que garante confidencialidade.",
+   "fonte": "conduta p.5"
+  },
+  {
+   "id": "con-012",
+   "tema": "Conduta",
+   "pergunta": "Quem é responsável por conferir a escala de trabalho?",
+   "opcoes": [
+    "Apenas a gerência",
+    "O próprio colaborador",
+    "O cliente",
+    "O RH sempre"
+   ],
+   "correta": 1,
+   "explicacao": "A liderança elabora e confere a escala diária, mas conferi-la também é responsabilidade do colaborador.",
+   "fonte": "conduta p.5-6"
+  },
+  {
+   "id": "vin-001",
+   "tema": "Empresa",
+   "pergunta": "Qual é a escala de trabalho informada nas boas-vindas?",
+   "opcoes": [
+    "6x2",
+    "12x36",
+    "5x1",
+    "4x2"
+   ],
+   "correta": 2,
+   "explicacao": "Extras somente com autorização do líder e mediante escala.",
+   "fonte": "vindas p.14"
+  },
+  {
+   "id": "vin-002",
+   "tema": "Empresa",
+   "pergunta": "Até quando é pago o VR (vale-refeição)?",
+   "opcoes": [
+    "Todo dia 5",
+    "Só no fim de ano",
+    "Na primeira semana do mês",
+    "Antes do dia 30 de cada mês"
+   ],
+   "correta": 3,
+   "explicacao": "O vale-refeição (VR) é pago antes do dia 30 de cada mês.",
+   "fonte": "vindas p.15"
+  },
+  {
+   "id": "vin-003",
+   "tema": "Empresa",
+   "pergunta": "Quais são as datas das parcelas do 13º salário?",
+   "opcoes": [
+    "1ª parcela em 30/11 e 2ª em 20/12",
+    "1ª em 15/10 e 2ª em 10/12",
+    "As duas em janeiro",
+    "1ª em 20/12 e 2ª em 30/11"
+   ],
+   "correta": 0,
+   "explicacao": "Informado nas políticas da empresa.",
+   "fonte": "vindas p.15"
+  },
+  {
+   "id": "vin-004",
+   "tema": "Empresa",
+   "pergunta": "Qual é o contrato de experiência informado?",
+   "opcoes": [
+    "30 dias + 30 dias",
+    "45 dias + 45 dias",
+    "90 dias seguidos sem prorrogação",
+    "6 meses"
+   ],
+   "correta": 1,
+   "explicacao": "Consta nas políticas da empresa.",
+   "fonte": "vindas p.16"
+  },
+  {
+   "id": "vin-005",
+   "tema": "Empresa",
+   "pergunta": "Como o clube de vantagens da Moviecom é chamado hoje?",
+   "opcoes": [
+    "Moviecom Pass",
+    "Cine Club",
+    "Moviecom+ (antes eZip)",
+    "CinePontos"
+   ],
+   "correta": 2,
+   "explicacao": "Com ele compra-se ingresso mais barato, acumulam-se pontos e trocam-se por prêmios.",
+   "fonte": "vindas p.7"
+  },
+  {
+   "id": "vin-006",
+   "tema": "Empresa",
+   "pergunta": "O que fazer em caso de atraso ou imprevisto?",
+   "opcoes": [
+    "Só chegar quando puder",
+    "Avisar no dia seguinte",
+    "Pedir a um cliente",
+    "Avisar à gerência sempre que houver imprevistos"
+   ],
+   "correta": 3,
+   "explicacao": "Atestados: avisar a gerência, enviar pelo whats e entregar o original no retorno.",
+   "fonte": "vindas p.14"
+  }
+ ],
+ "cards": [
+  {
+   "tema": "Abertura de caixa",
+   "titulo": "Rotina diária de abertura",
+   "pontos": [
+    "Pegar suprimento (troco) e chaves da bilheteria com a gerência",
+    "Ligar computadores e verificar bobinas das impressoras dos caixas e totens",
+    "Conferir o suprimento: diferença = avisar a gerência na hora",
+    "Dinheiro separado por espécie e valor no separador de notas",
+    "Abrir o atalho Bilheteria 01 a 04, usuário e senha; conferir a data",
+    "Lançar suprimento com descrição 'abertura de caixa'",
+    "Verificar TVs de informação e se as Unifilas estão organizadas"
+   ],
+   "fonte": "bilh p.2-5"
+  },
+  {
+   "tema": "Abertura de caixa",
+   "titulo": "Carimbos da bilheteria",
+   "pontos": [
+    "AVISADO: sala/filme com eventualidade (ex.: ar condicionado em manutenção) e cliente ciente quer assistir",
+    "AVISADO também quando o cliente não apresenta documento na bilheteria (exigido na portaria)",
+    "MEIA ENTRADA – apresentar documento: em toda venda de meia"
+   ],
+   "fonte": "bilh p.3"
+  },
+  {
+   "tema": "Atendimento",
+   "titulo": "Roteiro da venda de ingresso",
+   "pontos": [
+    "Saudar (Boa Tarde/Boa Noite) e perguntar se é cliente Moviecom+",
+    "Se for, pedir identidade e o cliente digita o CPF na maquineta",
+    "Perguntar filme, horário e quantidade; reforçar 2D/3D e dublado/legendado",
+    "Meia-entrada: avisar que o comprovante será exigido na portaria",
+    "Conferir dia, filme e horário; informar o valor total",
+    "Escolher poltronas; escolher forma de pagamento",
+    "Entregar bilhetes, comprovante e troco juntos (e extrato M+ se houver)",
+    "Agradecer, desejar bom filme e chamar o próximo"
+   ],
+   "fonte": "bilh p.5-11"
+  },
+  {
+   "tema": "Atendimento",
+   "titulo": "Mapa de poltronas",
+   "pontos": [
+    "Verdes = disponíveis; cinzas = ocupadas",
+    "Colunas numeradas, linhas com letras",
+    "Há poltronas reservadas a deficiente físico e obeso, com símbolo",
+    "Salas Stadium; poltronas Love Seat com braço reclinável"
+   ],
+   "fonte": "bilh p.9"
+  },
+  {
+   "tema": "Meia-entrada",
+   "titulo": "Quem tem direito e que documento apresentar",
+   "pontos": [
+    "Menores de 12 anos: identidade ou certidão de nascimento",
+    "Sênior (mais de 60 anos): identidade ou certidão; usar bom senso",
+    "Professores (rede estadual ou municipal): holerite do mês atual ou crachá",
+    "Estudantes: documento da instituição (boleto, declaração, boletim, carteirinha), válido no ano letivo ou 1 ano da emissão; faculdade, semestral",
+    "Vale todos os dias; comprovante é conferido na portaria"
+   ],
+   "fonte": "bilh p.6-7"
+  },
+  {
+   "tema": "Classificação indicativa",
+   "titulo": "Regras por classificação",
+   "pontos": [
+    "Livre: menores de 10 anos com maior de 18",
+    "10, 12, 14 e 16 anos: menores dessa idade só com pais/responsáveis e autorização (Anexo 3)",
+    "18 anos: apenas com 18 completos",
+    "Todos devem portar documento de identidade oficial",
+    "Irregularidade: exigência do Conselho Tutelar (Portaria 1100/2006, Min. da Justiça)"
+   ],
+   "fonte": "bilh p.7-8"
+  },
+  {
+   "tema": "Situações especiais",
+   "titulo": "Cliente exaltado ou sem documento",
+   "pontos": [
+    "Não discutir e chamar a gerência",
+    "Explicar que os documentos serão solicitados na portaria",
+    "Sem documento na bilheteria: vender com carimbo AVISADO, se o cliente concordar"
+   ],
+   "fonte": "bilh p.3, 8"
+  },
+  {
+   "tema": "Formas de pagamento",
+   "titulo": "Dinheiro, cartão e cheque",
+   "pontos": [
+    "Dinheiro: o sistema mostra o troco",
+    "Valor insuficiente: o sistema não finaliza e mostra o que falta",
+    "Cheque: somente no valor exato da compra",
+    "Entregar comprovante do cartão junto com bilhetes"
+   ],
+   "fonte": "bilh p.10-11"
+  },
+  {
+   "tema": "Moviecom+",
+   "titulo": "Estrelas: como ganhar",
+   "pontos": [
+    "1 estrela no cadastro",
+    "1 estrela por sessão (Prime: 2), mesmo com vários ingressos",
+    "Promoções podem dar estrelas extras",
+    "Não pontuam: convite, cortesia, convite legal, ingresso grátis, trocas por estrelas",
+    "Cliente deve se identificar com CPF e, se pedido, documento com foto"
+   ],
+   "fonte": "bilh p.12, 42"
+  },
+  {
+   "tema": "Moviecom+",
+   "titulo": "Níveis e metas",
+   "pontos": [
+    "Boas-Vindas: entrada gratuita; 8 estrelas em 12 meses para Blue",
+    "Blue: 12 estrelas em 12 meses para Black; senão volta ao Boas-Vindas",
+    "Black: 20 estrelas em 12 meses para manter; senão volta ao Blue",
+    "Prime: assinatura paga",
+    "12 estrelas = ingresso grátis (60 dias); aniversário = ingresso grátis (30 dias)"
+   ],
+   "fonte": "bilh p.13-14"
+  },
+  {
+   "tema": "Moviecom+",
+   "titulo": "Benefícios por nível",
+   "pontos": [
+    "Blue: ingresso MMais Blue e descontos selecionados na bomboniere",
+    "Black: MMais Black (desconto maior), Pipoca a Mais, descontos maiores",
+    "Prime: 2 ingressos/mês (90 dias), 2 estrelas, 2 ingressos de aniversário, Prime 50%, refil, taxa zero online, porção adicional"
+   ],
+   "fonte": "bilh p.13-17"
+  },
+  {
+   "tema": "Moviecom+ Prime",
+   "titulo": "Planos e regras da assinatura",
+   "pontos": [
+    "Mensal: R$ 26,90 (promocional de lançamento)",
+    "Anual: R$ 295,90 (equivale a 11 meses), parcelável em até 6x",
+    "Arrependimento: 7 dias",
+    "Carência de 4 meses para novo mensal após cancelamento voluntário",
+    "Pagamento falho: até 3 tentativas automáticas",
+    "Cancelamento pelo app/site: perfil, Minhas assinaturas, Cancelar assinatura"
+   ],
+   "fonte": "bilh p.14-22"
+  },
+  {
+   "tema": "Moviecom+ Prime",
+   "titulo": "Como resgatar benefícios na bilheteria",
+   "pontos": [
+    "Ingresso Prime: CPF, conferir saldo 'MMais Prime', resgatar na sessão e emitir normalmente",
+    "Ingresso grátis (12 estrelas ou aniversário): identificar qual está disponível e resgatar",
+    "Ingresso Prime 50%: selecionar o tipo 'Ingresso Prime 50%'",
+    "Refil: na bomboniere, com comprovante e CPF; mesmo saco, mesmo dia"
+   ],
+   "fonte": "bilh p.23-24"
+  },
+  {
+   "tema": "Moviecom+ Prime",
+   "titulo": "Como oferecer o Prime",
+   "pontos": [
+    "Citar: 2 ingressos por mês por R$ 26,90",
+    "Indicar a clientes frequentes e que vão acompanhados",
+    "Lembrar do 50% em até 8 ingressos por mês"
+   ],
+   "fonte": "bilh p.24"
+  },
+  {
+   "tema": "Convites e cortesias",
+   "titulo": "Convite verde e cortesias",
+   "pontos": [
+    "Convite verde: aceito em qualquer filme/sessão, inclusive 3D; sem diferença em dinheiro",
+    "Selecionar filme/horário, digitar número do convite e usar F12 Fechamento",
+    "Bilhete sai sem valor financeiro; convite fica retido e registrado em planilha",
+    "Cortesia: só com autorização da gerência, registrada ao fim do dia",
+    "Convites de distribuidor: consultar a pasta no armário e chamar a gerência"
+   ],
+   "fonte": "bilh p.26-28"
+  },
+  {
+   "tema": "Convites e cortesias",
+   "titulo": "Convite corporativo e digital",
+   "pontos": [
+    "Dois tipos: só ingresso ou ingresso + combo",
+    "Códigos com prefixo CP; usados no site ou na bilheteria",
+    "Combo: cliente informa CPF na bomboniere",
+    "Sessão cancelada: orientar contato com Velox ou SAC",
+    "Código não reconhecido no mesmo dia: forçar envio diário",
+    "Convite digital: códigos enviados mensalmente pela matriz, trocados no site, app ou bilheteria"
+   ],
+   "fonte": "bilh p.28-31"
+  },
+  {
+   "tema": "Eventos e ações",
+   "titulo": "Vale Cinema, Semana do Cinema e Projeto Escola",
+   "pontos": [
+    "Vale Cinema: 8 ingressos por R$ 135 (Blue e Black R$ 115); código liberado na bilheteria",
+    "Semana do Cinema: meses e valores reduzidos definidos com entidades do setor",
+    "Projeto Escola: alunos de ensino fundamental e médio; combos escola com pipoca e bebida; valores podem variar"
+   ],
+   "fonte": "bilh p.31-33"
+  },
+  {
+   "tema": "Venda online",
+   "titulo": "Retirada de ingresso comprado online",
+   "pontos": [
+    "Retirar em qualquer bilheteria, atendimento preferencial",
+    "Botão Internet: buscar por ID da venda ou CPF",
+    "Exigir documento de identidade e cartão usado na compra",
+    "Site operado pela Velox Tickets, com taxa de conveniência"
+   ],
+   "fonte": "bilh p.33"
+  },
+  {
+   "tema": "Fechamento de caixa",
+   "titulo": "Passo a passo do fechamento",
+   "pontos": [
+    "Iniciar 10 minutos após o começo da última sessão",
+    "Separar valores por cédula/espécie",
+    "Ligar para a gerência no ramal; ela confere e libera",
+    "Transcrever o papel para o sistema e encerrar o caixa",
+    "Ligar de novo e perguntar se já exportaram; só então Esc e desligar",
+    "Guardar materiais, setor limpo, ir à gerência conferir valores"
+   ],
+   "fonte": "bilh p.34-36"
+  },
+  {
+   "tema": "Conduta",
+   "titulo": "O que é proibido",
+   "pontos": [
+    "Marcar ponto para colega",
+    "Trocar folga sem autorização expressa",
+    "Usar celular na jornada (fica no armário)",
+    "Redes sociais e Moviecom+ durante a jornada",
+    "Usar o uniforme fora da empresa",
+    "Ausentar-se do setor sem autorização do líder",
+    "Apropriar-se de valores ou bens (justa causa)",
+    "Assédio, discriminação e agressão"
+   ],
+   "fonte": "conduta p.4-5"
+  },
+  {
+   "tema": "Conduta",
+   "titulo": "Jornada e ponto",
+   "pontos": [
+    "Registrar o ponto você mesmo: entrada, saída, intervalos e sempre que sair da empresa",
+    "Troca de uniforme: 10 minutos na entrada e 10 na saída",
+    "Conferir a escala",
+    "Atrasos e ausências: avisar a liderança na hora"
+   ],
+   "fonte": "conduta p.5-6"
+  },
+  {
+   "tema": "Conduta",
+   "titulo": "Atestado médico",
+   "pontos": [
+    "Avisar a gerência imediatamente e enviar digitalizado",
+    "Entregar o original no retorno, com carimbo e assinatura",
+    "Atestado de horas não abona o dia",
+    "Atestado falso é crime e justa causa",
+    "Acompanhante: só filhos menores, cônjuge ou pais idosos"
+   ],
+   "fonte": "conduta p.9"
+  },
+  {
+   "tema": "Higiene",
+   "titulo": "Quando lavar as mãos",
+   "pontos": [
+    "Ao chegar e antes de manipular alimento",
+    "Ao trocar de atividade",
+    "Depois de usar o banheiro",
+    "Depois de pegar em dinheiro",
+    "Depois de tossir, espirrar ou assoar o nariz",
+    "Depois de comer ou fumar e de recolher lixo",
+    "Ao interromper um serviço"
+   ],
+   "fonte": "praticas p.20; bomb p.16-17"
+  },
+  {
+   "tema": "Higiene",
+   "titulo": "Como lavar as mãos",
+   "pontos": [
+    "Molhar mãos e antebraços",
+    "Sabonete líquido anti-séptico (nunca detergente)",
+    "Massagear e enxaguar bem",
+    "Secar com papel toalha branco não reciclado",
+    "Descartar sem tocar a lixeira"
+   ],
+   "fonte": "praticas p.20; bomb p.17"
+  },
+  {
+   "tema": "Higiene",
+   "titulo": "Higiene pessoal",
+   "pontos": [
+    "Unhas curtas e sem esmalte",
+    "Barba feita",
+    "Uniforme limpo",
+    "Sem brincos, aliança, corrente, relógio, pulseira e perfume",
+    "Sem falar ao celular",
+    "Pertences no armário"
+   ],
+   "fonte": "bomb p.16"
+  },
+  {
+   "tema": "Pipoca",
+   "titulo": "Pipoca salgada: medidas",
+   "pontos": [
+    "1 kg de milho",
+    "320 ml de óleo",
+    "20 g de sal (medidor padrão)",
+    "Apitou: desligar a pipoqueira, deixar só o motor",
+    "Parou de estourar: desligar o motor e despejar",
+    "EPIs: luva térmica e óculos de proteção"
+   ],
+   "fonte": "bomb p.5"
+  },
+  {
+   "tema": "Pipoca",
+   "titulo": "Pipoca doce e sobras",
+   "pontos": [
+    "Serve-se fria",
+    "Fazer bastante no início do expediente",
+    "Pipoca pronta não vendida: descartar em 30 minutos",
+    "Toda pipoca do fim do dia também é descartada"
+   ],
+   "fonte": "bomb p.6; praticas p.18"
+  },
+  {
+   "tema": "Atendimento",
+   "titulo": "Roteiro no balcão",
+   "pontos": [
+    "Boa tarde/Boa noite",
+    "Perguntar se é Cliente Moviecom+",
+    "Perguntar o pedido, com respeito",
+    "Oferecer bebida (se só pediu pipoca/doce) ou vice-versa",
+    "Perguntar se quer manteiga",
+    "Refrigerante: canudo, 2 sachês de sal, 1 de guardanapo",
+    "Receber o pagamento antes de entregar"
+   ],
+   "fonte": "bomb p.6-7"
+  },
+  {
+   "tema": "Fechamento",
+   "titulo": "Fim do expediente",
+   "pontos": [
+    "Não deixar resíduos de alimentos espalhados",
+    "Guardar produtos expostos e trancar armários",
+    "Limpar vitrines e repor a geladeira",
+    "Panelas de molho",
+    "Levar o troco à gerência",
+    "Fechar o caixa: conferir cédulas e lançar no sistema"
+   ],
+   "fonte": "bomb p.9-12"
+  },
+  {
+   "tema": "Armazenamento",
+   "titulo": "Armazenar com segurança",
+   "pontos": [
+    "PVPS: primeiro que vence, primeiro que sai",
+    "Nada no chão; prateleiras laváveis",
+    "Proibido caixa de papelão e madeira",
+    "Aberto: recipiente tampado com nome, data de abertura e validade",
+    "Produtos de limpeza separados dos alimentos",
+    "Refrigerados até 5ºC"
+   ],
+   "fonte": "praticas p.16-17; bomb p.18-19"
+  },
+  {
+   "tema": "Pragas",
+   "titulo": "Prevenção de pragas",
+   "pontos": [
+    "Evitar água, alimento e abrigo",
+    "Lixeira com tampa e pedal, esvaziada diariamente",
+    "Manter pipoqueiras fechadas e alimentos cobertos",
+    "Secar áreas molhadas no fim do dia",
+    "Sinal de praga: avisar a gerência na hora",
+    "Dedetização não é função do colaborador"
+   ],
+   "fonte": "bomb p.13-15"
+  },
+  {
+   "tema": "Empresa",
+   "titulo": "Políticas básicas",
+   "pontos": [
+    "Escala 5x1",
+    "Extras só com autorização do líder",
+    "VR antes do dia 30; VT na última semana",
+    "13º: 30/11 e 20/12",
+    "Contrato de experiência: 45 + 45 dias",
+    "Exame periódico anual agendado pela empresa"
+   ],
+   "fonte": "vindas p.14-16"
+  }
+ ],
+ "rules": {
+  "bilheteria": {
+   "meiaEntrada": [
+    {
+     "quem": "Menores de 12 anos",
+     "documento": "Documento de identidade ou certidão de nascimento",
+     "observacoes": "Comprovante conferido na portaria",
+     "fonte": "bilh p.7"
+    },
+    {
+     "quem": "Sênior / aposentados (mais de 60 anos)",
+     "documento": "Documento de identidade ou certidão de nascimento",
+     "observacoes": "Usar bom senso; pode ser constrangedor pedir",
+     "fonte": "bilh p.7"
+    },
+    {
+     "quem": "Professores (rede estadual ou municipal)",
+     "documento": "Holerite do mês atual ou crachá de entrada",
+     "observacoes": "",
+     "fonte": "bilh p.7"
+    },
+    {
+     "quem": "Estudantes",
+     "documento": "Qualquer documento da instituição de ensino (boleto, declaração, boletim, carteirinha etc.)",
+     "observacoes": "Válido no ano letivo ou, na ausência, 1 ano da emissão; em faculdades a validade é semestral",
+     "fonte": "bilh p.7"
+    }
+   ],
+   "classificacaoIndicativa": [
+    {
+     "classificacao": "Livre",
+     "regra": "Menores de 10 anos devem estar acompanhados de maior de 18 anos",
+     "fonte": "bilh p.7"
+    },
+    {
+     "classificacao": "10 anos",
+     "regra": "Menores de 10 anos apenas com pais ou responsáveis mediante autorização (Anexo 3)",
+     "fonte": "bilh p.7"
+    },
+    {
+     "classificacao": "12 anos",
+     "regra": "Menores de 12 anos apenas com pais ou responsáveis mediante autorização (Anexo 3)",
+     "fonte": "bilh p.7"
+    },
+    {
+     "classificacao": "14 anos",
+     "regra": "Menores de 14 anos apenas com pais ou responsáveis mediante autorização (Anexo 3)",
+     "fonte": "bilh p.7"
+    },
+    {
+     "classificacao": "16 anos",
+     "regra": "Menores de 16 anos apenas com pais ou responsáveis mediante autorização (Anexo 3)",
+     "fonte": "bilh p.7"
+    },
+    {
+     "classificacao": "18 anos",
+     "regra": "Apenas com 18 anos completos",
+     "fonte": "bilh p.7"
+    },
+    {
+     "classificacao": "Geral",
+     "regra": "Todos devem portar documento de identidade oficial; irregularidade: explicar que é exigência do Conselho Tutelar (Portaria 1100/2006, Min. da Justiça)",
+     "fonte": "bilh p.7-8"
+    }
+   ],
+   "moviecomMais": {
+    "niveis": [
+     {
+      "nome": "Boas-Vindas",
+      "como_atingir": "Cadastro gratuito no app/site (nível inicial automático)",
+      "beneficios": [
+       "1 estrela por sessão",
+       "Ingresso grátis a cada 12 estrelas (60 dias)",
+       "Ingresso grátis de aniversário (30 dias)",
+       "Promoções e ofertas exclusivas"
+      ],
+      "manter": "Para subir ao Blue: 8 estrelas em 12 meses; se não atingir, permanece no Boas-Vindas"
+     },
+     {
+      "nome": "Blue",
+      "como_atingir": "8 estrelas em 12 meses a partir do Boas-Vindas",
+      "beneficios": [
+       "Benefícios do Boas-Vindas",
+       "Ingresso MMais Blue (limitado a 1 por sessão)",
+       "Descontos em produtos selecionados da bomboniere",
+       "Promoções exclusivas Blue"
+      ],
+      "manter": "12 estrelas em 12 meses para subir ao Black; senão volta ao Boas-Vindas"
+     },
+     {
+      "nome": "Black",
+      "como_atingir": "12 estrelas em 12 meses a partir do Blue",
+      "beneficios": [
+       "Benefícios dos níveis anteriores",
+       "Ingresso MMais Black (desconto maior que Blue)",
+       "Pipoca a Mais (porção extra em pipoca média, grande ou jumbo)",
+       "Descontos maiores na bomboniere",
+       "Promoções exclusivas Black"
+      ],
+      "manter": "20 estrelas em 12 meses; senão volta ao Blue"
+     },
+     {
+      "nome": "Prime",
+      "como_atingir": "Assinatura paga: mensal R$ 26,90 (promocional) ou anual R$ 295,90 (equivale a 11 meses, parcelável em até 6x)",
+      "beneficios": [
+       "2 ingressos por mês, cumulativos, validade de 90 dias",
+       "2 estrelas por sessão",
+       "2 ingressos grátis de aniversário (30 dias)",
+       "Ingresso Prime 50% (até 8 por mês, 2 por sessão)",
+       "Refil de pipoca (1 por pipoca/combo, mesmo dia)",
+       "Taxa de conveniência zerada online (site/app Moviecom)",
+       "Porção adicional de pipoca",
+       "Promoções exclusivas"
+      ],
+      "manter": "Enquanto a assinatura estiver ativa; renovação automática; arrependimento 7 dias; carência de 4 meses após cancelamento voluntário do mensal"
+     }
+    ],
+    "estrelas": [
+     "1 estrela no cadastro",
+     "1 estrela por sessão (Prime: 2), independente do número de ingressos",
+     "12 estrelas = 1 ingresso grátis (60 dias) e a contagem zera",
+     "Estrelas para ingresso grátis não expiram; as de nível expiram em 12 meses",
+     "Não pontuam: convite, cortesia, convite legal, ingresso grátis, trocas por estrelas",
+     "Estrelas não são transferíveis nem convertidas em dinheiro"
+    ],
+    "observacoes": [
+     "Benefício é só do titular, com CPF e documento com foto",
+     "Colaborador pode participar mas é proibido usar o benefício durante a jornada",
+     "Cliente deve ter cadastro com 30 dias de antecedência e data de nascimento para o ingresso de aniversário",
+     "Off-line: sem identificação, estrelas ou resgate",
+     "Cadastro automático na primeira compra online",
+     "Prime: exceto shows, eventos especiais e sessões de preço diferenciado; refil só no mesmo dia",
+     "Ingressos Prime/grátis não usados no prazo são cancelados"
+    ]
+   },
+   "procedimentos": [
+    {
+     "nome": "Abertura de caixa",
+     "passos": [
+      "Pegar suprimento e chaves da bilheteria com a gerência",
+      "Ligar computadores; verificar bobinas das impressoras e totens",
+      "Conferir o suprimento (diferença: avisar a gerência)",
+      "Organizar dinheiro por espécie e valor no separador de notas",
+      "Separar material: carimbos, caneta, autorizações",
+      "Abrir o atalho Bilheteria 01-04; usuário e senha; conferir data",
+      "Lançar o suprimento com descrição 'abertura de caixa'",
+      "Verificar TVs e Unifilas"
+     ],
+     "fonte": "bilh p.2-5"
+    },
+    {
+     "nome": "Fechamento de caixa",
+     "passos": [
+      "Iniciar 10 minutos após o começo da última sessão",
+      "Separar e organizar valores por cédula e cartão",
+      "Ligar para a gerência no ramal",
+      "Conferir novamente se a gerência apontar erro; seguir quando liberado",
+      "Transcrever do papel para o sistema e encerrar o caixa",
+      "Ligar à gerência e perguntar se os caixas já exportaram",
+      "Sair do sistema (Esc), desligar o computador",
+      "Guardar materiais, deixar setor limpo e ir à gerência conferir valores"
+     ],
+     "fonte": "bilh p.34-36"
+    },
+    {
+     "nome": "Atendimento / venda de ingresso",
+     "passos": [
+      "Saudar e perguntar se é cliente Moviecom+",
+      "Se sim, pedir identidade e CPF digitado na maquineta",
+      "Perguntar filme, horário e quantidade; confirmar versão (2D/3D, dublado/legendado)",
+      "Avisar sobre comprovante da meia na portaria; conferir classificação",
+      "Conferir dia, filme e horário na tela; informar valor total",
+      "Escolher poltronas e forma de pagamento",
+      "Entregar bilhetes, comprovante e troco juntos (e extrato M+)",
+      "Agradecer, desejar bom filme e chamar o próximo"
+     ],
+     "fonte": "bilh p.5-11"
+    },
+    {
+     "nome": "Formas de pagamento",
+     "passos": [
+      "Escolher a forma de pagamento no sistema",
+      "Dinheiro: sistema informa o troco",
+      "Valor menor que o total: sistema não finaliza",
+      "Cheque: só no valor exato",
+      "Entregar comprovante do cartão junto dos bilhetes"
+     ],
+     "fonte": "bilh p.10-11"
+    },
+    {
+     "nome": "Cancelamento / estorno / troca",
+     "passos": [
+      "Convite corporativo, sessão cancelada: orientar contato com Velox ou SAC para cupom de 100%",
+      "Dúvidas sobre convite corporativo: e-mail corporativo (endereço no manual, confirmar)",
+      "Resgate de ingresso Moviecom+ não é desfeito se o cliente não usar",
+      "Casos fora do padrão: chamar a gerência"
+     ],
+     "fonte": "bilh p.30, 44"
+    }
+   ],
+   "frasesPadrao": [
+    "Boa Tarde! O Sr. é cliente Moviecom+?",
+    "Poderia digitar o CPF na maquineta, por favor?",
+    "Qual o horário, senhor?",
+    "Nesse horário o filme é em 2D e dublado, é isso mesmo?",
+    "Para a meia-entrada será necessário apresentar o comprovante na portaria.",
+    "Essa é uma exigência do Conselho Tutelar.",
+    "Você sabia que temos um plano de assinatura com 2 ingressos todo mês por apenas R$ 26,90 e diversos benefícios?",
+    "Vejo que você vem com frequência! Já conhece o Moviecom+ Prime?",
+    "Agradecemos! Bom filme!"
+   ]
+  },
+  "outros": {
+   "bomboniere": [
+    {
+     "nome": "Abertura da bomboniere",
+     "passos": [
+      "Pegar o suprimento (valores) do dia com a gerência",
+      "Ligar os computadores",
+      "Conferir o suprimento da vitrine do seu caixa; divergência vai para a gerência",
+      "Abrir o aplicativo BOMBO, entrar com login e senha e clicar em abrir caixa",
+      "Abrir todos os armários e acender as luzes",
+      "Ver se precisa repor geladeira, vitrine ou embalagens",
+      "Expor copos, sacos, canudos e luvas; conferir álcool em gel",
+      "Organizar materiais de exposição sobre a vitrine (ex.: A4 \"Yes, nós temos manteiga\")",
+      "Conferir suprimentos de pipoca e refrigerante; pedir abastecimento se faltar (usar o carrinho do setor)"
+     ],
+     "fonte": "bomb p.2-5"
+    },
+    {
+     "nome": "Preparo da pipoca salgada",
+     "passos": [
+      "1 kg de milho, 320 ml de óleo e 20 g de sal (medidor padrão)",
+      "Ligar a pipoqueira, acender a luz e ligar o motor",
+      "Colocar os ingredientes na panela",
+      "Quando a panela apitar, desligar a pipoqueira e deixar só o motor ligado",
+      "Quando parar de estourar, desligar o motor e despejar",
+      "Colocar a margarina para esquentar (cobertura extra)",
+      "Usar EPIs: luva térmica e óculos de proteção (armário embaixo da pipoqueira)"
+     ],
+     "fonte": "bomb p.5"
+    },
+    {
+     "nome": "Preparo da pipoca doce",
+     "passos": [
+      "Ligar a panela e colocar a mistura já preparada para aquecer",
+      "Quando a pipoca começar a cair, desligar a panela",
+      "Usar EPIs e tomar cuidado no manuseio",
+      "Serve-se fria: fazer bastante no início do expediente até completar a capacidade"
+     ],
+     "fonte": "bomb p.5-6"
+    },
+    {
+     "nome": "Atendimento no balcão",
+     "passos": [
+      "Desejar Boa tarde ou Boa noite",
+      "Perguntar se é Cliente Moviecom+",
+      "Perguntar o pedido, tratando com respeito",
+      "Se pediu só pipoca/chocolate, oferecer bebida (e vice-versa)",
+      "Ao servir a pipoca, perguntar se quer manteiga; sal de sabor fica no fim do balcão",
+      "Refrigerante: 2 pedras de gelo se pedirem ou se sair quente",
+      "Entregar com canudo, 2 sachês de sal e 1 de guardanapo (Jumbo: 4 a 5 de sal e 2 de guardanapo)"
+     ],
+     "fonte": "bomb p.6"
+    },
+    {
+     "nome": "Registro de vendas",
+     "passos": [
+      "Clicar no produto desejado; ele entra no carrinho",
+      "Combos na aba Combo; atenção ao tamanho e à diferença entre pipoca doce e salgada",
+      "Escolher a forma de pagamento (Vale Cultura não é aceito na Bombo)",
+      "Finalizar o pagamento antes de entregar o produto",
+      "Não confundir produtos de bombonieres/setores diferentes (conferência de estoque)",
+      "Erro de lançamento antes de fechar a venda: cancelar o item pelo sistema"
+     ],
+     "fonte": "bomb p.7-9"
+    },
+    {
+     "nome": "Fechamento",
+     "passos": [
+      "Preencher o modelo em papel: nome, caixa, data, cédulas, moedas, subtotal e voucher",
+      "Contar por cédula (ex.: 20 notas de R$ 10 = R$ 200)",
+      "Transcrever para o sistema (fechamento de caixa e sangria)",
+      "Não deixar resíduos de alimentos espalhados",
+      "Guardar produtos expostos, trancar armários, limpar vitrines, repor a geladeira",
+      "Deixar as panelas de molho",
+      "Levar o troco à gerência para conferência"
+     ],
+     "fonte": "bomb p.9-12"
+    }
+   ],
+   "conduta": {
+    "proibido": [
+     "Assédio sexual e moral; discriminação; agressão física ou verbal",
+     "Marcar ponto para o colega",
+     "Não cumprir o intervalo de refeição",
+     "Permitir acesso de terceiros sem aprovação da liderança",
+     "Trocar folga sem autorização expressa",
+     "Fraude ou apropriar-se de valores/bens (justa causa)",
+     "Usar função para benefício próprio; uso indevido dos programas da empresa",
+     "Usar o Moviecom+ ou redes sociais durante a jornada; sites não permitidos",
+     "Expor a marca, a liderança ou colegas de forma pejorativa nas redes",
+     "Usar o uniforme fora da empresa",
+     "Ausentar-se do setor sem autorização do líder",
+     "Usar o celular na jornada (fica no armário; não carregar no cinema)",
+     "Portar ou usar substâncias psicoativas, armas ou objetos similares"
+    ],
+    "deveres": [
+     "Uniforme limpo e crachá visível; usar EPIs quando exigidos",
+     "Manter o ambiente limpo e organizado",
+     "Atuar com simpatia, cortesia e respeito",
+     "Auxiliar ou direcionar o cliente sempre que solicitado",
+     "Executar o que está no POP e orientações da liderança",
+     "Zelar pelos bens e comunicar irregularidades nos equipamentos",
+     "Comparecer a reuniões e treinamentos (justificar por escrito, previamente)",
+     "Comunicar acidentes, riscos e ausências à gerência imediatamente",
+     "Informar comportamentos inadequados à liderança"
+    ],
+    "jornada": [
+     "Troca de uniforme: registrar ponto, trocar (10 min) e iniciar; na saída, retirar e registrar (10 min)",
+     "Extrapolações injustificadas e recorrentes dos 10 min podem ser tratadas como disciplinar",
+     "Conferir a escala de trabalho",
+     "Cumprir o horário do contrato; atrasos sem justificativa legal não são aceitos",
+     "Registrar o ponto você mesmo: entrada, saída, intervalos e saídas da empresa",
+     "Avisar a liderança sobre ausência do posto, temporária ou permanente",
+     "Atestado: avisar a gerência, enviar digitalizado e entregar o original no retorno; de horas não abona o dia",
+     "Exame periódico: comparecer quando convocado"
+    ]
+   },
+   "boasPraticas": [
+    {
+     "tema": "Quando higienizar",
+     "pontos": [
+      "No início do trabalho e depois de cada uso",
+      "Utensílios em uso constante: no máximo a cada 2 horas"
+     ],
+     "fonte": "praticas p.14"
+    },
+    {
+     "tema": "Reservatório de água",
+     "pontos": [
+      "Higienizado por empresa terceira, semestralmente ou quando necessário",
+      "Escovar com água e escova, sem sabão; solução de cloro a 500 mg/L; aguardar 30 min"
+     ],
+     "fonte": "praticas p.14"
+    },
+    {
+     "tema": "Materiais de limpeza",
+     "pontos": [
+      "Produtos identificados",
+      "Panos de sanitário separados dos de produção",
+      "Sem esponja de aço; panos descartáveis na manipulação"
+     ],
+     "fonte": "praticas p.15"
+    },
+    {
+     "tema": "Recebimento",
+     "pontos": [
+      "Fornecedores idôneos e produtos registrados",
+      "Validade, embalagem íntegra e rótulo completo",
+      "Latas amassadas, estufadas ou enferrujadas: rejeitar",
+      "Não aceito: embalagens de papel reciclado, jornal, revista",
+      "Leite e derivados: até 10ºC",
+      "Produto fora do padrão: devolver ou separar e identificar como devolução"
+     ],
+     "fonte": "praticas p.15-16"
+    },
+    {
+     "tema": "Armazenamento",
+     "pontos": [
+      "Refrigerados até 5ºC",
+      "Fora da embalagem original: recipiente tampado com nome, data de abertura e validade",
+      "Secos em estantes/estrados, sem tocar o piso",
+      "PVPS",
+      "Químicos separados e identificados",
+      "Proibido caixa de madeira e papelão",
+      "Secos abertos: validade máxima de 30 dias (sem passar a do fabricante)"
+     ],
+     "fonte": "praticas p.16-17"
+    },
+    {
+     "tema": "Pipoca e venda",
+     "pontos": [
+      "Único preparo é a pipoca",
+      "Servir na embalagem descartável",
+      "Sobras: descartar em 30 min e tudo do fim do dia"
+     ],
+     "fonte": "praticas p.17-18"
+    },
+    {
+     "tema": "Documentação",
+     "pontos": [
+      "Manual acessível a colaboradores e autoridades",
+      "POPs: higiene e saúde dos manipuladores; higienização de instalações; controle de pragas; reservatório de água",
+      "Registros guardados por no mínimo 30 dias"
+     ],
+     "fonte": "praticas p.18"
+    },
+    {
+     "tema": "Mãos e saúde do manipulador",
+     "pontos": [
+      "Lavar ao chegar, ao trocar de atividade, após banheiro, dinheiro, tossir/espirrar, comer, lixo",
+      "Sabonete bactericida; papel toalha branco não reciclado",
+      "Ferimento: avisar supervisor, tratar, cobrir e luva de látex",
+      "Exames: admissão, demissão, periódico, retorno e mudança de função"
+     ],
+     "fonte": "praticas p.19-21; bomb p.17"
+    },
+    {
+     "tema": "Higiene pessoal e operacional",
+     "pontos": [
+      "Unhas curtas sem esmalte; barba feita; uniforme limpo",
+      "Sem adornos, perfume ou celular",
+      "Não falar, tossir, comer ou enxugar suor com as mãos ao manipular",
+      "Luvas não substituem lavagem das mãos"
+     ],
+     "fonte": "bomb p.16-18"
+    },
+    {
+     "tema": "Pragas",
+     "pontos": [
+      "Evitar água, alimento e abrigo",
+      "Lixo em lixeira com tampa e pedal, esvaziado diariamente",
+      "Pipoqueiras e alimentos cobertos; ambiente seco",
+      "Sinais: fezes, roeduras, trilhas, larvas, sons em forros",
+      "Avisar a gerência na hora; dedetização não é do colaborador"
+     ],
+     "fonte": "bomb p.13-15"
+    },
+    {
+     "tema": "Geladeira e freezer",
+     "pontos": [
+      "Cima: prontos, leites e derivados; meio: semiprontos; baixo: crus e descongelamento",
+      "Freezer: produtos iguais juntos, sem caixas de papelão",
+      "Ao porcionar congelado, identificar nova validade e manter rótulo da original"
+     ],
+     "fonte": "bomb p.19"
+    },
+    {
+     "tema": "Água e ar condicionado",
+     "pontos": [
+      "Bebedouro: desligar e tirar da tomada; limpar ao trocar o galão",
+      "Ar condicionado: manutenção anual por terceirizada, com etiqueta de data"
+     ],
+     "fonte": "praticas p.45-49"
+    }
+   ],
+   "empresa": [
+    "Origem: distribuidora Araújo & Passos (Botucatu-SP), fundada em 1926; entrou na exibição em 1946",
+    "Clube de vantagens: eZip, hoje Moviecom+ (ingresso mais barato, pontos, prêmios)",
+    "Primeira exibição em Sala 3D em 2010, em Belém",
+    "Unidade de Araraquara: Jaraguá; há unidades também em Belém, Campinas, Franca, Natal, Taubaté, Marabá, Sinop, entre outras",
+    "Equipe do cinema (boas-vindas): Gerente Ana Carolina; Subgerente operacional Eduarda Viana; Subgerente administrativo Rodrigo; Líder da limpeza Cristiana",
+    "Escala 5x1; extras só com autorização do líder",
+    "VR antes do dia 30; VT na última semana do mês; 13º em 30/11 e 20/12",
+    "Contrato de experiência 45 + 45 dias; exames periódicos anuais agendados pela empresa",
+    "Canal de ouvidoria disponível, com confidencialidade",
+    "Na bomboniere não se aceita Vale Cultura"
+   ]
+  }
+ },
+ "duvidas": [
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Dias em que vale o Ingresso Prime 50%: o treinamento e o regulamento dizem todos os dias; a tela de assinatura (OCR) cita segunda a quinta. Confirmar com a gerência."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Tempo para o refil de pipoca aparecer: 'cerca de 1 minuto' no treinamento vs. 20 minutos no regulamento (até as 22h). Confirmar."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Artigo da lei citado no desconto por dolo ou culpa no separador de notas (OCR ilegível)."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Valor do ingresso do Projeto Escola (OCR indica R$ 8,50, mas 'valores podem variar'); combo escola R$ 12,00."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Vale Cinema: pacote de 8 ou 16 ingressos; só o de 8 (R$ 135 / R$ 115) está legível."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "E-mail corporativo do convite corporativo está ilegível."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Cortesias específicas (PM, idosos e deficientes em outra praça) com OCR ruim; confirmar o que vale para esta unidade."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Preço do Prime depois do período promocional de lançamento (primeiros 6 meses): não consta."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Telas de sistema do fechamento (campos de cartões, Dotz, Moviecard, Convite Legal) ilegíveis; pedir treinamento prático."
+  },
+  {
+   "origem": "POP Bilheteria",
+   "texto": "Páginas 55-64 (prints de regulamento) com OCR ilegível; não utilizadas."
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Manual de Boas Práticas: páginas 1-13, 22-41 e as planilhas/registros são imagens ilegíveis; podem conter regras de EPI, cronograma de limpeza, temperaturas e planilhas"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Tabela de validades de alimentos secos/congelados abertos (bomb p.19) ilegível"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Horário exato nas boas-vindas: \"8h20 trabalhadas, intervalo de 1 hora, segunda a segunda\" - confirmar a carga e o intervalo"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Dissídio (mês e data-base) ilegível/ambíguo nas boas-vindas"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Endereço de e-mail da ouvidoria ilegível no OCR (conduta p.8); pedir à gerência"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Prazo de comunicação da licença-maternidade ilegível (conduta p.9)"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Nomes da equipe (gerência, subgerentes) podem ter mudado: confirmar com a gerência"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Regras de cancelamento/estorno e sangria no sistema BOMBO: telas ilegíveis (bomb p.3-4, 8-11); pedir treinamento prático"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Responsáveis e e-mails de compras/supervisão citados no POP (rotina de estoque) estão ambíguos; é rotina de líderes"
+  },
+  {
+   "origem": "Bomboniere / Conduta / Boas Práticas / Boas-Vindas",
+   "texto": "Temperatura de recebimento: tabela legível só para leite/derivados (até 10ºC); confirmar outros itens"
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+{
+  "generatedAt": "2026-12-04T13:54:09.645Z",
+  "cinema": "Moviecom Jaraguá — Araraquara",
+  "sources": {
+    "velox": {
+      "ok": false,
+      "error": "2026-12-04: robots.txt de https://www.veloxtickets.com não permite /Parceiro/P-Moviecom/AjaxService/LocalDetail/ServiceGetSessions — não vou coletar"
+    },
+    "bomboniere": {
+      "ok": false,
+      "error": "robots.txt de https://www.veloxtickets.com não permite /Parceiro/P-Moviecom/Redireciona-Bomboniere/Cinema/Araraquara/AR2 — não vou coletar"
+    },
+    "adorocinema": {
+      "ok": true,
+      "note": "14 sessões em 1 dia(s) (2026-12-04…2026-12-04)"
+    },
+    "tmdb": {
+      "ok": true,
+      "note": "6/6 filmes encontrados, 12 estreias a caminho"
+    }
+  },
+  "movies": [
+    {
+      "title": "O Nascimento de Cristo: ZERO D.C.",
+      "synopsis": "Um rei consumido pelo medo recebe uma profecia sobre o nascimento de uma criança que ameaça seu reinado. Determinado a impedir o cumprimento dessa promessa divina, ele ordena a morte do menino. Mas uma mãe, guiada pela fé, protege seu filho e aceita o plano de Deus. Em meio à perseguição, uma batalha espiritual se desenrola pela salvação da humanidade. Esta é a origem de uma fé que mudará o mundo para sempre.",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.3,
+      "releaseDate": "2026-12-03",
+      "durationMin": 115,
+      "signals": {
+        "popularity": 9.7596,
+        "voteAverage": 10,
+        "trending": false
+      }
+    },
+    {
+      "title": "Enfeitiçadas: Bem-Vindos a Hexe",
+      "synopsis": "Uma adolescente desajeitada e sua mãe perfeccionista descobrem que suas peculiaridades podem ser poderes mágicos, transformando suas vidas e revelando um reino mágico oculto.",
+      "genres": [
+        "Animação",
+        "Aventura",
+        "Fantasia",
+        "Família",
+        "Comédia"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.93,
+      "releaseDate": "2026-11-25",
+      "durationMin": 103,
+      "signals": {
+        "popularity": 85.6597,
+        "voteAverage": 6.453,
+        "trending": true
+      }
+    },
+    {
+      "title": "Jogos Vorazes: Amanhecer na Colheita",
+      "synopsis": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+      "genres": [
+        "Ficção científica",
+        "Ação",
+        "Aventura"
+      ],
+      "rating": "L",
+      "premiere": false,
+      "hype": 0.83,
+      "releaseDate": "2026-11-18",
+      "durationMin": 158,
+      "signals": {
+        "popularity": 259.5418,
+        "voteAverage": 7.7,
+        "trending": true
+      }
+    },
+    {
+      "title": "Os Farofeiros 3",
+      "synopsis": "Rocha decide bancar o casamento da filha em uma ilha e convida seus fiéis parceiros de trabalho Alexandre, Lima e Diguinho, acompanhados de suas famílias, para a celebração, com tudo pago. O cenário parecia perfeito para uma viagem inesquecível, mas a paz dura pouco e logo dá lugar a uma sucessão de surpresas e perrengues",
+      "genres": [
+        "Comédia"
+      ],
+      "rating": "L",
+      "premiere": false,
+      "hype": 0.07,
+      "releaseDate": "2026-11-05",
+      "durationMin": 102,
+      "signals": {
+        "popularity": 2.4897,
+        "voteAverage": 8.25,
+        "trending": false
+      }
+    },
+    {
+      "title": "Guardiões da Galáxia Vol. 3",
+      "synopsis": "Peter Quill, que ainda está se recuperando da perda de Gamora, tem que reunir a sua equipe para defender o universo e proteger um dos seus. Uma missão que, se não for concluída com sucesso, pode levar ao fim dos Guardiões como os conhecemos.",
+      "genres": [
+        "Ficção científica",
+        "Aventura",
+        "Ação"
+      ],
+      "rating": "L",
+      "premiere": false,
+      "hype": 0.35,
+      "releaseDate": "2023-05-03",
+      "durationMin": 150,
+      "signals": {
+        "popularity": 25.0181,
+        "voteAverage": 7.931,
+        "trending": false
+      }
+    },
+    {
+      "title": "Entrando Numa Grande Fria",
+      "synopsis": "Henry, filho de Greg e Pam Focker, enfrenta o caos familiar ao decidir se casar com uma mulher de personalidade forte que parece ser totalmente incompatível com ele.",
+      "genres": [
+        "Comédia",
+        "Romance"
+      ],
+      "rating": "L",
+      "premiere": false,
+      "hype": 0.36,
+      "releaseDate": "2026-11-21",
+      "durationMin": 105,
+      "signals": {
+        "popularity": 55.9999,
+        "voteAverage": 7.2,
+        "trending": false
+      }
+    },
+    {
+      "title": "Vingadores: Doutor Destino",
+      "synopsis": "Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.",
+      "genres": [
+        "Ficção científica",
+        "Ação",
+        "Aventura"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.92,
+      "releaseDate": "2026-12-16",
+      "upcoming": true,
+      "signals": {
+        "popularity": 271.4659,
+        "trending": true
+      }
+    },
+    {
+      "title": "Duna: Parte Três",
+      "synopsis": "Na qualidade de Imperador, Paul Atreides debate-se com as consequências da sua ascensão ao poder, enquanto conspirações políticas e uma guerra santa que se estende por toda a galáxia ameaçam o futuro que só ele consegue prever.",
+      "genres": [
+        "Ficção científica",
+        "Aventura"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.8,
+      "releaseDate": "2026-12-17",
+      "upcoming": true,
+      "signals": {
+        "popularity": 88.2313,
+        "trending": true
+      }
+    },
+    {
+      "title": "Covarde",
+      "synopsis": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para o brutal fronte de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada nos bastidores da linha inimiga. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Guerra"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.24,
+      "releaseDate": "2026-12-17",
+      "upcoming": true,
+      "signals": {
+        "popularity": 8.4398,
+        "trending": false
+      }
+    },
+    {
+      "title": "One Piece: Aventura na Ilha Espiral",
+      "synopsis": "Luffy e sua tripulação têm o Going Merry roubado e acabam envolvidos em uma disputa pelo Relógio de Diamante, cobiçado por diferentes grupos de piratas. Quando Nami é sequestrada e forçada a se casar com o temido Rei Urso, os Chapéus de Palha se unem aos Irmãos Ladrões para enfrentá-los, resgatar Nami e libertar a Ilha do Relógio da tirania.",
+      "genres": [
+        "Ação",
+        "Animação",
+        "Aventura"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.22,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 3.5253,
+        "trending": false
+      }
+    },
+    {
+      "title": "One Piece: O Reino de Chopper na Ilha dos Animais Estranhos",
+      "synopsis": "Chopper chega a uma ilha habitada por animais extraordinários e é proclamado rei deles, enquanto um grupo de caçadores tenta obter chifres valiosos capazes de conceder um poder imenso. Luffy e seus amigos precisam proteger os habitantes da ilha antes que seja tarde demais.",
+      "genres": [
+        "Ação",
+        "Animação",
+        "Aventura"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.19,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 2.5418,
+        "trending": false
+      }
+    },
+    {
+      "title": "A Última Praia aka O Último Teimoso",
+      "synopsis": "Um pastor da Sardenha desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba colocando toda a comunidade em pé de guerra, dividida entre a promessa de prosperidade e o medo de perder seu território e seu modo de vida.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.18,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.97,
+        "trending": false
+      }
+    },
+    {
+      "title": "Paraíso Prometido",
+      "synopsis": "Marie, uma pastora marfinense e ex-jornalista, vive na Tunísia há dez anos. Sua casa torna-se refúgio para Naney, uma jovem mãe em busca de um futuro melhor, e Jolie, uma estudante determinada que carrega as esperanças de sua família. A chegada de uma menina órfã desafia seu senso de solidariedade em um clima social tenso, revelando tanto sua fragilidade quanto sua força.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.11,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.9443,
+        "trending": false
+      }
+    },
+    {
+      "title": "Talismã",
+      "synopsis": "Depois que seu pai sofre um ataque cardíaco, Tereza se muda com a filha Pina, de 6 anos, do Rio de Janeiro para o Rio Grande do Sul. Dançarina talentosa, mas que nunca recebeu reconhecimento, ela entra em crise quando a menina entra numa competição de talentos e começa a fazer sucesso.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.1,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.6984,
+        "trending": false
+      }
+    },
+    {
+      "title": "O Rio É o Mesmo",
+      "synopsis": "",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.08,
+      "releaseDate": "2026-12-12",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.6096,
+        "trending": false
+      }
+    },
+    {
+      "title": "Se a Maré te Trouxe, Fica",
+      "synopsis": "No último carnaval antes da mudança, Samuel desfila com Iara entre os Caretas, envolto em máscaras, papelão e promessas. Quando se apaixona por Beto, um estranho de beleza incomum, o flerte vira encantamento. Ao anoitecer, à beira do rio, o que era segredo vira água. E nem o amor escapa das marés.",
+      "genres": [
+        "Fantasia",
+        "Romance",
+        "Mistério"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.06,
+      "releaseDate": "2026-12-11",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.4727,
+        "trending": false
+      }
+    },
+    {
+      "title": "Suspect: The Road Rage Killer",
+      "synopsis": "",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.04,
+      "releaseDate": "2026-12-15",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.4193,
+        "trending": false
+      }
+    },
+    {
+      "title": "Para Vigo Me Voy!",
+      "synopsis": "Mergulhando na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961, o longa navega entre seus filmes e sua trajetória pessoal, recuperando entrevistas do diretor ao longo de seis décadas e apresentando imagens inéditas da última filmagem de Diegues, Deus ainda é brasileiro.",
+      "genres": [
+        "Documentário"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.02,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.416,
+        "trending": false
+      }
+    }
+  ],
+  "sessions": [
+    {
+      "id": "2026-12-04-14:50-nascimento-de-cristo-zero-d-c",
+      "date": "2026-12-04",
+      "time": "14:50",
+      "movie": "O Nascimento de Cristo: ZERO D.C.",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 115,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-19:00-nascimento-de-cristo-zero-d-c",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "movie": "O Nascimento de Cristo: ZERO D.C.",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 115,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-15:45-nascimento-de-cristo-zero-d-c",
+      "date": "2026-12-04",
+      "time": "15:45",
+      "movie": "O Nascimento de Cristo: ZERO D.C.",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 115,
+      "version": "Versão original",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-19:50-nascimento-de-cristo-zero-d-c",
+      "date": "2026-12-04",
+      "time": "19:50",
+      "movie": "O Nascimento de Cristo: ZERO D.C.",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 115,
+      "version": "Versão original",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-14:45-enfeiticadas-bem-vindos-a-hexe",
+      "date": "2026-12-04",
+      "time": "14:45",
+      "movie": "Enfeitiçadas: Bem-Vindos a Hexe",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 103,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-19:15-enfeiticadas-bem-vindos-a-hexe",
+      "date": "2026-12-04",
+      "time": "19:15",
+      "movie": "Enfeitiçadas: Bem-Vindos a Hexe",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 103,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-16:15-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-04",
+      "time": "16:15",
+      "movie": "Jogos Vorazes: Amanhecer na Colheita",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 158,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-19:20-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-04",
+      "time": "19:20",
+      "movie": "Jogos Vorazes: Amanhecer na Colheita",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 158,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-21:15-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-04",
+      "time": "21:15",
+      "movie": "Jogos Vorazes: Amanhecer na Colheita",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 158,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-16:50-farofeiros-3",
+      "date": "2026-12-04",
+      "time": "16:50",
+      "movie": "Os Farofeiros 3",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 102,
+      "version": "Versão original",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-17:00-guardioes-da-galaxia-vol-3",
+      "date": "2026-12-04",
+      "time": "17:00",
+      "movie": "Guardiões da Galáxia Vol. 3",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 150,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-21:30-guardioes-da-galaxia-vol-3",
+      "date": "2026-12-04",
+      "time": "21:30",
+      "movie": "Guardiões da Galáxia Vol. 3",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 150,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-17:40-entrando-numa-grande-fria",
+      "date": "2026-12-04",
+      "time": "17:40",
+      "movie": "Entrando Numa Grande Fria",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 105,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-04-21:45-entrando-numa-grande-fria",
+      "date": "2026-12-04",
+      "time": "21:45",
+      "movie": "Entrando Numa Grande Fria",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 105,
+      "version": "Dublado",
+      "estimated": true
+    }
+  ],
+  "rooms": [],
+  "products": []
+}

@@ -1,0 +1,5 @@
+node_modules
+dist
+pico-dados-*.json
+LOGIN-TEMPORARIO.md
+.env

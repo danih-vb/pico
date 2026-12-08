@@ -1,6 +1,6 @@
 // Service worker simples: cache do "app shell" para funcionar offline.
 // Dados (sessões atualizadas) usam rede primeiro e caem para o cache.
-const CACHE = 'pico-v11';
+const CACHE = 'pico-v13';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png'];
 
 self.addEventListener('install', (e) => {

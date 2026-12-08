@@ -35,16 +35,33 @@ export function SessionsPage() {
   );
   const opts = (k: 'movie' | 'room' | 'version') => [...new Set(day.map((x) => x[k] ?? '').filter(Boolean))].sort();
 
-  const [f, setF] = useState({ time: '19:00', movie: '', room: '', capacity: 100, sold: '', durationMin: 120 });
+  const [f, setF] = useState({ time: '19:00', movie: '', room: '', capacity: 0, sold: '', durationMin: 120 });
+  const [otherMovie, setOtherMovie] = useState(false);
+  // filmes em cartaz = os que têm sessão de hoje em diante + os do catálogo
+  const inTheaters = useMemo(
+    () => [...new Set([...state.sessions.filter((x) => x.date >= today).map((x) => x.movie), ...state.movies.map((m) => m.title)])].filter(Boolean).sort((a, b) => a.localeCompare(b, 'pt-BR')),
+    [state.sessions, state.movies, today],
+  );
+  const pickMovie = (title: string) => {
+    if (title === '__outro') { setOtherMovie(true); setF({ ...f, movie: '' }); return; }
+    setOtherMovie(false);
+    const known = state.sessions.find((x) => x.movie === title);
+    setF({ ...f, movie: title, durationMin: known?.durationMin ?? f.durationMin });
+  };
+  const pickRoom = (name: string) => {
+    const r = state.rooms.find((x) => x.name === name);
+    setF({ ...f, room: name, capacity: r?.capacity ?? 0 });
+  };
   const [paste, setPaste] = useState('');
   const [bulkCap, setBulkCap] = useState(100);
 
   const add = () => {
-    if (!f.movie.trim() || !f.room.trim()) return say('Informe filme e sala.');
+    if (!f.movie.trim() || !f.room.trim()) return say('Escolha o filme e a sala.');
+    if (f.capacity <= 0) return say('Essa sala ainda não tem lugares cadastrados: informe em Lançar → Salas do cinema (ou digite aqui).');
     if (!/^\d{2}:\d{2}$/.test(f.time)) return say('Horário no formato HH:MM.');
     const s: Session = {
       id: uid(), date, time: f.time, movie: f.movie.trim(), room: f.room.trim(),
-      capacity: Math.max(1, f.capacity), sold: f.sold === '' ? null : Math.max(0, Number(f.sold)),
+      capacity: Math.max(0, f.capacity), sold: f.sold === '' ? null : Math.max(0, Number(f.sold)),
       durationMin: Math.max(30, f.durationMin),
     };
     update((st) => ({ ...st, sessions: [...st.sessions, s] }));
@@ -175,13 +192,26 @@ export function SessionsPage() {
       <Fold title={`Adicionar sessão em ${date.split('-').reverse().join('/')}`}>
         <div className="form-grid cols">
           <Field id="f-time" label="Horário"><input id="f-time" type="time" value={f.time} onChange={(e) => setF({ ...f, time: e.target.value })} /></Field>
-          <Field id="f-movie" label="Filme"><input id="f-movie" list="movies" value={f.movie} onChange={(e) => setF({ ...f, movie: e.target.value })} /></Field>
-          <Field id="f-room" label="Sala"><input id="f-room" value={f.room} onChange={(e) => setF({ ...f, room: e.target.value })} /></Field>
-          <Field id="f-cap" label="Lugares"><input id="f-cap" type="number" min={1} value={f.capacity} onChange={(e) => setF({ ...f, capacity: Number(e.target.value) })} /></Field>
+          <Field id="f-movie" label="Filme (em cartaz)">
+            <select id="f-movie" value={otherMovie ? '__outro' : f.movie} onChange={(e) => pickMovie(e.target.value)}>
+              <option value="">Escolha o filme…</option>
+              {inTheaters.map((t) => <option key={t} value={t}>{t}</option>)}
+              <option value="__outro">Outro (digitar)…</option>
+            </select>
+            {otherMovie && <input aria-label="Nome do filme" placeholder="Digite o nome do filme" value={f.movie} onChange={(e) => setF({ ...f, movie: e.target.value })} />}
+          </Field>
+          <Field id="f-room" label="Sala">
+            <select id="f-room" value={f.room} onChange={(e) => pickRoom(e.target.value)}>
+              <option value="">Escolha a sala…</option>
+              {state.rooms.map((r) => <option key={r.id} value={r.name}>{r.name}{r.tag ? ` ${r.tag}` : ''}{r.capacity ? ` · ${r.capacity} lugares` : ''}</option>)}
+            </select>
+          </Field>
+          <Field id="f-cap" label="Lugares (da sala)">
+            <input id="f-cap" type="number" min={0} value={f.capacity || ''} readOnly={(state.rooms.find((r) => r.name === f.room)?.capacity ?? 0) > 0} placeholder="vem da sala" onChange={(e) => setF({ ...f, capacity: Number(e.target.value) })} />
+          </Field>
           <Field id="f-sold" label="Vendidos (opcional)"><input id="f-sold" type="number" min={0} value={f.sold} onChange={(e) => setF({ ...f, sold: e.target.value })} /></Field>
           <Field id="f-dur" label="Duração (min)"><input id="f-dur" type="number" min={30} value={f.durationMin} onChange={(e) => setF({ ...f, durationMin: Number(e.target.value) })} /></Field>
         </div>
-        <datalist id="movies">{state.movies.map((m) => <option key={m.title} value={m.title} />)}</datalist>
         <button className="btn primary" onClick={add}>Adicionar</button>
       </Fold>
 

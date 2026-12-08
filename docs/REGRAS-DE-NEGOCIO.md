@@ -186,3 +186,9 @@ Um único usuário (administrador), login por **usuário + senha** (4 a 32 carac
 
 ### Backup com fotos
 Ajustes > Backup exporta dados **e fotos dos comprovantes** num único arquivo; restaurar traz tudo de volta. As fotos contêm CPF: **nunca** coloque o arquivo no GitHub (o `.gitignore` já bloqueia `pico-dados-*.json`).
+
+### v3.1
+- **Adicionar sessão (aba Sessões):** o filme é escolhido numa lista dos filmes em cartaz (sessões de hoje em diante + catálogo), com "Outro (digitar)" para exceções; a sala vem da lista de salas cadastradas e os **lugares são preenchidos pela sala** (só ficam editáveis se a sala ainda não tem lugares).
+- **Coletor:** se o `robots.txt` do site não puder ser lido, a coleta daquele site **não é feita** (antes seguia em frente). O Velox não permite coleta automática; sessões vêm do AdoroCinema e o restante é lançado manualmente.
+- **Dados são por aparelho.** Não há servidor: celular e computador não se sincronizam sozinhos. Use Exportar/Restaurar backup para levar os dados de um aparelho ao outro.
+- Placeholders dos campos ficam legíveis no modo escuro.

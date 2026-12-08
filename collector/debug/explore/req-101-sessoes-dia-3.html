@@ -1,31 +1,5 @@
-<div id="footer" class="plugin">
-    <div class="footer-velox" data-bind="visible: !simpleHeaderAndFooter">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-10 col-xs-6 col-sm-9">
-                    <ul class="list-inline about">
-                        <li><a class="footer_CinesLink" id="footer_CinesLink" data-bind="attr: {href: urls.cines, title: options.cineLinkCaption}, text: options.cineLinkCaption">Cinemas</a></li>
-                        <li><a class="footer_HelpContactLink" id="footer_HelpContactLink" data-bind="attr: {href: urls.helpContact}" title="Ajuda & Contato">Ajuda & Contato</a></li>
-                        <li><a class="footer_TermsLink" id="footer_TermsLink" data-bind="attr: {href: urls.terms}" title="Condições de Uso">Condições de Uso</a></li>
-                        <li><a class="footer_PrivacyLink" id="footer_PrivacyLink" data-bind="attr: {href: urls.privacy}" title="Privacidade e Segurança">Privacidade e Segurança</a></li>
-                        <li><a class="footer_HalfPriceLink" id="footer_HalfPriceLink" data-bind="attr: {href: urls.halfPrice}" title="Meia-Entrada">Meia-Entrada</a></li>
-                        <li><a class="footer_PromotionsLink" id="footer_PromotionsLink" data-bind="attr: {href: urls.promotions}" title="Promoções">Promoções</a></li>
-                        <li><a class="footer_PaymentsLink" id="footer_PaymentsLink" data-bind="attr: {href: urls.payments}" title="Forma de Pagamento">Forma de Pagamento</a></li>
-                    </ul>
-                </div>
-                <div class="col-md-2 col-xs-6 col-sm-3 powered">
-                    <span>Powered by: <a id="PoweredByLink" data-bind="css:{'disabled': ['ITAUCINE2', 'ITAUCINE3'].indexOf(MainData.parterCode.toUpperCase()) > -1}" href="http://www.veloxtickets.com" target="_blank">Velox Tickets</a></span>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="footer-velox" data-bind="visible: simpleHeaderAndFooter">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 powered" style="padding-right: 60px">
-                    <span>Powered by: <a id="PoweredByLink" data-bind="css:{'disabled': ['ITAUCINE2', 'ITAUCINE3'].indexOf(MainData.parterCode.toUpperCase()) > -1}" href="http://www.veloxtickets.com" target="_blank">Velox Tickets</a></span>
-                </div>
-            </div>
-        </div>
-    </div>
+<div data-bind="visible: dataParams.show">
+  <div class="message data-empty">
+    <p data-bind="html: dataParams.message"></p>
+  </div>
 </div>

@@ -39,8 +39,11 @@ export function createHttp({ minDelayMs = 1500, fixturesDir = null } = {}) {
       try {
         const res = await fetch(`${u.origin}/robots.txt`, { headers: { 'user-agent': UA } });
         if (res.ok) txt = await res.text();
-      } catch {
-        /* sem robots.txt acessível: segue */
+        else if (res.status >= 500 || res.status === 401 || res.status === 403 || res.status === 429) throw new Error(`HTTP ${res.status}`);
+        // 404/410 = o site não tem robots.txt: sem restrição
+      } catch (e) {
+        // não deu para ler o robots.txt: na dúvida, NÃO coleta
+        throw new Error(`não consegui ler o robots.txt de ${u.origin} (${e.message}) — não vou coletar na dúvida`);
       }
       robotsCache.set(u.origin, txt);
     }

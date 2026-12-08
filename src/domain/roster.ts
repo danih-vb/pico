@@ -135,7 +135,7 @@ export function deriveFromRoster(
   return { schedule, assignments: out, found };
 }
 
-/** Domingo de folga do mês: se a escala 5x1 já dá um domingo de folga, ok; senão você tem direito a um. */
+/** Domingo de folga do mês: se a escala já dá um domingo de folga, ok; senão você tem direito a um. */
 export function sundayOff(month: string, cfg: ScheduleConfig, today: ISODate) {
   const sundays: { date: ISODate; off: boolean; past: boolean }[] = [];
   for (let d = 1; d <= 31; d++) {

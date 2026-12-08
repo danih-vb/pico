@@ -1,30 +1,344 @@
-<div id="footer" class="plugin">
-    <div class="footer-velox" data-bind="visible: !simpleHeaderAndFooter">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-10 col-xs-6 col-sm-9">
-                    <ul class="list-inline about">
-                        <li><a class="footer_CinesLink" id="footer_CinesLink" data-bind="attr: {href: urls.cines, title: options.cineLinkCaption}, text: options.cineLinkCaption">Cinemas</a></li>
-                        <li><a class="footer_HelpContactLink" id="footer_HelpContactLink" data-bind="attr: {href: urls.helpContact}" title="Ajuda & Contato">Ajuda & Contato</a></li>
-                        <li><a class="footer_TermsLink" id="footer_TermsLink" data-bind="attr: {href: urls.terms}" title="Condições de Uso">Condições de Uso</a></li>
-                        <li><a class="footer_PrivacyLink" id="footer_PrivacyLink" data-bind="attr: {href: urls.privacy}" title="Privacidade e Segurança">Privacidade e Segurança</a></li>
-                        <li><a class="footer_HalfPriceLink" id="footer_HalfPriceLink" data-bind="attr: {href: urls.halfPrice}" title="Meia-Entrada">Meia-Entrada</a></li>
-                        <li><a class="footer_PromotionsLink" id="footer_PromotionsLink" data-bind="attr: {href: urls.promotions}" title="Promoções">Promoções</a></li>
-                        <li><a class="footer_PaymentsLink" id="footer_PaymentsLink" data-bind="attr: {href: urls.payments}" title="Forma de Pagamento">Forma de Pagamento</a></li>
-                    </ul>
+<div id="header" class="plugin" data-bind="visible: !hideHeaderAndFooter">
+    <div class="header-login">
+        <div class="row">
+            <div class="content">
+                <div class="col-xs-4 home">
+                    <a data-bind="attr: {'href': (!noLinks || enabledLink) ? homeUrl: null}, visible: headerIsFrame" title="Voltar para início"><span class="glyphicon glyphicon-home"></span></a>
+
+                    <div class="partner" data-bind="visible: !headerIsFrame && logoPartner">
+                        <a id="HomeLink" data-bind="attr: {'href': ((!noLinks || enabledLink) && !authOptions.authenticatedLogin) ? homeUrl: null}">
+                            <img data-bind="attr: {src: logoPartner + '?bust=' + MainData.bust, alt: parterName}" class="img-responsive" />
+                        </a>
+                    </div>
                 </div>
-                <div class="col-md-2 col-xs-6 col-sm-3 powered">
-                    <span>Powered by: <a id="PoweredByLink" data-bind="css:{'disabled': ['ITAUCINE2', 'ITAUCINE3'].indexOf(MainData.parterCode.toUpperCase()) > -1}" href="http://www.veloxtickets.com" target="_blank">Velox Tickets</a></span>
+
+                <div class="col-xs-8">
+                    <div class="login" data-bind="css: {'outFrame': !headerIsFrame && logoPartner, 'hidden': registrationCampaignHeaderAndFooter}">
+                        <div class="logout divlogout-plugin" data-bind="css: {'hidden': authOptions.authenticated  || authOptions.authenticatedLogin}">
+                            <div class="item">
+                                <p class="loyalty-plugin-p">
+                                    <a id="LoginLink" class="loginlink-plugin" rel="nofollow" data-bind="attr: {href: authOptions.page}">
+                                        <span class="info">Entrar</span>
+                                        <i class="img">
+                                            <i class="icon-login"></i>
+                                        </i>
+                                    </a>
+                                </p>
+                            </div>
+                            <!-- ko if: hasLoyalty -->
+                            <!-- ko if: hasLoyaltyIconSvg -->
+                            <div class="item item-svg" data-bind="visible: hasLoyalty">
+                                <p class="loyalty-p loyalty-plugin-p">
+                                    <a id="LoyaltyLink" rel="nofollow" data-bind="attr: {'href': authOptions.pageLoyalty}">
+                                        <span class="loyalty-svg" data-bind="style: { maskImage: 'url(' + MainData.loyaltyIconSvgUrl + ')' }"></span>
+                                    </a>
+                                </p>
+                            </div>
+                            <!-- /ko -->
+                            <!-- ko ifnot: hasLoyaltyIconSvg -->
+                            <div class="item" data-bind="visible: hasLoyalty">
+                                <p class="loyalty-p loyalty-plugin-p">
+                                    <a id="LoyaltyLink" rel="nofollow" data-bind="attr: {'href': authOptions.pageLoyalty}">
+                                        <span class="info" data-bind="text: MainData.loyaltyCaption"></span>
+                                        <img data-bind="attr: { 'href': authOptions.pageLoyalty, src: MainData.loyaltyIconUrl, alt: MainData.loyaltyCaption, class: MainData.parterCode + ' img img-responsive loyalty-img loyalty-plugin imgloyalty-plugin' }" />
+                                    </a>
+                                </p>
+                            </div>
+                            <!-- /ko -->
+                            <!-- /ko -->
+                            <div class="item" data-bind="visible: headerIsFrame && MainData.liveChatEnabled">
+                                <p class="loyalty-plugin-p">
+                                    <a id="LiveChatLink" class="livechatlink-plugin" rel="nofollow">
+                                        <span class="info">CHAT</span>
+                                        <i class="img">
+                                            <i class="icon-livechat"></i>
+                                        </i>
+                                    </a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="logged" data-bind="css: {'hidden': !authOptions.authenticated || authOptions.authenticatedLogin}">
+                            <div class="user">
+                                <div class="item">
+                                    <div style="display: inline-block !important">
+                                        <p class="hello-plugin">Olá,</p>
+                                        <a id="LoggedNameLink" rel="nofollow" href="" type="button" id="dropdownMenu1" data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                                            <p data-bind="text: authOptions.authName, attr: {'title': authOptions.authName}"></p>
+                                            <span class="icon-down icon-down-plugin" data-bind="css: {'hidden': noLinks}"></span>
+                                            <i class="img">
+                                                <i class="icon-login"></i>
+                                            </i>
+                                        </a>
+                                        <ul class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenu1" data-bind="css: {'hidden': noLinks}">
+                                            <li><a id="LoggedMyDataLink" rel="nofollow" data-bind="attr: {href: authOptions.pageAccount}">Meus Dados</a></li>
+                                            <li><a id="LoggedLoyaltyLink" rel="nofollow" data-bind="visible: MainData.loyaltyCaption > '', text: MainData.loyaltyCaption, attr: {'href': authOptions.pageLoyalty}"></a></li>
+                                            <li><a id="LoggedMyTicketsLink" rel="nofollow" data-bind="attr: {href: authOptions.pageMyTickets}">Minhas Compras</a></li>
+                                            <li><a id="LoggedMyCardsLink" rel="nofollow" data-bind="attr: {href: authOptions.pageMyCards}">Meus Cartões</a></li>
+                                            <li><a id="LoggedMyCouponsLink" rel="nofollow" data-bind="attr: {href: authOptions.pageMyCoupons}">Meus Cupons</a></li>
+                                            <li><a id="LoggedMySubscriptionsLink" rel="nofollow" data-bind="attr: {href: authOptions.pageMySubscriptions}">Minhas Assinaturas</a></li>
+                                            <li role="separator" class="divider"></li>
+                                            <li><a id="LoggedExitLink" rel="nofollow" data-bind="attr: {href: authOptions.page}">Sair</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- ko if: hasLoyalty -->
+                                <!-- ko if: hasLoyaltyIconSvg -->
+                                <div class="item item-svg" data-bind="visible: hasLoyalty">
+                                    <p class="loyalty-p loyalty-plugin-p">
+                                        <a id="LoyaltyLink" rel="nofollow" data-bind="attr: {'href': authOptions.pageLoyalty}">
+                                            <span class="loyalty-svg" data-bind="style: { maskImage: 'url(' + MainData.loyaltyIconSvgUrl + ')' }"></span>
+                                        </a>
+                                    </p>
+                                </div>
+                                <!-- /ko -->
+                                <!-- ko ifnot: hasLoyaltyIconSvg -->
+                                <div class="item" data-bind="visible: hasLoyalty">
+                                    <p class="loyalty-p loyalty-plugin-p">
+                                        <a id="LoyaltyLink" class="loyaltylink-plugin" rel="nofollow" data-bind="attr: {'href': authOptions.pageLoyalty}">
+                                            <span class="info" data-bind="text: MainData.loyaltyCaption"></span>
+                                            <img data-bind="attr: { 'href': authOptions.pageLoyalty, src: MainData.loyaltyIconUrl, alt: MainData.loyaltyCaption, class: MainData.parterCode + ' img img-responsive loyalty-img loyalty-plugin imgloyalty-plugin' }" />
+                                        </a>
+                                    </p>
+                                </div>
+                                <!-- /ko -->
+                                <!-- /ko -->
+                                <div class="item" data-bind="visible: headerIsFrame && MainData.liveChatEnabled">
+                                    <p class="loyalty-plugin-p">
+                                        <a id="LiveChatLink" class="livechatlink-plugin" rel="nofollow">
+                                            <span class="info">CHAT</span>
+                                            <i class="img">
+                                                <i class="icon-livechat"></i>
+                                            </i>
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
+
             </div>
         </div>
     </div>
-    <div class="footer-velox" data-bind="visible: simpleHeaderAndFooter">
-        <div class="container">
-            <div class="row">
-                <div class="col-md-12 powered" style="padding-right: 60px">
-                    <span>Powered by: <a id="PoweredByLink" data-bind="css:{'disabled': ['ITAUCINE2', 'ITAUCINE3'].indexOf(MainData.parterCode.toUpperCase()) > -1}" href="http://www.veloxtickets.com" target="_blank">Velox Tickets</a></span>
+
+    <div class="menu-puglin" data-bind="visible: !simpleHeaderAndFooter">
+        <nav class="navbar">
+            <div id="navbar" class="menu">
+                <div class="button-menu city">
+                    <div style="min-width: 290px;" class="button">
+                        <a id="ChangeCityLink" href="#city" class="btn btn-link collapsed" role="button" data-toggle="collapse" aria-controls="city">
+                            <p data-bind="text: authOptions.isNavigatingStore ? 'Buscar em' : authOptions.isNavigatingOnDemand ? 'Filmes em' : 'Ingressos em'"></p>
+                            <span data-bind="text: cityFilterOptions.initialCityName"></span>,
+                            <span data-bind="text: stateFilterOptions.initialState"></span>
+                            <span class="icon-play2"></span>
+                        </a>
+                        <div class="collapse content" id="city" style="padding-top: 0px;">
+                            <div id="loaderLocation" style="display: none;" class="loader page loaderContent"></div>
+                            <div class="around-location-div" id="locationAroundDiv">
+                                <p class="title" style="color: white;">Essa é a cidade mais próxima de você?</p>
+
+                                <div style="color: white; padding: 21px; padding-bottom: 10px; padding-top: 12px;">
+                                    <span id="locationAround" class="btn-link" style="border: solid 1px; border-radius: 10px; text-align: center; box-shadow: 0px 1px 2px 0px rgb(0 0 0 / 75%)">
+                                    </span>
+                                </div>
+                                <button id="locationConfirmed" class="btn-primary btn" style="text-align: center;padding: 5px !important;">
+                                    Sim
+                                </button>
+                                <p style="font-weight: bold;color:white;">
+                                    Se não, favor escolher um Estado e uma Cidade abaixo
+                                </p>
+                            </div>
+                            <div id="locationGpsDiv">
+                                <div style="padding-bottom: 10px;margin-bottom: 10px;">
+                                    <button class="btn btn-secondary btn-link" id="geoLocationPosition" style="border-radius: 5px; padding: 5px !important; box-shadow: 0px 1px 2px 0px rgb(0 0 0 / 75%);border: 1px solid; border-color: white ">
+                                        <span style="font-weight: bold; font-size: 13px; text-decoration: none;padding-left: 15px;" aria-disabled="true">
+                                            Atualizar Localização por GPS?
+                                        </span> <span class="icon-direction"></span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <form>
+                                        <div class="custom-select arrow">
+                                            <select id="ChangeStateSelect" data-bind="options: stateFilterOptions.dataSource,
+                                                optionsValue: 'stateCod',
+                                                optionsText: 'stateCod',
+                                                value: stateFilterOptions.selectedState"></select>
+                                        </div>
+
+                                        <div class="custom-select arrow">
+                                            <select id="ChangeCitySelect" data-bind="options: cityFilterOptions.dataSource,
+                                                optionsValue: 'cityCod',
+                                                optionsText: 'cityName',
+                                                value: cityFilterOptions.selectedCity,
+                                                event:{ change: changeCityClick }"></select>
+                                        </div>
+
+                                        <!--<button class="btn btn-primary" data-bind="click: changeCityClick">Trocar cidade</button>-->
+                                    </form>
+
+                                    <div data-bind="visible: cityFilterOptions.lastCities.length > 0">
+                                        <dl>
+                                            <dt>Últimos Locais</dt>
+                                            <!-- ko foreach: cityFilterOptions.lastCities -->
+                                            <dd><a data-bind="text: cityName, attr: {title: cityName, href: $parent.cityFilterOptions.urlTemplate + cityNameNorm}"></a></dd>
+                                            <!-- /ko -->
+                                        </dl>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
+
+                <div class="button-menu" data-bind="visible: eventsContext.hasData() && authOptions.showCines, foreach: eventsContext.dataSource">
+                    <div class="button" data-bind="visible: contextVisible">
+                        <a id="ChangeLocalLink" data-bind="event:{ click: showContext }" class="btn btn-link collapsed" role="button" data-toggle="collapse">
+                            <p>Programação do</p>
+                            <span data-bind="text: contextCustomName != '' ? contextCustomName : contextName"></span>
+                            <span class="icon-clapperboard"></span>
+                        </a>
+                        <div class="collapse content" data-bind="attr: {id: contextCod}">
+                            <div class="row">
+                                <div class="col-md-12">
+                                    <form>
+                                        <div class="form-group">
+                                            <div class="custom-select arrow">
+                                                <select id="ChangeLocalSelect" data-bind="options: places,
+                                                  optionsValue: 'placeCod',
+                                                  optionsText: 'placeName',
+                                                  value: selectedPlace,
+                                                  optionsCaption: 'Escolha um ' + (contextCustomName != '' ? contextCustomName : contextName) + '...',
+                                                  event:{ change: contextSelected } "></select>
+                                            </div>
+                                        </div>
+                                    </form>
+
+                                    <dl data-bind="visible: lastPlaces.length > 0">
+                                        <dt data-bind="text: lastPlacesCaption"></dt>
+                                        <!-- ko foreach: lastPlaces -->
+                                        <dd><a data-bind="text: placeName, attr: {title: placeName, href: $parent.actionTemplateURL + placeNameNorm + '/' + placeCod}"></a></dd>
+                                        <!-- /ko -->
+                                    </dl>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!--<div class="button-menu" data-bind="visible: authOptions.availableStore">
+                    <div class="button">
+                        <a id="StoreLink" data-bind="attr: {href: authOptions.pageStore}" class="btn btn-link collapsed" role="button" data-toggle="collapse">
+                            <p>Loja</p>
+                        </a>
+                        <div class="collapse content"> </div>
+                    </div>
+                </div>-->
+            </div>
+        </nav>
+    </div>
+</div>
+
+<div class="container">
+    <div class="row alerts">
+        <div data-bind="visible: generalAlertOptions.hasData(), foreach: generalAlertOptions.dataSource, as: 'alert'">
+            <div class="col-xs-12">
+                <div class="alert alert-dismissible alert-top" role="alert" data-bind="css: alertType">
+                    <button type="button" class="close" data-dismiss="alert" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                    <strong data-bind="text: alertCaption"></strong>
+                    <span data-bind="html: alertMessage"></span>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalAFTCookie" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" style="z-index:99999">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <div class="modal-title">
+                    <h4></h4>
+                </div>
+            </div>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalMissingData" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" style="z-index:99999">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <div class="modal-title">
+                    <h4></h4>
+                </div>
+            </div>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade splashModal" id="modalCampaignSplash" tabindex="-1" role="dialog" aria-labelledby="myModalLabel">
+    <div class="modal-dialog modal-md" role="document">
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <div class="content-body" id="contentBody"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalInvalidEmail" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" style="z-index:99999">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <div class="modal-title">
+                    <h4></h4>
+                </div>
+            </div>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalRequestUserPhone" tabindex="-1" role="dialog" aria-labelledby="modalRequestUserPhone" style="z-index:99999">
+    <div class="modal-dialog modal-md" style="max-width: 450px" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <div class="modal-title">
+                    <h4></h4>
+                </div>
+            </div>
+            <div class="modal-body">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modalSessionCanceled" tabindex="-1" role="dialog" aria-labelledby="modalSessionCanceled" style="z-index:99999">
+    <div class="modal-dialog modal-md" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+                <div class="modal-title">
+                    <h4></h4>
+                </div>
+            </div>
+            <div class="modal-body">
             </div>
         </div>
     </div>

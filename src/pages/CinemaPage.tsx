@@ -193,7 +193,7 @@ export function CinemaPage() {
             )}
             <datalist id="cm-movies">{state.movies.map((x) => <option key={x.title} value={x.title} />)}</datalist>
             <Field id="w-o" label="Observação operacional (som, limpeza, fila, atendimento…)"><textarea id="w-o" style={{ minHeight: 70 }} value={w.observation} onChange={(e) => setW({ ...w, observation: e.target.value })} /></Field>
-            <label className="row"><input type="checkbox" style={{ width: 22, minHeight: 22 }} checked={w.flagged} onChange={(e) => setW({ ...w, flagged: e.target.checked })} /> Algo fora do padrão (entra no relatório para a gerência)</label>
+            <label className="row"><input type="checkbox" checked={w.flagged} onChange={(e) => setW({ ...w, flagged: e.target.checked })} /> Algo fora do padrão (entra no relatório para a gerência)</label>
             <button className="btn primary" onClick={addWatch}>Registrar</button>
           </section>
 
@@ -251,7 +251,7 @@ export function CinemaPage() {
               <Field id="m-h" label={`Expectativa de público: ${Math.round(m.hype * 100)}%`}><input id="m-h" type="range" min={0} max={1} step={0.05} value={m.hype} onChange={(e) => { setHypeTouched(true); setM({ ...m, hype: Number(e.target.value) }); }} /></Field>
             </div>
             <Field id="m-s" label="Sinopse"><textarea id="m-s" style={{ minHeight: 80 }} value={m.synopsis} onChange={(e) => setM({ ...m, synopsis: e.target.value })} /></Field>
-            <label className="row"><input type="checkbox" style={{ width: 22, minHeight: 22 }} checked={m.premiere} onChange={(e) => setM({ ...m, premiere: e.target.checked })} /> Grande estreia</label>
+            <label className="row"><input type="checkbox" checked={m.premiere} onChange={(e) => setM({ ...m, premiere: e.target.checked })} /> Grande estreia</label>
             <button className="btn primary" onClick={addMovie}>Salvar filme</button>
           </section>
         </>

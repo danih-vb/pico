@@ -42,7 +42,7 @@ export function PricesPage() {
                 <div className="row between">
                   <input aria-label="Grupo" style={{ flex: 1, minWidth: 160, fontWeight: 700 }} value={r.group} onChange={(e) => update((s) => ({ ...s, meiaRules: s.meiaRules.map((x) => (x.id === r.id ? { ...x, group: e.target.value } : x)) }))} />
                   <label className="row">
-                    <input type="checkbox" style={{ width: 22, minHeight: 22 }} checked={r.allowed} onChange={(e) => update((s) => ({ ...s, meiaRules: s.meiaRules.map((x) => (x.id === r.id ? { ...x, allowed: e.target.checked } : x)) }))} />
+                    <input type="checkbox" checked={r.allowed} onChange={(e) => update((s) => ({ ...s, meiaRules: s.meiaRules.map((x) => (x.id === r.id ? { ...x, allowed: e.target.checked } : x)) }))} />
                     <span className={r.allowed ? 'lvl-baixo' : 'lvl-critico'}>{r.allowed ? 'Pode' : 'Não pode / a definir'}</span>
                   </label>
                 </div>
@@ -131,7 +131,7 @@ function ItemsTab() {
       <section className="card">
         <input aria-label="Buscar item" placeholder="Buscar produto…" value={q} onChange={(e) => setQ(e.target.value)} />
         <label className="row">
-          <input type="checkbox" style={{ width: 22, minHeight: 22 }} checked={onlyStore} onChange={(e) => setOnlyStore(e.target.checked)} />
+          <input type="checkbox" checked={onlyStore} onChange={(e) => setOnlyStore(e.target.checked)} />
           <span>Só o que vale no balcão (esconde itens exclusivos Moviecom+{hiddenLoyalty ? `, ${hiddenLoyalty}` : ''})</span>
         </label>
         <p className="muted">Preço de balcão, sem taxa de serviço (a taxa existe só na compra online). Se você editar um valor, o coletor não o sobrescreve.</p>

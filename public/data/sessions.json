@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-04T13:54:09.645Z",
+  "generatedAt": "2026-12-06T13:44:15.583Z",
   "cinema": "Moviecom Jaraguá — Araraquara",
   "sources": {
     "velox": {
       "ok": false,
-      "error": "2026-12-04: robots.txt de https://www.veloxtickets.com não permite /Parceiro/P-Moviecom/AjaxService/LocalDetail/ServiceGetSessions — não vou coletar"
+      "error": "2026-12-06: robots.txt de https://www.veloxtickets.com não permite /Parceiro/P-Moviecom/AjaxService/LocalDetail/ServiceGetSessions — não vou coletar"
     },
     "bomboniere": {
       "ok": false,
@@ -12,7 +12,7 @@
     },
     "adorocinema": {
       "ok": true,
-      "note": "14 sessões em 1 dia(s) (2026-12-04…2026-12-04)"
+      "note": "13 sessões em 1 dia(s) (2026-12-06…2026-12-06)"
     },
     "tmdb": {
       "ok": true,
@@ -33,9 +33,28 @@
       "releaseDate": "2026-12-03",
       "durationMin": 115,
       "signals": {
-        "popularity": 9.7596,
+        "popularity": 10.25,
         "voteAverage": 10,
         "trending": false
+      }
+    },
+    {
+      "title": "Jogos Vorazes: Amanhecer na Colheita",
+      "synopsis": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
+      "genres": [
+        "Ficção científica",
+        "Ação",
+        "Aventura"
+      ],
+      "rating": "L",
+      "premiere": false,
+      "hype": 0.82,
+      "releaseDate": "2026-11-18",
+      "durationMin": 158,
+      "signals": {
+        "popularity": 238.8769,
+        "voteAverage": 7.6,
+        "trending": true
       }
     },
     {
@@ -49,32 +68,13 @@
         "Comédia"
       ],
       "rating": "L",
-      "premiere": true,
-      "hype": 0.93,
+      "premiere": false,
+      "hype": 0.78,
       "releaseDate": "2026-11-25",
       "durationMin": 103,
       "signals": {
-        "popularity": 85.6597,
-        "voteAverage": 6.453,
-        "trending": true
-      }
-    },
-    {
-      "title": "Jogos Vorazes: Amanhecer na Colheita",
-      "synopsis": "Revisite o mundo de Panem 24 anos antes dos eventos de Jogos Vorazes, começando na manhã da colheita dos 50º Jogos Vorazes, também conhecida como o Segundo Massacre Quaternário.",
-      "genres": [
-        "Ficção científica",
-        "Ação",
-        "Aventura"
-      ],
-      "rating": "L",
-      "premiere": false,
-      "hype": 0.83,
-      "releaseDate": "2026-11-18",
-      "durationMin": 158,
-      "signals": {
-        "popularity": 259.5418,
-        "voteAverage": 7.7,
+        "popularity": 77.7183,
+        "voteAverage": 6.527,
         "trending": true
       }
     },
@@ -90,7 +90,7 @@
       "releaseDate": "2026-11-05",
       "durationMin": 102,
       "signals": {
-        "popularity": 2.4897,
+        "popularity": 2.6827,
         "voteAverage": 8.25,
         "trending": false
       }
@@ -109,8 +109,8 @@
       "releaseDate": "2023-05-03",
       "durationMin": 150,
       "signals": {
-        "popularity": 25.0181,
-        "voteAverage": 7.931,
+        "popularity": 26.2002,
+        "voteAverage": 7.93,
         "trending": false
       }
     },
@@ -123,13 +123,13 @@
       ],
       "rating": "L",
       "premiere": false,
-      "hype": 0.36,
+      "hype": 0.69,
       "releaseDate": "2026-11-21",
       "durationMin": 105,
       "signals": {
-        "popularity": 55.9999,
-        "voteAverage": 7.2,
-        "trending": false
+        "popularity": 51.3636,
+        "voteAverage": 7.1,
+        "trending": true
       }
     },
     {
@@ -142,11 +142,11 @@
       ],
       "rating": "L",
       "premiere": true,
-      "hype": 0.92,
+      "hype": 0.93,
       "releaseDate": "2026-12-16",
       "upcoming": true,
       "signals": {
-        "popularity": 271.4659,
+        "popularity": 307.1335,
         "trending": true
       }
     },
@@ -159,11 +159,11 @@
       ],
       "rating": "L",
       "premiere": true,
-      "hype": 0.8,
+      "hype": 0.81,
       "releaseDate": "2026-12-17",
       "upcoming": true,
       "signals": {
-        "popularity": 88.2313,
+        "popularity": 99.6618,
         "trending": true
       }
     },
@@ -181,7 +181,7 @@
       "releaseDate": "2026-12-17",
       "upcoming": true,
       "signals": {
-        "popularity": 8.4398,
+        "popularity": 8.5266,
         "trending": false
       }
     },
@@ -199,7 +199,7 @@
       "releaseDate": "2026-12-10",
       "upcoming": true,
       "signals": {
-        "popularity": 3.5253,
+        "popularity": 3.3753,
         "trending": false
       }
     },
@@ -217,24 +217,7 @@
       "releaseDate": "2026-12-10",
       "upcoming": true,
       "signals": {
-        "popularity": 2.5418,
-        "trending": false
-      }
-    },
-    {
-      "title": "A Última Praia aka O Último Teimoso",
-      "synopsis": "Um pastor da Sardenha desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba colocando toda a comunidade em pé de guerra, dividida entre a promessa de prosperidade e o medo de perder seu território e seu modo de vida.",
-      "genres": [
-        "Comédia",
-        "Drama"
-      ],
-      "rating": "L",
-      "premiere": true,
-      "hype": 0.18,
-      "releaseDate": "2026-12-10",
-      "upcoming": true,
-      "signals": {
-        "popularity": 0.97,
+        "popularity": 2.9087,
         "trending": false
       }
     },
@@ -246,11 +229,44 @@
       ],
       "rating": "L",
       "premiere": true,
-      "hype": 0.11,
+      "hype": 0.13,
       "releaseDate": "2026-12-10",
       "upcoming": true,
       "signals": {
-        "popularity": 0.9443,
+        "popularity": 1.0715,
+        "trending": false
+      }
+    },
+    {
+      "title": "A Última Praia",
+      "synopsis": "Um pastor da Sardenha desafia um poderoso grupo imobiliário que oferece milhões por sua terra. A intenção é construir um resort de luxo, mas ele se recusa a vender e acaba colocando toda a comunidade em pé de guerra, dividida entre a promessa de prosperidade e o medo de perder seu território e seu modo de vida.",
+      "genres": [
+        "Comédia",
+        "Drama"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.16,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.8953,
+        "trending": false
+      }
+    },
+    {
+      "title": "O Delator",
+      "synopsis": "O Doutor foi um político famoso e importante, que hoje vive solitário e preso a uma cadeira de rodas, cercado por lembranças de um passado misterioso. Lu é sua enfermeira, que sonha ser atriz. José, um rapaz com sonhos de grandeza e histórico obscuro, é seu recém contratado cuidador. Os três vivem em um apartamento nobre e antigo. Atormentado por razões desconhecidas, o Doutor recebe ameaças veladas de seus antigos parceiros políticos, na tentativa de dissuadi-lo da ideia de denunciar crimes de corrupção. A iminência de uma delação leva-os, por fim, a tramar seu assassinato. Enquanto isso, a relação entre estes personagens se entrelaça e se aprofunda, revelando segredos insepultos, alegrias, frustrações, amores impossíveis e delírio, nos conduzindo a um desfecho imprevisível e catártico.",
+      "genres": [
+        "Drama"
+      ],
+      "rating": "L",
+      "premiere": true,
+      "hype": 0.1,
+      "releaseDate": "2026-12-10",
+      "upcoming": true,
+      "signals": {
+        "popularity": 0.7237,
         "trending": false
       }
     },
@@ -263,27 +279,28 @@
       ],
       "rating": "L",
       "premiere": true,
-      "hype": 0.1,
+      "hype": 0.08,
       "releaseDate": "2026-12-10",
       "upcoming": true,
       "signals": {
-        "popularity": 0.6984,
+        "popularity": 0.6581,
         "trending": false
       }
     },
     {
-      "title": "O Rio É o Mesmo",
-      "synopsis": "",
+      "title": "Oceânico",
+      "synopsis": "Adyr, uma brilhante cientista que trabalha em uma universidade pública no Rio de Janeiro, desenvolve pesquisas de ponta com psicodélicos para tratar o alcoolismo, a doença que matou seu marido. Quando ela se torna alvo de um grupo interessado em se apropriar de seu trabalho, Adyr precisa lutar para concluir sua pesquisa e para proteger sua vida e a de seu filho, Tom.",
       "genres": [
-        "Drama"
+        "Drama",
+        "Thriller"
       ],
       "rating": "L",
       "premiere": true,
-      "hype": 0.08,
-      "releaseDate": "2026-12-12",
+      "hype": 0.06,
+      "releaseDate": "2026-12-24",
       "upcoming": true,
       "signals": {
-        "popularity": 0.6096,
+        "popularity": 0.5786,
         "trending": false
       }
     },
@@ -297,54 +314,36 @@
       ],
       "rating": "L",
       "premiere": true,
-      "hype": 0.06,
+      "hype": 0.04,
       "releaseDate": "2026-12-11",
       "upcoming": true,
       "signals": {
-        "popularity": 0.4727,
+        "popularity": 0.554,
         "trending": false
       }
     },
     {
-      "title": "Suspect: The Road Rage Killer",
+      "title": "O Rio É o Mesmo",
       "synopsis": "",
       "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "rating": "L",
-      "premiere": true,
-      "hype": 0.04,
-      "releaseDate": "2026-12-15",
-      "upcoming": true,
-      "signals": {
-        "popularity": 0.4193,
-        "trending": false
-      }
-    },
-    {
-      "title": "Para Vigo Me Voy!",
-      "synopsis": "Mergulhando na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961, o longa navega entre seus filmes e sua trajetória pessoal, recuperando entrevistas do diretor ao longo de seis décadas e apresentando imagens inéditas da última filmagem de Diegues, Deus ainda é brasileiro.",
-      "genres": [
-        "Documentário"
+        "Drama"
       ],
       "rating": "L",
       "premiere": true,
       "hype": 0.02,
-      "releaseDate": "2026-12-10",
+      "releaseDate": "2026-12-12",
       "upcoming": true,
       "signals": {
-        "popularity": 0.416,
+        "popularity": 0.5242,
         "trending": false
       }
     }
   ],
   "sessions": [
     {
-      "id": "2026-12-04-14:50-nascimento-de-cristo-zero-d-c",
-      "date": "2026-12-04",
-      "time": "14:50",
+      "id": "2026-12-06-14:00-nascimento-de-cristo-zero-d-c",
+      "date": "2026-12-06",
+      "time": "14:00",
       "movie": "O Nascimento de Cristo: ZERO D.C.",
       "room": "—",
       "capacity": 0,
@@ -354,8 +353,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-19:00-nascimento-de-cristo-zero-d-c",
-      "date": "2026-12-04",
+      "id": "2026-12-06-19:00-nascimento-de-cristo-zero-d-c",
+      "date": "2026-12-06",
       "time": "19:00",
       "movie": "O Nascimento de Cristo: ZERO D.C.",
       "room": "—",
@@ -366,56 +365,20 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-15:45-nascimento-de-cristo-zero-d-c",
-      "date": "2026-12-04",
-      "time": "15:45",
-      "movie": "O Nascimento de Cristo: ZERO D.C.",
+      "id": "2026-12-06-13:45-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-06",
+      "time": "13:45",
+      "movie": "Jogos Vorazes: Amanhecer na Colheita",
       "room": "—",
       "capacity": 0,
       "sold": null,
-      "durationMin": 115,
-      "version": "Versão original",
-      "estimated": true
-    },
-    {
-      "id": "2026-12-04-19:50-nascimento-de-cristo-zero-d-c",
-      "date": "2026-12-04",
-      "time": "19:50",
-      "movie": "O Nascimento de Cristo: ZERO D.C.",
-      "room": "—",
-      "capacity": 0,
-      "sold": null,
-      "durationMin": 115,
-      "version": "Versão original",
-      "estimated": true
-    },
-    {
-      "id": "2026-12-04-14:45-enfeiticadas-bem-vindos-a-hexe",
-      "date": "2026-12-04",
-      "time": "14:45",
-      "movie": "Enfeitiçadas: Bem-Vindos a Hexe",
-      "room": "—",
-      "capacity": 0,
-      "sold": null,
-      "durationMin": 103,
+      "durationMin": 158,
       "version": "Dublado",
       "estimated": true
     },
     {
-      "id": "2026-12-04-19:15-enfeiticadas-bem-vindos-a-hexe",
-      "date": "2026-12-04",
-      "time": "19:15",
-      "movie": "Enfeitiçadas: Bem-Vindos a Hexe",
-      "room": "—",
-      "capacity": 0,
-      "sold": null,
-      "durationMin": 103,
-      "version": "Dublado",
-      "estimated": true
-    },
-    {
-      "id": "2026-12-04-16:15-jogos-vorazes-amanhecer-na-colheita",
-      "date": "2026-12-04",
+      "id": "2026-12-06-16:15-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-06",
       "time": "16:15",
       "movie": "Jogos Vorazes: Amanhecer na Colheita",
       "room": "—",
@@ -426,8 +389,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-19:20-jogos-vorazes-amanhecer-na-colheita",
-      "date": "2026-12-04",
+      "id": "2026-12-06-19:20-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-06",
       "time": "19:20",
       "movie": "Jogos Vorazes: Amanhecer na Colheita",
       "room": "—",
@@ -438,8 +401,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-21:15-jogos-vorazes-amanhecer-na-colheita",
-      "date": "2026-12-04",
+      "id": "2026-12-06-21:15-jogos-vorazes-amanhecer-na-colheita",
+      "date": "2026-12-06",
       "time": "21:15",
       "movie": "Jogos Vorazes: Amanhecer na Colheita",
       "room": "—",
@@ -450,8 +413,32 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-16:50-farofeiros-3",
-      "date": "2026-12-04",
+      "id": "2026-12-06-14:45-enfeiticadas-bem-vindos-a-hexe",
+      "date": "2026-12-06",
+      "time": "14:45",
+      "movie": "Enfeitiçadas: Bem-Vindos a Hexe",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 103,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-06-19:15-enfeiticadas-bem-vindos-a-hexe",
+      "date": "2026-12-06",
+      "time": "19:15",
+      "movie": "Enfeitiçadas: Bem-Vindos a Hexe",
+      "room": "—",
+      "capacity": 0,
+      "sold": null,
+      "durationMin": 103,
+      "version": "Dublado",
+      "estimated": true
+    },
+    {
+      "id": "2026-12-06-16:50-farofeiros-3",
+      "date": "2026-12-06",
       "time": "16:50",
       "movie": "Os Farofeiros 3",
       "room": "—",
@@ -462,8 +449,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-17:00-guardioes-da-galaxia-vol-3",
-      "date": "2026-12-04",
+      "id": "2026-12-06-17:00-guardioes-da-galaxia-vol-3",
+      "date": "2026-12-06",
       "time": "17:00",
       "movie": "Guardiões da Galáxia Vol. 3",
       "room": "—",
@@ -474,8 +461,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-21:30-guardioes-da-galaxia-vol-3",
-      "date": "2026-12-04",
+      "id": "2026-12-06-21:30-guardioes-da-galaxia-vol-3",
+      "date": "2026-12-06",
       "time": "21:30",
       "movie": "Guardiões da Galáxia Vol. 3",
       "room": "—",
@@ -486,8 +473,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-17:40-entrando-numa-grande-fria",
-      "date": "2026-12-04",
+      "id": "2026-12-06-17:40-entrando-numa-grande-fria",
+      "date": "2026-12-06",
       "time": "17:40",
       "movie": "Entrando Numa Grande Fria",
       "room": "—",
@@ -498,8 +485,8 @@
       "estimated": true
     },
     {
-      "id": "2026-12-04-21:45-entrando-numa-grande-fria",
-      "date": "2026-12-04",
+      "id": "2026-12-06-21:45-entrando-numa-grande-fria",
+      "date": "2026-12-06",
       "time": "21:45",
       "movie": "Entrando Numa Grande Fria",
       "room": "—",

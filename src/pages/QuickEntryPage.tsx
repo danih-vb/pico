@@ -92,7 +92,7 @@ export function QuickEntryPage() {
         <button className="btn small" onClick={() => setDate(today)}>Hoje</button>
         {date === today && (
           <label className="row sub">
-            <input type="checkbox" style={{ width: 22, minHeight: 22 }} checked={showAll} onChange={(e) => setShowAll(e.target.checked)} /> mostrar as que já passaram
+            <input type="checkbox" checked={showAll} onChange={(e) => setShowAll(e.target.checked)} /> mostrar as que já passaram
           </label>
         )}
       </div>
@@ -100,7 +100,7 @@ export function QuickEntryPage() {
 
       {day.length === 0 && (
         <div className="banner info">
-          <p>Sem sessões neste dia. Rode o coletor (<code>npm run collect</code>), use <strong>Ajustes → Atualizar agora</strong> ou cadastre em <a href="#sessoes">Sessões</a>.</p>
+          <p>Sem sessões neste dia. Use <strong>Ajustes → Atualizar agora</strong> ou <a href="#sessoes">adicione a sessão em Sessões</a> (escolhendo o filme e a sala nas listas).</p>
         </div>
       )}
       {day.length > 0 && visible.length === 0 && <p className="muted">Todas as sessões de hoje já passaram. Marque “mostrar as que já passaram” para lançar o número final (ajuda o aprendizado).</p>}

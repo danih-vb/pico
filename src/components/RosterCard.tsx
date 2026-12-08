@@ -110,7 +110,7 @@ export function SundayOffNote({ compact = false }: { compact?: boolean }) {
   }
   return (
     <p className="banner" role="status">
-      <strong>Domingo de folga do mês:</strong> a escala 5x1 não dá nenhum domingo de folga em {today.slice(5, 7)}/{today.slice(0, 4)}.{' '}
+      <strong>Domingo de folga do mês:</strong> a escala não dá nenhum domingo de folga em {today.slice(5, 7)}/{today.slice(0, 4)}.{' '}
       {s.suggestion ? `Sugestão para pedir: ${fmt(s.suggestion)} (perto de uma folga do seu ciclo, troca menor).` : 'Todos os domingos do mês já passaram: peça a compensação à gerência.'}
     </p>
   );
